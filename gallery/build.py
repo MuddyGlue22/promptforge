@@ -161,7 +161,8 @@ def build_comparisons(comps, by_slug):
         values = {
             "TITLE": e(cmp["title"]), "SLUG": e(cmp["slug"]),
             "COUNT_WORD": count_word(n), "COUNT_LOWER": count_word(n).lower(),
-            "DESCRIPTION": e(f"The same {cmp['title']} prompt run on {models}: "
+            "DESCRIPTION": e(cmp.get("description") or
+                             f"The same {cmp['title']} prompt run on {models}: "
                              f"see how each AI image model interprets it, with the exact prompt and honest notes."),
             "OG_IMAGE": e(cmp["entries"][0]["name"]) + "-full.webp",
             "INTRO": e(cmp["intro"]), "ENTRIES": "\n".join(entries), "COLS": str(n),
@@ -222,7 +223,8 @@ def main():
         prev, nxt = chars[i - 1], chars[(i + 1) % len(chars)]
         values = {
             "TITLE": e(c["title"]), "SLUG": e(c["slug"]), "PAGE": e(c["page"]),
-            "DESCRIPTION": e(f"{c['title']} AI portrait made with {c['model']}: the exact prompt, "
+            "DESCRIPTION": e(c.get("description") or
+                             f"{c['title']} AI portrait made with {c['model']}: the exact prompt, "
                              f"builder settings and notes on how it turned out."),
             "SUBTITLE": e(f"Built with the Tavern Portraits prompt builder ({s['ruleset']} ruleset), "
                           f"then generated with {c['model']}."),

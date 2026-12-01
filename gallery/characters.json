@@ -2,6 +2,7 @@
  {
   "slug": "01-clank-guardian",
   "title": "Clank Guardian",
+  "description": "A bronze clockwork guardian with green verdigris and glowing eyes, by Seedream 5 Pro. The exact Daggerheart prompt, and how closely it repeated an earlier run.",
   "settings": {
    "ruleset": "Daggerheart",
    "ancestry": "Clank",
@@ -34,6 +35,7 @@
  {
   "slug": "02-katari-rogue",
   "title": "Katari Rogue",
+  "description": "A snow-leopard katari rogue crouched in moonlit ruins, by Nano Banana 2.1. The Daggerheart prompt that gave her a big cat's face instead of a house cat's.",
   "settings": {
    "ruleset": "Daggerheart",
    "ancestry": "Katari",
@@ -67,6 +69,7 @@
  {
   "slug": "03-faerie-sorcerer",
   "title": "Faerie Sorcerer",
+  "description": "A silver-haired faerie sorcerer with veined insect wings, in watercolour by Qwen Image Pro. The full Daggerheart prompt and what the model kept or softened.",
   "settings": {
    "ruleset": "Daggerheart",
    "ancestry": "Faerie",
@@ -98,6 +101,7 @@
  {
   "slug": "04-tiefling-warlock",
   "title": "Tiefling Warlock",
+  "description": "A crimson-skinned tiefling warlock glancing over her shoulder in a firelit tavern, by Nano Banana 2.1. The D&D prompt, and the skin colour that finally landed.",
   "settings": {
    "ruleset": "D&D 5e",
    "ancestry": "Tiefling",
@@ -130,6 +134,7 @@
  {
   "slug": "05-dwarf-cleric",
   "title": "Dwarf Cleric",
+  "description": "A red-bearded dwarf cleric on a mountain pass, painted in oils by Seedream 5 Pro. The full D&D prompt, plus the holy symbol the model chose on its own.",
   "settings": {
    "ruleset": "D&D 5e",
    "ancestry": "Dwarf",
@@ -162,6 +167,7 @@
  {
   "slug": "06-dragonborn-paladin",
   "title": "Dragonborn Paladin",
+  "description": "A bronze-scaled dragonborn paladin in full plate among desert ruins, by WAN 2.7 Pro. The full D&D prompt, with honest notes on how it turned out.",
   "settings": {
    "ruleset": "D&D 5e",
    "ancestry": "Dragonborn",
@@ -193,6 +199,7 @@
  {
   "slug": "07-halfling-bard",
   "title": "Halfling Bard",
+  "description": "A cheerful halfling bard with a feathered cap and rapier, anime-style by Nano Banana 2.1. The D&D prompt that was refused until one word changed.",
   "settings": {
    "ruleset": "D&D 5e",
    "ancestry": "Halfling",
@@ -225,6 +232,7 @@
  {
   "slug": "08-leshy-druid",
   "title": "Leshy Druid",
+  "description": "A bark-skinned leshy druid with a gourd head in a misty swamp, watercolour by Qwen Image Pro. The full Pathfinder 2e prompt and the details Qwen added.",
   "settings": {
    "ruleset": "Pathfinder 2e",
    "ancestry": "Leshy",
@@ -256,6 +264,7 @@
  {
   "slug": "09-tengu-alchemist",
   "title": "Tengu Alchemist",
+  "description": "A crow-like tengu alchemist with potions and a crossbow, in ink and wash by Qwen Image Pro. The Pathfinder 2e prompt, and the odd human ear Qwen gave him.",
   "settings": {
    "ruleset": "Pathfinder 2e",
    "ancestry": "Tengu",
@@ -288,6 +297,7 @@
  {
   "slug": "10-lizardfolk-ranger",
   "title": "Lizardfolk Ranger",
+  "description": "A green-scaled lizardfolk ranger with a longbow in a misty swamp, by WAN 2.7 Pro. The full Pathfinder 2e prompt and how it improved on an earlier attempt.",
   "settings": {
    "ruleset": "Pathfinder 2e",
    "ancestry": "Lizardfolk",
@@ -318,6 +328,7 @@
  {
   "slug": "11-undead-wizard",
   "title": "Undead Wizard",
+  "description": "A gaunt undead wizard with glowing eyes among drifting runes in a dungeon, by Seedream 5 Pro. The full prompt, and how it made Seedream repeat itself.",
   "settings": {
    "ruleset": "Generic Fantasy",
    "ancestry": "Undead",
@@ -350,6 +361,7 @@
  {
   "slug": "12-orc-barbarian",
   "title": "Orc Barbarian",
+  "description": "A green-skinned orc barbarian with a huge greataxe on a frozen tundra, by WAN 2.7 Pro. The prompt that took three tries to get her armour right.",
   "settings": {
    "ruleset": "Generic Fantasy",
    "ancestry": "Orc",
@@ -382,6 +394,7 @@
  {
   "slug": "13-dwarf-warrior-miniature",
   "title": "Dwarf Warrior Miniature",
+  "description": "A bald dwarf warrior as a painted tabletop miniature on its round base, by Seedream 5 Pro. The full prompt behind the Painted miniature style.",
   "settings": {
    "ruleset": "Generic Fantasy",
    "ancestry": "Dwarf",
@@ -416,6 +429,7 @@
  {
   "slug": "14-warforged-paladin",
   "title": "Warforged Paladin",
+  "description": "A warforged paladin of stone and metal plates over wood-like fibres, by Seedream 5 Pro. The D&D prompt that made it a construct, not a knight in armour.",
   "settings": {
    "ruleset": "D&D 5e",
    "ancestry": "Warforged",
@@ -443,6 +457,7 @@
  {
   "slug": "15-tabaxi-rogue",
   "title": "Tabaxi Rogue",
+  "description": "A leopard-spotted tabaxi rogue with daggers in moonlit ruins, by Seedream 5 Pro. The full D&D prompt that made her a wild cat, with leopard rosettes.",
   "settings": {
    "ruleset": "D&D 5e",
    "ancestry": "Tabaxi",
@@ -471,6 +486,7 @@
  {
   "slug": "16-goliath-fighter",
   "title": "Goliath Fighter",
+  "description": "A seven-foot goliath fighter towering over tavern customers, by Nano Banana 2.1. The D&D prompt, and why it took three attempts to make his height show.",
   "settings": {
    "ruleset": "D&D 5e",
    "ancestry": "Goliath",
@@ -499,6 +515,7 @@
  {
   "slug": "17-orc-ranger",
   "title": "Orc Ranger",
+  "description": "A tusked orc ranger with a longbow in a sunlit forest, by Seedream 5 Pro. The full D&D prompt, the gear it asked for and how the pose turned out.",
   "settings": {
    "ruleset": "D&D 5e",
    "ancestry": "Orc",

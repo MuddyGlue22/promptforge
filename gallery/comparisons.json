@@ -2,6 +2,7 @@
  {
   "slug": "dwarf-warrior",
   "title": "Dwarf Warrior",
+  "description": "One photorealistic dwarf warrior prompt, four AI models: Seedream, Nano Banana, Qwen and WAN. See which got the greataxe right and what each one added.",
   "settings": {
    "ruleset": "Generic Fantasy",
    "ancestry": "Dwarf",
@@ -62,6 +63,7 @@
  {
   "slug": "dwarf-warrior-miniature",
   "title": "Dwarf Warrior Miniature",
+  "description": "One painted-miniature prompt on Seedream 5 Pro and Nano Banana 2.1: two very different tabletop minis of the same dwarf warrior, with the exact prompt.",
   "settings": {
    "ruleset": "Generic Fantasy",
    "ancestry": "Dwarf",
