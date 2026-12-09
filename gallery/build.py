@@ -258,7 +258,7 @@ def main():
         "FILTERS": "\n    ".join(filters), "CARDS": "\n".join(cards)})
     (OUT / "index.html").write_text(index)
 
-    urls = (["/", "/privacy", "/gallery/"] + [f"/gallery/compare/{c['slug']}/" for c in comps]
+    urls = (["/", "/changes", "/privacy", "/gallery/"] + [f"/gallery/compare/{c['slug']}/" for c in comps]
             + [f"/gallery/{c['page']}/" for c in chars])
     (PUBLIC / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
