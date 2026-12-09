@@ -28,10 +28,9 @@
    "target-model": "Most models (GPT Image, Seedream, etc.)"
   },
   "model": "Seedream 5 Pro",
-  "prompt": "Generate an image.\n\nSUBJECT\nAn adult, stocky male sentient, mechanical being of metal and gears, with visible rivets, hinges, and a glowing core, portrayed as a guardian, braced behind a heavy shield, broad-shouldered and firmly planted, in battle-scarred armour. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: glowing, metal plating: weathered bronze with green verdigris, expression: determined.\n\nGEAR\nwearing full plate armour, carrying warhammer, accessories: pauldron, tabard.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: castle courtyard. Lighting: overcast daylight.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
-  "note": "Remarkably close to Seedream's run-2 version, which says a lot about how consistent a detailed prompt makes it: weathered bronze with green verdigris, glowing eyes and chest core, a blue star tabard, a heavy warhammer and a big round shield in a grey castle courtyard. This time the shield has a sunburst pattern and both pauldrons match.",
-  "alt": "AI-generated painting of a bronze clockwork guardian with green verdigris, glowing eyes and chest core, a blue star tabard, a warhammer and a large round riveted shield in a grey castle courtyard",
-  "builder_changed": true
+  "prompt": "Generate an image.\n\nSUBJECT\nAn adult, stocky male sentient, mechanical being of metal and gears, with visible rivets, hinges, and a glowing core, portrayed as a guardian, braced behind a heavy shield, broad-shouldered and firmly planted, in battle-scarred armour. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: glowing, metal plating: weathered bronze with green verdigris, expression: determined.\n\nGEAR\nwearing full plate armour, carrying a warhammer, accessories: pauldron, tabard.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: castle courtyard. Lighting: overcast daylight.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "Seedream drew almost the same guardian for the third run in a row: weathered bronze with green verdigris, glowing eyes and chest core, a blue star tabard, a warhammer and a big riveted shield in a grey castle courtyard. The shield now has a cross pattern instead of a sunburst. OpenMov's adult-content check refused this prompt once, for no visible reason; the identical prompt went through on the second try.",
+  "alt": "AI-generated painting of a bronze clockwork guardian with green verdigris, glowing eyes and chest core, a blue star tabard, a warhammer and a large riveted shield with a cross pattern in a grey castle courtyard"
  },
  {
   "slug": "02-katari-rogue",
@@ -63,10 +62,9 @@
    "target-model": "Most models (GPT Image, Seedream, etc.)"
   },
   "model": "Nano Banana 2.1",
-  "prompt": "Generate an image.\n\nSUBJECT\nA young adult, slender female katari, a feline humanoid with the powerful frame and broad, strong-jawed face of a big cat like a tiger, lion, or leopard rather than a house cat, with vertically slit pupils, high triangular ears, long whiskers, and retractable claws, portrayed as a rogue, in dark, close-fitting clothing with hidden blades and pouches, half in shadow, with a sly, watchful look. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: black, eyes: green, fur: smoky grey with dark leopard rosettes, expression: mischievous.\n\nGEAR\nwearing leather armour, carrying dagger pair, accessories: hood, satchel.\n\nSCENE\nFraming: medium shot, framed from the waist up. Pose: crouched and alert. Setting: ruined city. Lighting: moonlight.\n\nSTYLE\nDigital concept art.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
-  "note": "The big-cat fix worked: she now has the broad face and powerful frame of a snow leopard rather than a house cat, with smoky grey fur and dark rosettes all the way down her tail. Green eyes, hood, satchel and daggers are all there in the moonlit ruins. Nano Banana again ignored the waist-up framing and showed her full length so the crouch fits.",
-  "alt": "AI-generated concept art of a snow-leopard-like cat-folk rogue with smoky grey fur, dark rosettes and green eyes, wearing a dark hood and leather armour, crouched on a ruined wall at night with a dagger and a satchel",
-  "builder_changed": true
+  "prompt": "Generate an image.\n\nSUBJECT\nA young adult, slender female katari, a feline humanoid with the powerful frame and broad, strong-jawed face of a big cat like a tiger, lion, or leopard rather than a house cat, with vertically slit pupils, high triangular ears, long whiskers, and retractable claws, portrayed as a rogue, in dark, close-fitting clothing with hidden blades and pouches, half in shadow, with a sly, watchful look. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: black, eyes: green, fur: smoky grey with dark leopard rosettes, expression: mischievous.\n\nGEAR\nwearing leather armour, carrying a pair of daggers, accessories: hood, satchel.\n\nSCENE\nFraming: medium shot, framed from the waist up. Pose: crouched and alert. Setting: ruined city. Lighting: moonlight.\n\nSTYLE\nDigital concept art.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "Still a big cat rather than a house cat: smoky grey fur with dark rosettes, green eyes, braided black hair and a broad leopard face. She crouches on a ruined wall in the moonlight with a curved dagger, pouches and a satchel, her hood down around her neck. Nano Banana once more ignored the waist-up framing and showed her almost full length so the crouch fits.",
+  "alt": "AI-generated concept art of a snow-leopard-like cat-folk rogue with smoky grey fur, dark rosettes, green eyes and braided black hair, in dark leather armour with pouches and a satchel, crouched on a ruined wall at night holding a curved dagger"
  },
  {
   "slug": "03-faerie-sorcerer",
@@ -103,7 +101,7 @@
  {
   "slug": "04-tiefling-warlock",
   "title": "Tiefling Warlock",
-  "description": "A crimson-skinned tiefling warlock glancing over her shoulder in a firelit tavern, by Nano Banana 2.1. The D&D prompt, and the skin colour that finally landed.",
+  "description": "A crimson-skinned tiefling warlock glancing over her shoulder in a firelit tavern, by Nano Banana 2.1. The D&D prompt, and the glowing markings it gave her.",
   "settings": {
    "ruleset": "D&D 5e",
    "ancestry": "Tiefling",
@@ -129,10 +127,9 @@
    "target-model": "Most models (GPT Image, Seedream, etc.)"
   },
   "model": "Nano Banana 2.1",
-  "prompt": "Generate an image.\n\nSUBJECT\nAn adult, athletic female tiefling with curling horns, a long pointed tail, and solid-coloured eyes, portrayed as a warlock, with eldritch markings on the skin, an eerie otherworldly glow, and a token of their patron. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: black, eyes: gold, skin: deep crimson, expression: confident.\n\nGEAR\nwearing light cloak, carrying spellbook, accessories: amulet.\n\nSCENE\nFraming: close-up portrait, head and shoulders. Pose: looking over shoulder. Setting: tavern. Lighting: warm firelight.\n\nSTYLE\nDark fantasy painting.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
-  "note": "The 'deep crimson' skin landed properly this time, where run 2 came out plum. Big curled horns, gold eyes, pale eldritch markings, a star-shaped amulet and a spellbook, and she really is looking over her shoulder at you, with her pointed tail curling behind her in the firelit tavern.",
-  "alt": "AI-generated dark fantasy painting of a crimson-skinned tiefling woman with curled horns, gold eyes and pale eldritch markings, wearing a hooded cloak and amulet and holding a spellbook, looking over her shoulder in a firelit tavern",
-  "builder_changed": true
+  "prompt": "Generate an image.\n\nSUBJECT\nAn adult, athletic female tiefling with curling horns, a long pointed tail, and solid-coloured eyes, portrayed as a warlock, with eldritch markings on the skin, an eerie otherworldly glow, and a token of their patron. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: black, eyes: gold, skin: deep crimson, expression: confident.\n\nGEAR\nwearing light cloak, carrying a spellbook, accessories: amulet.\n\nSCENE\nFraming: close-up portrait, head and shoulders. Pose: looking over shoulder. Setting: tavern. Lighting: warm firelight.\n\nSTYLE\nDark fantasy painting.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "Deep crimson skin, big curled horns, gold eyes and a pointed tail, glancing back over her shoulder with a spellbook held to her chest. The eldritch markings now glow violet to match the amulet, rather than the pale lines of run 3. The tavern behind her has a few blurred customers, even though the prompt asks for a single character.",
+  "alt": "AI-generated dark fantasy painting of a crimson-skinned tiefling woman with curled horns, gold eyes and glowing violet markings, wearing a hooded cloak and a glowing amulet and holding a spellbook, looking over her shoulder in a firelit tavern"
  },
  {
   "slug": "05-dwarf-cleric",
@@ -163,10 +160,9 @@
    "target-model": "Most models (GPT Image, Seedream, etc.)"
   },
   "model": "Seedream 5 Pro",
-  "prompt": "Generate an image.\n\nSUBJECT\nA middle-aged, stocky male dwarf, short and broad-shouldered, with a sturdy frame and a thick, braided beard, portrayed as a cleric, with a prominently displayed holy symbol, vestments worn over armour, and a soft divine glow. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: red, eyes: brown, skin: fair, expression: grim.\n\nGEAR\nwearing chain shirt, carrying warhammer, accessories: cloak, amulet.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: mountain pass. Lighting: dramatic side light.\n\nSTYLE\nClassic oil painting.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
-  "note": "A classic oil painting, almost identical in composition to Seedream's run-2 version: a braided red beard, a chain shirt under a white and gold tabard, a black cloak and a glowing holy symbol in the side light on a rocky mountain pass. This time the warhammer is unmistakably a hammer, where run 2's had an axe blade. Seedream again chose a cross-shaped symbol and a halo-like glow, though the prompt never named a faith.",
-  "alt": "AI-generated oil painting of a stern red-bearded dwarf cleric in chainmail, a white and gold tabard and black cloak, with a glowing holy symbol and a warhammer, standing on a rocky mountain pass",
-  "builder_changed": true
+  "prompt": "Generate an image.\n\nSUBJECT\nA middle-aged, stocky male dwarf, short and broad-shouldered, with a sturdy frame and a thick, braided beard, portrayed as a cleric, with a prominently displayed holy symbol, vestments worn over armour, and a soft divine glow. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: red, eyes: brown, skin: fair, expression: grim.\n\nGEAR\nwearing chain shirt, carrying a warhammer, accessories: cloak, amulet.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: mountain pass. Lighting: dramatic side light.\n\nSTYLE\nClassic oil painting.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "Seedream's third near-identical version: a braided red beard, a chain shirt under a white, green and gold tabard, a black cloak and a halo-like glow on a rocky mountain pass. The warhammer is a proper hammer again, and this time the holy symbol is a ringed cross, though the prompt never names a faith.",
+  "alt": "AI-generated oil painting of a stern red-bearded dwarf cleric in chainmail, a white and green tabard with a gold ringed cross and a black cloak, holding a warhammer on a rocky mountain pass with a halo-like glow behind his head"
  },
  {
   "slug": "06-dragonborn-paladin",
@@ -196,15 +192,14 @@
    "target-model": "Most models (GPT Image, Seedream, etc.)"
   },
   "model": "WAN 2.7 Pro",
-  "prompt": "Generate an image.\n\nSUBJECT\nAn adult, muscular male dragonborn, a tall draconic humanoid with a scaled, dragon-like head, a snout, and a powerful build, without a tail, portrayed as a paladin, in polished armour bearing a sacred emblem, with a tabard and an air of righteous resolve. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: amber, scales: burnished bronze, expression: determined.\n\nGEAR\nwearing full plate armour, carrying longsword, accessories: cloak.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: leaning on weapon. Setting: desert ruins. Lighting: rim light.\n\nSTYLE\nDigital concept art.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
-  "note": "Burnished bronze scales, amber eyes and gleaming full plate with a winged crest, resting a hand on a longsword planted in the sand of sunlit desert ruins. The extra-hand mix-up from run 2 is gone: both hands are where they should be.",
-  "alt": "AI-generated illustration of a bronze-scaled dragonborn paladin in silver full plate armour with a winged crest and a dark red cloak, resting a hand on a longsword planted in the sand of sunlit desert ruins",
-  "builder_changed": true
+  "prompt": "Generate an image.\n\nSUBJECT\nAn adult, muscular male dragonborn, a tall draconic humanoid with a scaled, dragon-like head, a snout, and a powerful build, without a tail, portrayed as a paladin, in polished armour bearing a sacred emblem, with a tabard and an air of righteous resolve. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: amber, scales: burnished bronze, expression: determined.\n\nGEAR\nwearing full plate armour, carrying a longsword, accessories: cloak.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: leaning on weapon. Setting: desert ruins. Lighting: rim light.\n\nSTYLE\nDigital concept art.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "Golden-bronze scales and swept-back horns, in dark steel full plate with a brown cloak and a leaf-like emblem on chest and tabard, one hand resting on the pommel of a longsword planted in the sand. The desert ruins are lit in warm haze; the rim light the prompt asks for is barely there.",
+  "alt": "AI-generated illustration of a bronze-scaled dragonborn paladin with swept-back horns in dark steel full plate armour and a brown cloak, resting a hand on the pommel of a longsword planted in the sand of hazy desert ruins"
  },
  {
   "slug": "07-halfling-bard",
   "title": "Halfling Bard",
-  "description": "A cheerful halfling bard with a feathered cap and rapier, anime-style by Nano Banana 2.1. The D&D prompt that was refused until one word changed.",
+  "description": "A cheerful halfling bard with a feathered cap and rapier, anime-style by Nano Banana 2.1. The D&D prompt, and the lute the model added on its own.",
   "settings": {
    "ruleset": "D&D 5e",
    "ancestry": "Halfling",
@@ -230,10 +225,9 @@
    "target-model": "Most models (GPT Image, Seedream, etc.)"
   },
   "model": "Nano Banana 2.1",
-  "prompt": "Generate an image.\n\nSUBJECT\nA young adult, slender female halfling, small and nimble, about half the height of a human, with bare, sturdy feet, portrayed as a bard, with a musical instrument close at hand, flamboyant layered clothing, and a confident, expressive bearing. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: brown, eyes: blue, skin: tan, expression: cheerful.\n\nGEAR\nwearing leather armour, carrying rapier, accessories: scarf, feathered cap.\n\nSCENE\nFraming: medium shot, framed from the waist up. Pose: relaxed stance. Setting: tavern. Lighting: warm firelight.\n\nSTYLE\nAnime-inspired.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
-  "note": "This prompt was refused outright until 'young' became 'young adult'. The result is bright and cheerful anime-style: a feathered hat, a rainbow scarf, studded leather armour, a rapier at her hip and a big grin by the tavern fire. Nano Banana added a lute on her back again, inferred from the Bard class.",
-  "alt": "AI-generated anime-style illustration of a smiling halfling bard with short brown hair and blue eyes, wearing a feathered hat, a colourful scarf and brown leather armour, with a rapier and a lute in a firelit tavern",
-  "builder_changed": true
+  "prompt": "Generate an image.\n\nSUBJECT\nA young adult, slender female halfling, small and nimble, about half the height of a human, with bare, sturdy feet, portrayed as a bard, with a musical instrument close at hand, flamboyant layered clothing, and a confident, expressive bearing. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: brown, eyes: blue, skin: tan, expression: cheerful.\n\nGEAR\nwearing leather armour, carrying a rapier, accessories: scarf, feathered cap.\n\nSCENE\nFraming: medium shot, framed from the waist up. Pose: relaxed stance. Setting: tavern. Lighting: warm firelight.\n\nSTYLE\nAnime-inspired.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "Very close to Nano Banana's run-3 bard: anime-style, a big grin, a feathered cap, a bright patterned scarf, studded leather, a rapier at her hip and a lute on her back that the prompt never asked for, inferred from the Bard class. Customers drink in the background of the firelit tavern.",
+  "alt": "AI-generated anime-style illustration of a smiling halfling bard with short brown hair and blue eyes, wearing a feathered cap, a colourful patterned scarf and studded leather armour, with a rapier and a lute in a firelit tavern"
  },
  {
   "slug": "08-leshy-druid",
@@ -263,15 +257,14 @@
    "target-model": "Most models (GPT Image, Seedream, etc.)"
   },
   "model": "Qwen Image Pro",
-  "prompt": "Generate an image.\n\nSUBJECT\nAn ageless, slender androgynous leshy, a small plant creature with a body of bark, leaves, and vines, and a gourd- or flower-like head, portrayed as a druid, dressed in natural materials like leaves, bark, and bone, with moss or vines woven into their gear. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: green, bark: mossy oak with small white blossoms, expression: serene.\n\nGEAR\nwearing no armour, just simple clothing, carrying staff, accessories: satchel.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: relaxed stance. Setting: swamp. Lighting: soft natural light.\n\nSTYLE\nWatercolour.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
-  "note": "Qwen stuck closely to its run-2 design: a bark body with moss and little white blossoms, a gourd for a head and a twisted staff in a misty swamp. The prompt now says 'no armour, just simple clothing' rather than 'wearing none', and Qwen dressed the leshy in leaves, with small bones tucked into the straps as decoration.",
-  "alt": "AI-generated watercolour of a bark-skinned leshy druid with a gourd-shaped head, green eyes and white blossoms, dressed in leaves and moss with satchels and a twisted wooden staff, standing in a misty swamp",
-  "builder_changed": true
+  "prompt": "Generate an image.\n\nSUBJECT\nAn ageless, slender androgynous leshy, a small plant creature with a body of bark, leaves, and vines, and a gourd- or flower-like head, portrayed as a druid, dressed in natural materials like leaves, bark, and bone, with moss or vines woven into their gear. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: green, bark: mossy oak with small white blossoms, expression: serene.\n\nGEAR\nwearing no armour, just simple clothing, carrying a staff, accessories: satchel.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: relaxed stance. Setting: swamp. Lighting: soft natural light.\n\nSTYLE\nWatercolour.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "Qwen's third take on the same design: a bark-and-moss body with little white blossoms, a pale green gourd for a head, now topped with a white lily, and a twisted staff in a misty swamp. It's dressed in leaves, with a woven basket for the satchel and a small bone charm on the strap.",
+  "alt": "AI-generated watercolour of a bark-skinned leshy druid with a pale green gourd-shaped head topped by a white lily, green eyes and white blossoms, dressed in leaves and moss with a woven basket and a twisted wooden staff, standing in a misty swamp"
  },
  {
   "slug": "09-tengu-alchemist",
   "title": "Tengu Alchemist",
-  "description": "A crow-like tengu alchemist with potions and a crossbow, in ink and wash by Qwen Image Pro. The Pathfinder 2e prompt, and the odd human ear Qwen gave him.",
+  "description": "A crow-like tengu alchemist with potions and a crossbow, in ink and wash by Qwen Image Pro. The Pathfinder 2e prompt, and both the goggles and spectacles Qwen drew.",
   "settings": {
    "ruleset": "Pathfinder 2e",
    "ancestry": "Tengu",
@@ -297,15 +290,14 @@
    "target-model": "Most models (GPT Image, Seedream, etc.)"
   },
   "model": "Qwen Image Pro",
-  "prompt": "Generate an image.\n\nSUBJECT\nAn adult, lanky male tengu, a bird-like humanoid with a sharp beak, feathered head, and taloned hands, portrayed as an alchemist, with bandoliers of glass vials, goggles, stained gloves, and a bubbling flask in hand. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: amber, feathers: glossy black with a blue sheen, expression: mischievous.\n\nGEAR\nwearing leather armour, carrying crossbow, accessories: satchel, spectacles.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: mid-action. Setting: ruined city. Lighting: magical glow.\n\nSTYLE\nInk and wash.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
-  "note": "Glossy black feathers with a blue sheen, a hooked beak, amber eyes, a crossbow on his back and a bandolier of potions, with a bubbling flask in one hand. The spectacles became brass goggles again, and Qwen gave him a pointed, human-looking ear on his bird head.",
-  "alt": "AI-generated ink-and-wash illustration of a crow-like tengu alchemist with glossy black and blue feathers, amber eyes and brass goggles, wearing a leather vest with potion vials and holding a smoking flask in ruined city streets",
-  "builder_changed": true
+  "prompt": "Generate an image.\n\nSUBJECT\nAn adult, lanky male tengu, a bird-like humanoid with a sharp beak, feathered head, and taloned hands, portrayed as an alchemist, with bandoliers of glass vials, goggles, stained gloves, and a bubbling flask in hand. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: amber, feathers: glossy black with a blue sheen, expression: mischievous.\n\nGEAR\nwearing leather armour, carrying a crossbow, accessories: satchel, spectacles.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: mid-action. Setting: ruined city. Lighting: magical glow.\n\nSTYLE\nInk and wash.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "Glossy black feathers with a blue sheen, a hooked beak and amber eyes, holding up a glowing green flask, with a crossbow on his back and a bandolier of potion vials. This time Qwen gave him both: brass goggles pushed up on his head and the round spectacles the prompt asked for.",
+  "alt": "AI-generated ink-and-wash illustration of a crow-like tengu alchemist with glossy black and blue feathers, amber eyes, brass goggles and round spectacles, wearing leather with potion vials and holding a glowing green flask in ruined city streets, a crossbow on his back"
  },
  {
   "slug": "10-lizardfolk-ranger",
   "title": "Lizardfolk Ranger",
-  "description": "A green-scaled lizardfolk ranger with a longbow in a misty swamp, by WAN 2.7 Pro. The full Pathfinder 2e prompt and how it improved on an earlier attempt.",
+  "description": "A green-scaled lizardfolk ranger with a longbow in a misty swamp, by WAN 2.7 Pro. The full Pathfinder 2e prompt and the one thing WAN added.",
   "settings": {
    "ruleset": "Pathfinder 2e",
    "ancestry": "Lizardfolk",
@@ -329,15 +321,14 @@
    "target-model": "Most models (GPT Image, Seedream, etc.)"
   },
   "model": "WAN 2.7 Pro",
-  "prompt": "Generate an image.\n\nSUBJECT\nAn adult, athletic female lizardfolk, a reptilian humanoid with a long snout, sharp teeth, and a thick tail, portrayed as a ranger, in weathered, earth-toned travel layers, with a quiver, a hunting knife, and road-worn boots. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: gold, scales: green, expression: wary.\n\nGEAR\nwearing studded leather armour, carrying longbow, accessories: hood.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: crouched and alert. Setting: swamp. Lighting: overcast daylight.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
-  "note": "A big improvement on run 2: the hood is up, she wears studded leather armour, and the stray spear point is gone. Green scales, gold eyes, a longbow and quiver, and a long tail trailing through the swamp. She's in a low, wary half-crouch rather than fully crouched.",
-  "alt": "AI-generated illustration of a green-scaled lizardfolk ranger with gold eyes and a long tail, wearing a hood and studded leather armour, holding a longbow in a wary half-crouch beside a misty swamp",
-  "builder_changed": true
+  "prompt": "Generate an image.\n\nSUBJECT\nAn adult, athletic female lizardfolk, a reptilian humanoid with a long snout, sharp teeth, and a thick tail, portrayed as a ranger, in weathered, earth-toned travel layers, with a quiver, a hunting knife, and road-worn boots. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: gold, scales: green, expression: wary.\n\nGEAR\nwearing studded leather armour, carrying a longbow, accessories: hood.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: crouched and alert. Setting: swamp. Lighting: overcast daylight.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "Green scales, gold eyes and a long tail, hood up, in studded leather with metal pauldrons and a longbow and quiver, in a wary half-crouch among the swamp roots. WAN added a hunting knife in her other hand that the prompt didn't ask for.",
+  "alt": "AI-generated illustration of a green-scaled lizardfolk ranger with gold eyes and a long tail, wearing a hood and studded leather armour, holding a longbow and a knife in a wary half-crouch among swamp roots"
  },
  {
   "slug": "11-undead-wizard",
   "title": "Undead Wizard",
-  "description": "A gaunt undead wizard with glowing eyes among drifting runes in a dungeon, by Seedream 5 Pro. The full prompt, and how it made Seedream repeat itself.",
+  "description": "A gaunt undead wizard casting rings of glowing runes in a dungeon, by Seedream 5 Pro. The full prompt, and the pose that finally looks like a spell.",
   "settings": {
    "ruleset": "Generic Fantasy",
    "ancestry": "Undead",
@@ -363,10 +354,9 @@
    "target-model": "Most models (GPT Image, Seedream, etc.)"
   },
   "model": "Seedream 5 Pro",
-  "prompt": "Generate an image.\n\nSUBJECT\nAn elderly, slender male undead humanoid with gaunt, withered features, hollow cheeks, and an unnatural pallor, portrayed as a wizard, with ink-stained fingers, a satchel of scrolls, and faint arcane sigils glowing in the air nearby. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: white, eyes: glowing, skin: grey, expression: haunted.\n\nGEAR\nwearing ceremonial vestments, carrying spellbook, accessories: circlet, amulet.\n\nSCENE\nFraming: close-up portrait, head and shoulders. Pose: casting a spell. Setting: dungeon. Lighting: magical glow.\n\nSTYLE\nDark fantasy painting.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
-  "note": "Seedream produced almost the same composition as in run 2, which shows how strongly a detailed prompt steers it: glowing white eyes, grey dead skin, dark fingertips, a circlet, an amulet, a bag of scrolls and runes drifting in the dungeon air. As before, the 'casting' pose is more of a raised hand than a spell.",
-  "alt": "AI-generated dark fantasy painting of a gaunt undead wizard with glowing white eyes, grey skin and long white hair, wearing a circlet and embroidered vestments, raising a clawed hand among glowing runes in a stone dungeon",
-  "builder_changed": true
+  "prompt": "Generate an image.\n\nSUBJECT\nAn elderly, slender male undead humanoid with gaunt, withered features, hollow cheeks, and an unnatural pallor, portrayed as a wizard, with ink-stained fingers, a satchel of scrolls, and faint arcane sigils glowing in the air nearby. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: white, eyes: glowing, skin: grey, expression: haunted.\n\nGEAR\nwearing ceremonial vestments, carrying a spellbook, accessories: circlet, amulet.\n\nSCENE\nFraming: close-up portrait, head and shoulders. Pose: casting a spell. Setting: dungeon. Lighting: magical glow.\n\nSTYLE\nDark fantasy painting.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "A new composition from Seedream this time: grey dead skin, glowing white eyes, long white hair and a circlet, holding a spellbook with a glowing rune on its cover. The 'casting' pose finally looks like casting, with rings of glowing runes around his raised hand in the dark dungeon.",
+  "alt": "AI-generated dark fantasy painting of a gaunt undead wizard with glowing white eyes, grey skin and long white hair, wearing a circlet, amulet and embroidered vestments, holding a glowing spellbook and raising a clawed hand among rings of glowing runes in a stone dungeon"
  },
  {
   "slug": "12-orc-barbarian",
@@ -460,10 +450,9 @@
    "target-model": "Most models (GPT Image, Seedream, etc.)"
   },
   "model": "Seedream 5 Pro",
-  "prompt": "Generate an image.\n\nSUBJECT\nAn ageless, heavy androgynous warforged, a living construct built for war, its body made of interlocking metal and stone plates over bundles of wood-like fibres, with a hairless, helmet-like head and a simple, mask-like face, portrayed as a paladin, in polished armour bearing a sacred emblem, with a tabard and an air of righteous resolve. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: glowing, plating: grey, expression: serene.\n\nGEAR\nwearing ceremonial vestments, carrying longsword.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: castle courtyard. Lighting: dramatic side light.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
-  "note": "A construct, not a knight in armour: bundles of wood-like fibres show at every joint, with stone and metal plates over them and a smooth, helmet-like head with glowing eyes. The paladin's white tabard with a sun emblem sits over the plating. Seedream added a second sword, sheathed across the body, that the prompt didn't ask for.",
-  "alt": "AI-generated painterly illustration of a warforged paladin, a construct of stone and metal plates over bundled wood-like fibres with a helmet-like head and glowing eyes, wearing a white tabard with a gold sun emblem and holding a longsword in a castle courtyard",
-  "builder_changed": true
+  "prompt": "Generate an image.\n\nSUBJECT\nAn ageless, heavy androgynous warforged, a living construct built for war, its body made of interlocking metal and stone plates over bundles of wood-like fibres, with a hairless, helmet-like head and a simple, mask-like face, portrayed as a paladin, bearing a sacred emblem, with a tabard and an air of righteous resolve. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: glowing, plating: grey, expression: serene.\n\nGEAR\nwearing ceremonial vestments, carrying a longsword.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: castle courtyard. Lighting: dramatic side light.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "The vestments fix worked: the plating is his own stone-and-metal body, with wood-like fibres at the joints, and over it he wears only a red stole and a dark robe panel with gold emblems and a black cloak. No added armour, and just the one longsword this time, where run 3 had a second.",
+  "alt": "AI-generated painterly illustration of a warforged paladin, a construct of stone plates over wood-like fibres with a smooth helmet-like head and glowing eyes, wearing a red stole, a dark robe panel with gold emblems and a black cloak, holding a longsword in a castle courtyard"
  },
  {
   "slug": "15-tabaxi-rogue",
@@ -490,15 +479,14 @@
    "target-model": "Most models (GPT Image, Seedream, etc.)"
   },
   "model": "Seedream 5 Pro",
-  "prompt": "Generate an image.\n\nSUBJECT\nA young adult, slender female tabaxi, a feline humanoid with the face of a wild cat such as a jaguar or leopard rather than a house cat, with fur patterned in spots or stripes, slit pupils, whiskers, pointed ears, retractable claws, and a long tail, portrayed as a rogue, in dark, close-fitting clothing with hidden blades and pouches, half in shadow, with a sly, watchful look. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: black, eyes: green, fur: tan, expression: mischievous.\n\nGEAR\nwearing leather armour, carrying dagger pair.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: crouched and alert. Setting: ruined city. Lighting: moonlight.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
-  "note": "A wild cat, as the description asks: leopard rosettes on tan fur, a leopard's face with whiskers and green eyes, claws and a long spotted tail. Daggers in her belt and hand, dark leather and a scarf, under a full moon in the ruins. The pose is closer to kneeling than crouched.",
-  "alt": "AI-generated painterly illustration of a tabaxi rogue, a leopard-spotted cat woman with green eyes, black hair, claws and a long spotted tail, in dark leather with daggers, kneeling in moonlit city ruins",
-  "builder_changed": true
+  "prompt": "Generate an image.\n\nSUBJECT\nA young adult, slender female tabaxi, a feline humanoid with the face of a wild cat such as a jaguar or leopard rather than a house cat, with fur patterned in spots or stripes, slit pupils, whiskers, pointed ears, retractable claws, and a long tail, portrayed as a rogue, in dark, close-fitting clothing with hidden blades and pouches, half in shadow, with a sly, watchful look. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: black, eyes: green, fur: tan, expression: mischievous.\n\nGEAR\nwearing leather armour, carrying a pair of daggers.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: crouched and alert. Setting: ruined city. Lighting: moonlight.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "Leopard rosettes on tan fur, green eyes, shaggy black hair and a long spotted tail, in dark leather. 'A pair of daggers' landed: she holds one in each hand, and the crouch is a proper low, prowling one this time, under a full moon in the ruins.",
+  "alt": "AI-generated painterly illustration of a tabaxi rogue, a leopard-spotted cat woman with green eyes, black hair and a long spotted tail, in dark leather with a dagger in each hand, crouched low in moonlit city ruins"
  },
  {
   "slug": "16-goliath-fighter",
   "title": "Goliath Fighter",
-  "description": "A seven-foot goliath fighter towering over tavern customers, by Nano Banana 2.1. The D&D prompt, and why it took three attempts to make his height show.",
+  "description": "A seven-foot goliath fighter in a busy firelit tavern, by Nano Banana 2.1. The D&D prompt that lets other people in the scene to show his height.",
   "settings": {
    "ruleset": "D&D 5e",
    "ancestry": "Goliath",
@@ -520,10 +508,9 @@
    "target-model": "Most models (GPT Image, Seedream, etc.)"
   },
   "model": "Nano Banana 2.1",
-  "prompt": "Generate an image.\n\nSUBJECT\nAn adult, muscular male goliath, a humanoid of giant descent standing seven to eight feet tall, towering over the people and doorways around them, with skin marked by darker, stone-like patches, portrayed as a fighter, in well-maintained armour, with the disciplined bearing of a trained soldier. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: bald, eyes: amber, skin: grey, expression: determined.\n\nGEAR\nwearing half-plate armour, carrying a massive two-handed greataxe with a long haft and a broad, heavy blade.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: tavern. Lighting: warm firelight.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
-  "note": "Third attempt. In an empty mountain pass (Seedream) nothing showed his seven-to-eight-foot height, so we moved him to a tavern, where there are people and doorways to compare him with. Seedream still left the tavern empty, but Nano Banana filled it with customers despite the prompt asking for a single character, and he clearly towers over them. The greataxe is finally right too: long-hafted and double-bladed. The stone-like patches on his skin are fainter than in Seedream's versions, showing mainly on his head.",
-  "alt": "AI-generated painterly illustration of a towering, bald, grey-skinned goliath fighter in half-plate armour, resting a long-hafted double-bladed greataxe on the floor of a firelit tavern, with much smaller customers drinking at tables behind him",
-  "builder_changed": true
+  "prompt": "Generate an image.\n\nSUBJECT\nAn adult, muscular male goliath, a humanoid of giant descent standing seven to eight feet tall, towering over the people and doorways around them, with skin marked by darker, stone-like patches, portrayed as a fighter, in well-maintained armour, with the disciplined bearing of a trained soldier. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: bald, eyes: amber, skin: grey, expression: determined.\n\nGEAR\nwearing half-plate armour, carrying a massive two-handed greataxe with a long haft and a broad, heavy blade.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: tavern. Lighting: warm firelight.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single main character, clearly the focus of the image; other people may appear in the background, smaller, to show their size. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "Now that the prompt allows people in the background, Nano Banana filled the tavern again. He's bald and grey with darker stone-like patches, in half-plate, holding a long-hafted double-bladed greataxe. The drinkers are seated and further back, so his height reads less clearly than in run 3, though his head nearly reaches the ceiling beams.",
+  "alt": "AI-generated painterly illustration of a towering, bald, grey-skinned goliath fighter with stone-like patches in half-plate armour, holding a long-hafted double-bladed greataxe in a firelit tavern, with customers drinking at tables behind him"
  },
  {
   "slug": "17-orc-ranger",
@@ -550,9 +537,8 @@
    "target-model": "Most models (GPT Image, Seedream, etc.)"
   },
   "model": "Seedream 5 Pro",
-  "prompt": "Generate an image.\n\nSUBJECT\nAn adult, athletic female orc with prominent tusks, a heavy brow, and a broad, powerful build, portrayed as a ranger, in weathered, earth-toned travel layers, with a quiver, a hunting knife, and road-worn boots. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: black, eyes: amber, skin: green, expression: wary.\n\nGEAR\nwearing studded leather armour, carrying longbow.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: looking over shoulder. Setting: forest. Lighting: soft natural light.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
-  "note": "Green skin, tusks, pointed ears and amber eyes, in studded leather over earth-toned travel layers, with a longbow, a quiver of arrows and a hunting knife, all from the prompt. 'Looking over shoulder' came out as a slight turn towards the viewer.",
-  "alt": "AI-generated painterly illustration of a green-skinned orc woman ranger with tusks, pointed ears and long black hair, in studded leather and a hooded travel cloak, holding a longbow and a knife, with a quiver on her back in a sunlit forest",
-  "builder_changed": true
+  "prompt": "Generate an image.\n\nSUBJECT\nAn adult, athletic female orc with prominent tusks, a heavy brow, and a broad, powerful build, portrayed as a ranger, in weathered, earth-toned travel layers, with a quiver, a hunting knife, and road-worn boots. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: black, eyes: amber, skin: green, expression: wary.\n\nGEAR\nwearing studded leather armour, carrying a longbow.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: looking over shoulder. Setting: forest. Lighting: soft natural light.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "Green skin, tusks, pointed ears and long braided black hair, in studded leather with a longbow, a quiver on her back and a hunting knife at her belt. 'Looking over shoulder' came out properly this time: she has her back half to us and glances round, in a sunlit forest.",
+  "alt": "AI-generated painterly illustration of a green-skinned orc woman ranger with tusks, pointed ears and long black braids, in studded leather with a longbow, a quiver and a knife, looking back over her shoulder in a sunlit forest"
  }
 ]

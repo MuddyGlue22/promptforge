@@ -26,6 +26,9 @@ Earlier runs of the gallery, kept for a future write-up on how the builder and t
 - Builder fixes that came out of this run, and prompted run 4: weapons without an article ("carrying longsword"), a paladin in vestments also told to wear polished armour, and "a single character" leaving goliaths with nothing to stand next to.
 - `characters.json` and `comparisons.json` are the live data at the end of the run (commit `dc6fc10`); `prompts.md` is the run-3 prompt sheet.
 
-## Run 4
+## Run 4: OpenMov (9 December 2026)
 
-In progress. Sources go in `gallery/run4/`; see `gallery/prompts.md`.
+- The 14 characters whose prompts changed with the 9 December builder fixes (weapon articles, no armour wording over vestments, room for tall folk), each on the same model as before, plus both Dwarf Warrior comparisons (6 images). Paid credits.
+- Clank Guardian was refused once by OpenMov's adult-content check; the identical prompt went through on the second try.
+- From the Undead Wizard on, Seedream was run at 3:4 instead of 2:3 by mistake (same model, Seedream 5 Pro), so those images are 1776x2368 JPEGs; Clank Guardian and Dwarf Cleric are 2:3 PNGs (1680x2512). WAN and Qwen came back at 1672x2508 apart from the Dragonborn (1365x2048).
+- Sources are in `gallery/run4/` (not tracked) and live in `gallery/images/`; the sheet is `gallery/prompts.md`.
