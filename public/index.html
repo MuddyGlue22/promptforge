@@ -288,6 +288,20 @@ const CLASS_DETAILS = {
   "Champion": "in shining armour bearing a deity's emblem, with a shield raised protectively"
 };
 
+// Choices under Armour that are not armour at all.
+const NOT_ARMOUR = ["Cloth robes", "Light cloak", "Ceremonial vestments", "None"];
+
+// Classes whose usual look mentions armour, described without it, so a paladin in
+// ceremonial vestments is not also told to wear polished armour.
+const CLASS_DETAILS_UNARMOURED = {
+  "Guardian": "braced behind a heavy shield, broad-shouldered and firmly planted",
+  "Seraph": "marked with holy symbols, surrounded by a faint radiant light",
+  "Cleric": "with a prominently displayed holy symbol, flowing vestments, and a soft divine glow",
+  "Fighter": "with the disciplined bearing of a trained soldier",
+  "Paladin": "bearing a sacred emblem, with a tabard and an air of righteous resolve",
+  "Champion": "bearing a deity's emblem, with a shield raised protectively"
+};
+
 // Armour names that are ambiguous on their own ("wearing leather", "wearing none").
 const ARMOUR_DETAILS = {
   "Leather": "leather armour",
@@ -298,10 +312,18 @@ const ARMOUR_DETAILS = {
 };
 
 // Weapons that models tend to shrink or misread get a fuller description.
+// Any other weapon gets its plain name with an article ("a longsword").
 const WEAPON_DETAILS = {
   "Greataxe": "a massive two-handed greataxe with a long haft and a broad, heavy blade",
-  "Glaive": "a glaive, a long polearm topped with a single curved blade"
+  "Glaive": "a glaive, a long polearm topped with a single curved blade",
+  "Dagger pair": "a pair of daggers"
 };
+
+function weaponText(weapon) {
+  if (WEAPON_DETAILS[weapon]) return WEAPON_DETAILS[weapon];
+  const name = weapon.toLowerCase();
+  return `${indefinite(name)} ${name}`;
+}
 
 // A miniature only reads as one when the whole figure and its base are in view.
 const MINIATURE_STYLE = "Painted miniature";
@@ -476,14 +498,22 @@ function classDescription() {
     return custom ? `${indefinite(custom)} ${custom}` : "a unique adventurer";
   }
   const name = choice.toLowerCase();
-  const cues = CLASS_DETAILS[choice];
+  const unarmoured = NOT_ARMOUR.includes($("armour").value);
+  const cues = (unarmoured && CLASS_DETAILS_UNARMOURED[choice]) || CLASS_DETAILS[choice];
   return `${indefinite(name)} ${name}` + (cues ? `, ${cues}` : "");
 }
 
 // FLUX treats every word as something to include, so "no logos" can add a logo.
 // For FLUX, describe the clean result instead of listing what to avoid.
+// Their descriptions say they tower over people nearby, but "a single character"
+// made models leave the scene empty, so nothing showed their height.
+const TALL_ANCESTRIES = ["Goliath", "Giant"];
+
 function requirementsText() {
-  const base = "A single character, clearly the focus of the image. Correct anatomy with natural hands. ";
+  const focus = TALL_ANCESTRIES.includes($("ancestry").value)
+    ? "A single main character, clearly the focus of the image; other people may appear in the background, smaller, to show their size. "
+    : "A single character, clearly the focus of the image. ";
+  const base = focus + "Correct anatomy with natural hands. ";
   if ($("target-model").value === "FLUX") {
     return base + "Clean, unmarked artwork: the corners and edges show only the scene itself.";
   }
@@ -523,7 +553,7 @@ function buildPrompt() {
   
   const weapon = $("weapon").value;
   const handsPart = weapon === "None visible" ? "empty hands"
-    : `carrying ${WEAPON_DETAILS[weapon] || weapon.toLowerCase()}`;
+    : `carrying ${weaponText(weapon)}`;
   const accessories = [...$("accessories").querySelectorAll("input:checked")].map(cb => cb.value);
   const armour = $("armour").value;
   const gear = [`wearing ${ARMOUR_DETAILS[armour] || armour.toLowerCase()}`, handsPart];
