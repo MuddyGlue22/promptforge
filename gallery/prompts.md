@@ -1,8 +1,8 @@
-# Gallery prompts (OpenMov), third run
+# Gallery prompts (OpenMov), fourth run
 
-13 characters, regenerated from the live builder on 22 November 2026 so every prompt includes this week's fixes (big-cat Katari, insectile Faerie, two-handed greataxe, full-body miniatures and more). Same model for each character as last time, so the gallery shows what the builder changes did.
+20 images, made from the live builder on 9 December 2026: the 14 characters whose prompts changed with this week's builder fixes, plus both Dwarf Warrior comparisons (6 images). Same model for each image as last time, so the gallery shows what the builder changes did. Faerie Sorcerer, Orc Barbarian and Dwarf Warrior Miniature are already current and keep their images.
 
-**Updated mid-run (22 November):** armour now reads "leather armour", "full plate armour" and so on, "no armour" no longer reads as "wearing none", "Young" says "young adult", and the Barbarian lost "bare" (the Halfling Bard and Orc Barbarian were refused by content filters). Use these prompts, and **regenerate anything you made from the earlier version** of this file, except the Tiefling Warlock, Dwarf Cleric and Undead Wizard, which didn't change.
+What changed in the builder: weapons get an article ("carrying a longsword", "a pair of daggers"); paladins and similar classes in vestments or robes are no longer also described in armour; goliaths and giants may have smaller people in the background. The comparisons also pick up two older fixes: "full plate armour" instead of "plate", and the fuller greataxe description.
 
 ## Before you start
 
@@ -12,28 +12,41 @@
 
 ## For every image
 
-- Paste the prompt exactly as written. (Each section also has a builder link that loads the same settings, if you'd rather copy from there; it gives the identical prompt.)
+- Paste the prompt exactly as written. (Each section also has a builder link that loads the same settings; it gives the identical prompt.)
 - Aspect ratio **2:3 portrait** where the model offers it; otherwise the closest portrait ratio.
 - **Download the original file and keep it untouched.** Don't screenshot, re-save, convert or rename the extension. The gallery links each original as proof nothing was retouched.
-- Save each download into **`gallery/run3/`** as `<file name>.<extension it came with>` (comparison images go in `gallery/run3/compare/`). Or just leave them in Downloads and tell me which is which: I can tell Seedream and Nano Banana apart by image size, and only need to ask about Qwen vs WAN.
-- The previous runs are kept in `gallery/archive/` (see its README), and the live gallery keeps showing run 2 until run 3 is complete.
-- If you switch model or change anything, note it so the gallery notes stay accurate.
+- Save each download into **`gallery/run4/`** as `<file name>.<extension it came with>` (comparison images go in `gallery/run4/compare/`). Or just leave them in Downloads and tell me which is which: I can tell Seedream and Nano Banana apart by image size, and only need to ask about Qwen vs WAN.
+- Run 3 is archived in `gallery/archive/run3-openmov/`; the live gallery keeps showing it until run 4 is in.
+- If you switch model, re-roll, or anything gets refused, note it so the gallery notes stay accurate.
 
-| # | Character | Model | What's new since last run |
+## Worth watching
+
+- **Goliath Fighter**: does Nano Banana keep putting people in the tavern now that the prompt allows them, and does his height still read?
+- **Greataxes** (both comparisons): the wording is unchanged from run 3, where Seedream still drew it small. Note how big it comes out on each model.
+- **Warforged Paladin**: without "polished armour" in the class text, does Seedream still add plating over the vestments?
+
+| # | Image | Model | What's new |
 |---|---|---|---|
-| 1 | Clank Guardian | Seedream 5 Pro | Prompt unchanged; fresh roll |
-| 2 | Katari Rogue | Nano Banana 2.1 | Big-cat Katari, leopard-rosette fur, "young adult" |
-| 3 | Faerie Sorcerer | Qwen Image Pro | Insectile Faerie (rulebook) |
-| 4 | Tiefling Warlock | Nano Banana 2.1 | Prompt unchanged; fresh roll |
-| 5 | Dwarf Cleric | Seedream 5 Pro | Prompt unchanged; fresh roll |
-| 6 | Dragonborn Paladin | WAN 2.7 Pro | Prompt unchanged; fresh roll |
-| 7 | Halfling Bard | Nano Banana 2.1 | "Young" now says "young adult" (was refused by the content filter) |
-| 8 | Leshy Druid | Qwen Image Pro | Prompt unchanged; fresh roll |
-| 9 | Tengu Alchemist | Qwen Image Pro | Prompt unchanged; fresh roll |
-| 10 | Lizardfolk Ranger | WAN 2.7 Pro | Prompt unchanged; fresh roll |
-| 11 | Undead Wizard | Seedream 5 Pro | Prompt unchanged; fresh roll |
-| 12 | Orc Barbarian | WAN 2.7 Pro | Two-handed greataxe wording |
-| 13 | Dwarf Warrior Miniature | Seedream 5 Pro | Already current; optional |
+| 1 | Clank Guardian | Seedream 5 Pro | "a warhammer" (article added); otherwise a fresh roll |
+| 2 | Katari Rogue | Nano Banana 2.1 | "a pair of daggers" instead of "dagger pair" |
+| 3 | Tiefling Warlock | Nano Banana 2.1 | "a spellbook" (article added); otherwise a fresh roll |
+| 4 | Dwarf Cleric | Seedream 5 Pro | "a warhammer" (article added); otherwise a fresh roll |
+| 5 | Dragonborn Paladin | WAN 2.7 Pro | "a longsword" (article added); otherwise a fresh roll |
+| 6 | Halfling Bard | Nano Banana 2.1 | "a rapier" (article added); otherwise a fresh roll |
+| 7 | Leshy Druid | Qwen Image Pro | "a staff" (article added); otherwise a fresh roll |
+| 8 | Tengu Alchemist | Qwen Image Pro | "a crossbow" (article added); otherwise a fresh roll |
+| 9 | Lizardfolk Ranger | WAN 2.7 Pro | "a longbow" (article added); otherwise a fresh roll |
+| 10 | Undead Wizard | Seedream 5 Pro | "a spellbook" (article added); otherwise a fresh roll |
+| 11 | Warforged Paladin | Seedream 5 Pro | No longer told to wear polished armour over the vestments; "a longsword" |
+| 12 | Tabaxi Rogue | Seedream 5 Pro | "a pair of daggers" instead of "dagger pair" |
+| 13 | Goliath Fighter | Nano Banana 2.1 | Smaller people allowed in the background to show his height |
+| 14 | Orc Ranger | Seedream 5 Pro | "a longbow" (article added); otherwise a fresh roll |
+| 15 | Dwarf Warrior comparison | Seedream 5 Pro | "full plate armour"; full greataxe description |
+| 16 | Dwarf Warrior comparison | Nano Banana 2.1 | "full plate armour"; full greataxe description |
+| 17 | Dwarf Warrior comparison | Qwen Image Pro | "full plate armour"; full greataxe description |
+| 18 | Dwarf Warrior comparison | WAN 2.7 Pro | "full plate armour"; full greataxe description |
+| 19 | Dwarf Warrior Miniature comparison | Seedream 5 Pro | "full plate armour" |
+| 20 | Dwarf Warrior Miniature comparison | Nano Banana 2.1 | "full plate armour" |
 
 ## 1. Clank Guardian
 
@@ -52,7 +65,7 @@ APPEARANCE
 eyes: glowing, metal plating: weathered bronze with green verdigris, expression: determined.
 
 GEAR
-wearing full plate armour, carrying warhammer, accessories: pauldron, tabard.
+wearing full plate armour, carrying a warhammer, accessories: pauldron, tabard.
 
 SCENE
 Framing: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: castle courtyard. Lighting: overcast daylight.
@@ -68,7 +81,6 @@ A single character, clearly the focus of the image. Correct anatomy with natural
 
 - **File name:** `02-katari-rogue`
 - **Model:** Nano Banana 2.1
-- **Changed:** fur is now "smoky grey with dark leopard rosettes" (was "grey tabby").
 - **Settings:** Daggerheart · Digital concept art · Waist up
 - **Builder link:** https://tavernportraits.com/?ruleset=Daggerheart&ancestry=Katari&class=Rogue&gender=Female&age=Young&build=Slender&hair=Black&eyes=Green&skin=Other&skin-other=smoky+grey+with+dark+leopard+rosettes&expression=Mischievous&weapon=Dagger+pair&armour=Leather&accessories=Hood%2CSatchel&framing=Waist+up&setting=Ruined+city&lighting=Moonlight&pose=Crouched+and+alert&style=Digital+concept+art&target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29
 
@@ -82,7 +94,7 @@ APPEARANCE
 hair: black, eyes: green, fur: smoky grey with dark leopard rosettes, expression: mischievous.
 
 GEAR
-wearing leather armour, carrying dagger pair, accessories: hood, satchel.
+wearing leather armour, carrying a pair of daggers, accessories: hood, satchel.
 
 SCENE
 Framing: medium shot, framed from the waist up. Pose: crouched and alert. Setting: ruined city. Lighting: moonlight.
@@ -94,36 +106,7 @@ REQUIREMENTS
 A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
 ```
 
-## 3. Faerie Sorcerer
-
-- **File name:** `03-faerie-sorcerer`
-- **Model:** Qwen Image Pro
-- **Settings:** Daggerheart · Watercolour · Three-quarter
-- **Builder link:** https://tavernportraits.com/?ruleset=Daggerheart&ancestry=Faerie&class=Sorcerer&gender=Non-binary&age=Ageless&build=Slender&hair=Silver&eyes=Violet&skin=Pale&expression=Serene&weapon=None+visible&armour=Cloth+robes&accessories=Circlet&framing=Three-quarter&setting=Forest&lighting=Magical+glow&pose=Casting+a+spell&style=Watercolour&target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29
-
-```text
-Generate an image.
-
-SUBJECT
-An ageless, slender non-binary faerie, a winged humanoid with membranous, insect-like wings and subtle insectile features, portrayed as a sorcerer, with raw magic crackling around their hands and subtle signs of a magical bloodline in their features. A fantasy tabletop RPG character.
-
-APPEARANCE
-hair: silver, eyes: violet, skin: pale, expression: serene.
-
-GEAR
-wearing cloth robes, empty hands, accessories: circlet.
-
-SCENE
-Framing: three-quarter shot, framed from the knees up. Pose: casting a spell. Setting: forest. Lighting: magical glow.
-
-STYLE
-Watercolour.
-
-REQUIREMENTS
-A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
-```
-
-## 4. Tiefling Warlock
+## 3. Tiefling Warlock
 
 - **File name:** `04-tiefling-warlock`
 - **Model:** Nano Banana 2.1
@@ -140,7 +123,7 @@ APPEARANCE
 hair: black, eyes: gold, skin: deep crimson, expression: confident.
 
 GEAR
-wearing light cloak, carrying spellbook, accessories: amulet.
+wearing light cloak, carrying a spellbook, accessories: amulet.
 
 SCENE
 Framing: close-up portrait, head and shoulders. Pose: looking over shoulder. Setting: tavern. Lighting: warm firelight.
@@ -152,7 +135,7 @@ REQUIREMENTS
 A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
 ```
 
-## 5. Dwarf Cleric
+## 4. Dwarf Cleric
 
 - **File name:** `05-dwarf-cleric`
 - **Model:** Seedream 5 Pro
@@ -169,7 +152,7 @@ APPEARANCE
 hair: red, eyes: brown, skin: fair, expression: grim.
 
 GEAR
-wearing chain shirt, carrying warhammer, accessories: cloak, amulet.
+wearing chain shirt, carrying a warhammer, accessories: cloak, amulet.
 
 SCENE
 Framing: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: mountain pass. Lighting: dramatic side light.
@@ -181,7 +164,7 @@ REQUIREMENTS
 A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
 ```
 
-## 6. Dragonborn Paladin
+## 5. Dragonborn Paladin
 
 - **File name:** `06-dragonborn-paladin`
 - **Model:** WAN 2.7 Pro
@@ -198,7 +181,7 @@ APPEARANCE
 eyes: amber, scales: burnished bronze, expression: determined.
 
 GEAR
-wearing full plate armour, carrying longsword, accessories: cloak.
+wearing full plate armour, carrying a longsword, accessories: cloak.
 
 SCENE
 Framing: three-quarter shot, framed from the knees up. Pose: leaning on weapon. Setting: desert ruins. Lighting: rim light.
@@ -210,7 +193,7 @@ REQUIREMENTS
 A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
 ```
 
-## 7. Halfling Bard
+## 6. Halfling Bard
 
 - **File name:** `07-halfling-bard`
 - **Model:** Nano Banana 2.1
@@ -227,7 +210,7 @@ APPEARANCE
 hair: brown, eyes: blue, skin: tan, expression: cheerful.
 
 GEAR
-wearing leather armour, carrying rapier, accessories: scarf, feathered cap.
+wearing leather armour, carrying a rapier, accessories: scarf, feathered cap.
 
 SCENE
 Framing: medium shot, framed from the waist up. Pose: relaxed stance. Setting: tavern. Lighting: warm firelight.
@@ -239,7 +222,7 @@ REQUIREMENTS
 A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
 ```
 
-## 8. Leshy Druid
+## 7. Leshy Druid
 
 - **File name:** `08-leshy-druid`
 - **Model:** Qwen Image Pro
@@ -256,7 +239,7 @@ APPEARANCE
 eyes: green, bark: mossy oak with small white blossoms, expression: serene.
 
 GEAR
-wearing no armour, just simple clothing, carrying staff, accessories: satchel.
+wearing no armour, just simple clothing, carrying a staff, accessories: satchel.
 
 SCENE
 Framing: full-body shot, the entire character visible from head to toe. Pose: relaxed stance. Setting: swamp. Lighting: soft natural light.
@@ -268,7 +251,7 @@ REQUIREMENTS
 A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
 ```
 
-## 9. Tengu Alchemist
+## 8. Tengu Alchemist
 
 - **File name:** `09-tengu-alchemist`
 - **Model:** Qwen Image Pro
@@ -285,7 +268,7 @@ APPEARANCE
 eyes: amber, feathers: glossy black with a blue sheen, expression: mischievous.
 
 GEAR
-wearing leather armour, carrying crossbow, accessories: satchel, spectacles.
+wearing leather armour, carrying a crossbow, accessories: satchel, spectacles.
 
 SCENE
 Framing: three-quarter shot, framed from the knees up. Pose: mid-action. Setting: ruined city. Lighting: magical glow.
@@ -297,7 +280,7 @@ REQUIREMENTS
 A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
 ```
 
-## 10. Lizardfolk Ranger
+## 9. Lizardfolk Ranger
 
 - **File name:** `10-lizardfolk-ranger`
 - **Model:** WAN 2.7 Pro
@@ -314,7 +297,7 @@ APPEARANCE
 eyes: gold, scales: green, expression: wary.
 
 GEAR
-wearing studded leather armour, carrying longbow, accessories: hood.
+wearing studded leather armour, carrying a longbow, accessories: hood.
 
 SCENE
 Framing: full-body shot, the entire character visible from head to toe. Pose: crouched and alert. Setting: swamp. Lighting: overcast daylight.
@@ -326,7 +309,7 @@ REQUIREMENTS
 A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
 ```
 
-## 11. Undead Wizard
+## 10. Undead Wizard
 
 - **File name:** `11-undead-wizard`
 - **Model:** Seedream 5 Pro
@@ -343,7 +326,7 @@ APPEARANCE
 hair: white, eyes: glowing, skin: grey, expression: haunted.
 
 GEAR
-wearing ceremonial vestments, carrying spellbook, accessories: circlet, amulet.
+wearing ceremonial vestments, carrying a spellbook, accessories: circlet, amulet.
 
 SCENE
 Framing: close-up portrait, head and shoulders. Pose: casting a spell. Setting: dungeon. Lighting: magical glow.
@@ -355,72 +338,131 @@ REQUIREMENTS
 A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
 ```
 
-## 12. Orc Barbarian
+## 11. Warforged Paladin
 
-- **File name:** `12-orc-barbarian`
-- **Model:** WAN 2.7 Pro
-- **Settings:** Generic Fantasy · Digital concept art · Full body
-- **Builder link:** https://tavernportraits.com/?ruleset=Generic+Fantasy&ancestry=Orc&class=Barbarian&gender=Female&age=Adult&build=Muscular&hair=Black&eyes=Brown&skin=Green&expression=Fierce&weapon=Greataxe&armour=Leather&accessories=Gauntlets%2CCloak&framing=Full+body&setting=Frozen+tundra&lighting=Dramatic+side+light&pose=Mid-action&style=Digital+concept+art&target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29
-
-```text
-Generate an image.
-
-SUBJECT
-An adult, muscular female orc with prominent tusks, a heavy brow, and a broad, powerful build, portrayed as a barbarian, draped in a heavy fur mantle, torso fully covered by their armour or clothing, with powerful arms, war paint, and a fierce, untamed look. A fantasy tabletop RPG character.
-
-APPEARANCE
-hair: black, eyes: brown, skin: green, expression: fierce.
-
-GEAR
-wearing leather armour, carrying a massive two-handed greataxe with a long haft and a broad, heavy blade, accessories: cloak, gauntlets.
-
-SCENE
-Framing: full-body shot, the entire character visible from head to toe. Pose: mid-action. Setting: frozen tundra. Lighting: dramatic side light.
-
-STYLE
-Digital concept art.
-
-REQUIREMENTS
-A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
-```
-
-## 13. Dwarf Warrior Miniature
-
-- **File name:** `13-dwarf-warrior-miniature`
+- **File name:** `14-warforged-paladin`
 - **Model:** Seedream 5 Pro
-- **Settings:** Generic Fantasy · Painted miniature · Full body
-- **Optional:** the current image already uses this exact prompt. Only re-run if you want a fresh roll.
-- **Builder link:** https://tavernportraits.com/?ruleset=Generic+Fantasy&ancestry=Dwarf&class=Warrior&gender=Male&age=Middle-aged&build=Stocky&hair=Shaved&eyes=Brown&skin=Tan&expression=Determined&weapon=Greataxe&armour=Plate&accessories=Cloak%2CPauldron%2CGauntlets%2CTabard&framing=Full+body&setting=Ruined+city&lighting=Warm+firelight&pose=Relaxed+stance&style=Painted+miniature&target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29
+- **Settings:** D&D 5e · Painterly fantasy illustration · Full body
+- **Builder link:** https://tavernportraits.com/?ruleset=D%26D+5e&ancestry=Warforged&class=Paladin&gender=Androgynous&age=Ageless&build=Heavy&eyes=Glowing&skin=Grey&expression=Serene&weapon=Longsword&armour=Ceremonial+vestments&framing=Full+body&setting=Castle+courtyard&lighting=Dramatic+side+light&pose=Standing+heroically&style=Painterly+fantasy+illustration&target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29
 
 ```text
 Generate an image.
 
 SUBJECT
-A middle-aged, stocky male dwarf, short and broad-shouldered, with a sturdy frame and a thick, braided beard, portrayed as a warrior, in practical, battle-worn gear, with visible scars and a well-used weapon. A fantasy tabletop RPG character.
+An ageless, heavy androgynous warforged, a living construct built for war, its body made of interlocking metal and stone plates over bundles of wood-like fibres, with a hairless, helmet-like head and a simple, mask-like face, portrayed as a paladin, bearing a sacred emblem, with a tabard and an air of righteous resolve. A fantasy tabletop RPG character.
 
 APPEARANCE
-hair: shaved, eyes: brown, skin: tan, expression: determined.
+eyes: glowing, plating: grey, expression: serene.
 
 GEAR
-wearing full plate armour, carrying a massive two-handed greataxe with a long haft and a broad, heavy blade, accessories: cloak, pauldron, gauntlets, tabard.
+wearing ceremonial vestments, carrying a longsword.
 
 SCENE
-Framing: full-body shot, the entire figure visible from head to toe, standing on its round base. Pose: relaxed stance. Setting: ruined city. Lighting: warm firelight.
+Framing: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: castle courtyard. Lighting: dramatic side light.
 
 STYLE
-A hand-painted tabletop miniature figure on a round base, photographed close up, with fine brushwork, crisp highlights, and the setting shown as a small painted diorama.
+Painterly fantasy illustration.
 
 REQUIREMENTS
 A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
 ```
 
-## Optional: refresh the comparisons
+## 12. Tabaxi Rogue
 
-### Dwarf Warrior: one prompt, 4 models
+- **File name:** `15-tabaxi-rogue`
+- **Model:** Seedream 5 Pro
+- **Settings:** D&D 5e · Painterly fantasy illustration · Three-quarter
+- **Builder link:** https://tavernportraits.com/?ruleset=D%26D+5e&ancestry=Tabaxi&class=Rogue&gender=Female&age=Young&build=Slender&hair=Black&eyes=Green&skin=Tan&expression=Mischievous&weapon=Dagger+pair&armour=Leather&framing=Three-quarter&setting=Ruined+city&lighting=Moonlight&pose=Crouched+and+alert&style=Painterly+fantasy+illustration&target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29
 
-- **Models:** Seedream 5 Pro, Nano Banana 2.1, Qwen Image Pro, WAN 2.7 Pro (same prompt, unchanged, on each)
-- **File names:** `compare/dwarf-warrior-seedream`, `compare/dwarf-warrior-nano-banana`, `compare/dwarf-warrior-qwen`, `compare/dwarf-warrior-wan`
-- **Why:** the greataxe wording changed, so three of the four dwarves got a hand axe last time. This is the one worth re-running.
+```text
+Generate an image.
+
+SUBJECT
+A young adult, slender female tabaxi, a feline humanoid with the face of a wild cat such as a jaguar or leopard rather than a house cat, with fur patterned in spots or stripes, slit pupils, whiskers, pointed ears, retractable claws, and a long tail, portrayed as a rogue, in dark, close-fitting clothing with hidden blades and pouches, half in shadow, with a sly, watchful look. A fantasy tabletop RPG character.
+
+APPEARANCE
+hair: black, eyes: green, fur: tan, expression: mischievous.
+
+GEAR
+wearing leather armour, carrying a pair of daggers.
+
+SCENE
+Framing: three-quarter shot, framed from the knees up. Pose: crouched and alert. Setting: ruined city. Lighting: moonlight.
+
+STYLE
+Painterly fantasy illustration.
+
+REQUIREMENTS
+A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
+```
+
+## 13. Goliath Fighter
+
+- **File name:** `16-goliath-fighter`
+- **Model:** Nano Banana 2.1
+- **Settings:** D&D 5e · Painterly fantasy illustration · Full body
+- **Builder link:** https://tavernportraits.com/?ruleset=D%26D+5e&ancestry=Goliath&class=Fighter&gender=Male&age=Adult&build=Muscular&hair=Bald&eyes=Amber&skin=Grey&expression=Determined&weapon=Greataxe&armour=Half+plate&framing=Full+body&setting=Tavern&lighting=Warm+firelight&pose=Standing+heroically&style=Painterly+fantasy+illustration&target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29
+
+```text
+Generate an image.
+
+SUBJECT
+An adult, muscular male goliath, a humanoid of giant descent standing seven to eight feet tall, towering over the people and doorways around them, with skin marked by darker, stone-like patches, portrayed as a fighter, in well-maintained armour, with the disciplined bearing of a trained soldier. A fantasy tabletop RPG character.
+
+APPEARANCE
+hair: bald, eyes: amber, skin: grey, expression: determined.
+
+GEAR
+wearing half-plate armour, carrying a massive two-handed greataxe with a long haft and a broad, heavy blade.
+
+SCENE
+Framing: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: tavern. Lighting: warm firelight.
+
+STYLE
+Painterly fantasy illustration.
+
+REQUIREMENTS
+A single main character, clearly the focus of the image; other people may appear in the background, smaller, to show their size. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
+```
+
+## 14. Orc Ranger
+
+- **File name:** `17-orc-ranger`
+- **Model:** Seedream 5 Pro
+- **Settings:** D&D 5e · Painterly fantasy illustration · Three-quarter
+- **Builder link:** https://tavernportraits.com/?ruleset=D%26D+5e&ancestry=Orc&class=Ranger&gender=Female&age=Adult&build=Athletic&hair=Black&eyes=Amber&skin=Green&expression=Wary&weapon=Longbow&armour=Studded+leather&framing=Three-quarter&setting=Forest&lighting=Soft+natural+light&pose=Looking+over+shoulder&style=Painterly+fantasy+illustration&target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29
+
+```text
+Generate an image.
+
+SUBJECT
+An adult, athletic female orc with prominent tusks, a heavy brow, and a broad, powerful build, portrayed as a ranger, in weathered, earth-toned travel layers, with a quiver, a hunting knife, and road-worn boots. A fantasy tabletop RPG character.
+
+APPEARANCE
+hair: black, eyes: amber, skin: green, expression: wary.
+
+GEAR
+wearing studded leather armour, carrying a longbow.
+
+SCENE
+Framing: three-quarter shot, framed from the knees up. Pose: looking over shoulder. Setting: forest. Lighting: soft natural light.
+
+STYLE
+Painterly fantasy illustration.
+
+REQUIREMENTS
+A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
+```
+
+## 15. Dwarf Warrior comparison (4 models)
+
+One prompt, sent unchanged to each model below. Save into `gallery/run4/compare/`.
+
+- **Seedream 5 Pro:** file name `dwarf-warrior-seedream`
+- **Nano Banana 2.1:** file name `dwarf-warrior-nano-banana`
+- **Qwen Image Pro:** file name `dwarf-warrior-qwen`
+- **WAN 2.7 Pro:** file name `dwarf-warrior-wan`
+- **Settings:** Generic Fantasy · Photorealistic · Three-quarter
 - **Builder link:** https://tavernportraits.com/?ruleset=Generic+Fantasy&ancestry=Dwarf&class=Warrior&gender=Male&age=Middle-aged&build=Stocky&hair=Shaved&eyes=Brown&skin=Tan&expression=Determined&weapon=Greataxe&armour=Plate&accessories=Cloak%2CPauldron%2CGauntlets%2CTabard&framing=Three-quarter&setting=Ruined+city&lighting=Warm+firelight&pose=Relaxed+stance&style=Photorealistic&target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29
 
 ```text
@@ -445,11 +487,13 @@ REQUIREMENTS
 A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
 ```
 
-### Dwarf Warrior Miniature: one prompt, 2 models
+## 16. Dwarf Warrior Miniature comparison (2 models)
 
-- **Models:** Seedream 5 Pro, Nano Banana 2.1 (same prompt, unchanged, on each)
-- **File names:** `compare/dwarf-warrior-miniature-seedream`, `compare/dwarf-warrior-miniature-nano-banana`
-- **Why:** already current. Only re-run for fresh rolls. The Seedream one can be the same image as character 13.
+One prompt, sent unchanged to each model below. Save into `gallery/run4/compare/`.
+
+- **Seedream 5 Pro:** file name `dwarf-warrior-miniature-seedream`
+- **Nano Banana 2.1:** file name `dwarf-warrior-miniature-nano-banana`
+- **Settings:** Generic Fantasy · Painted miniature · Full body
 - **Builder link:** https://tavernportraits.com/?ruleset=Generic+Fantasy&ancestry=Dwarf&class=Warrior&gender=Male&age=Middle-aged&build=Stocky&hair=Shaved&eyes=Brown&skin=Tan&expression=Determined&weapon=Greataxe&armour=Plate&accessories=Cloak%2CPauldron%2CGauntlets%2CTabard&framing=Full+body&setting=Ruined+city&lighting=Warm+firelight&pose=Relaxed+stance&style=Painted+miniature&target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29
 
 ```text

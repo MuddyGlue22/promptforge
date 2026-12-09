@@ -17,6 +17,15 @@ Earlier runs of the gallery, kept for a future write-up on how the builder and t
 - Builder fixes that came out of this run, and prompted run 3: greataxes drawn as hand axes, Katari looking like house cats, the Daggerheart ancestry list and descriptions checked against the rulebook, giants that didn't look like giants.
 - `characters.json` and `comparisons.json` are the live data at the end of the run; `prompts.md` is the run-2 prompt sheet.
 
-## Run 3
+## Run 3: OpenMov (22–24 November 2026)
 
-In progress. Sources go in `gallery/run3/`; see `gallery/prompts.md`.
+- 13 characters regenerated on 22 November from the corrected builder (big-cat Katari, insectile Faerie, two-handed greataxe, full-body miniatures, "young adult", unambiguous armour). Same model per character as run 2, paid credits.
+- 24 November: four D&D characters added (Warforged Paladin, Tabaxi Rogue, Goliath Fighter, Orc Ranger). The Goliath took three attempts: Seedream left both a mountain pass and a tavern empty, so nothing showed his height; Nano Banana filled the tavern despite "a single character".
+- The Orc Barbarian took three attempts too: the first two came out bare-chested, which led to the Barbarian description asking for a fully covered torso.
+- The two comparisons were not regenerated in this run: `images/compare/` holds the run-2 comparison images, which were still live at the end of run 3.
+- Builder fixes that came out of this run, and prompted run 4: weapons without an article ("carrying longsword"), a paladin in vestments also told to wear polished armour, and "a single character" leaving goliaths with nothing to stand next to.
+- `characters.json` and `comparisons.json` are the live data at the end of the run (commit `dc6fc10`); `prompts.md` is the run-3 prompt sheet.
+
+## Run 4
+
+In progress. Sources go in `gallery/run4/`; see `gallery/prompts.md`.
