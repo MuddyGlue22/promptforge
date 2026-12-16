@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Editing an AI Character Portrait in Gemini (Nano Banana 3) – Tavern Portraits</title>
+<meta name="description" content="Eight real steps editing a goliath fighter portrait in the Gemini app with Nano Banana 3: every message, every image, two errors, and what editing can and can't fix.">
+<link rel="canonical" href="https://tavernportraits.com/guides/gemini-editing/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Editing an AI character portrait in Gemini, step by step">
+<meta property="og:description" content="Eight real steps with Nano Banana 3: every message, every image, two errors, and what editing can and can't fix.">
+<meta property="og:url" content="https://tavernportraits.com/guides/gemini-editing/">
+<meta property="og:image" content="https://tavernportraits.com/guides/gemini-editing/img/step-1.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<script defer src="/stats.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Tavern Portraits · Guide</p>
+    <h1>Editing an AI portrait in Gemini</h1>
+    <p>Eight real steps with Nano Banana 3: every message we sent, every image it made, and what editing in a chat can and can't fix.</p>
+  </header>
+
+  <main class="panel prose guide">
+    <p>Image chat apps let you fix a picture by talking to it: "move him back", "warmer light", "put the axe on his shoulder". We wanted to know how well that really works for a tabletop character, so we took the Goliath Fighter prompt from our <a href="/gallery/goliath-fighter/">gallery</a> and spent one session editing it in the Gemini app on 16 December 2026. The app said it was <strong>Nano Banana 3</strong>.</p>
+    <p>Nothing here is picked from several tries. Each message was sent once (apart from two errors, shown below), and the follow-ups were written after looking at each result, the way you'd really use it. Every image is shown as it came out; click any of them for the original file, exactly as downloaded from Gemini.</p>
+
+    <figure class="guide-shot small">
+      <img src="img/model-name.webp" width="1001" height="415" alt="Screenshot of the Gemini app saying: Creating your image with Nano Banana 3" loading="lazy">
+      <figcaption>What the Gemini app showed while generating.</figcaption>
+    </figure>
+
+    <h2>The short version</h2>
+    <ul>
+      <li><strong>The character stays the same.</strong> His face, stone-patterned skin, armour and axe held steady through every edit, even a full change of pose.</li>
+      <li><strong>Small, local edits work:</strong> adding a person, moving them, putting the axe on his shoulder.</li>
+      <li><strong>Changes to size, layout and mood mostly don't.</strong> Making him taller or lowering a ceiling beam gave two errors and one half-done edit, and a lighting change was barely visible.</li>
+      <li><strong>Things change that you didn't ask for.</strong> People vanished, a fireplace was redrawn, and the last step quietly went back to an earlier version.</li>
+      <li><strong>A fresh prompt did in one go what three edits couldn't</strong>, at the cost of a slightly different character.</li>
+    </ul>
+
+    <section class="step">
+      <a class="step-img" href="original/step-1.jpg"><img src="img/step-1.webp" width="600" height="800" alt="AI-generated painterly illustration of a bald, grey-skinned goliath fighter in half-plate armour holding a double-bladed greataxe low across his body in a busy tavern" loading="lazy"></a>
+      <div class="step-text">
+        <h2>Step 1: the builder's prompt</h2>
+        <p>We pasted the <a href="/?ruleset=D%26D+5e&amp;ancestry=Goliath&amp;class=Fighter&amp;gender=Male&amp;age=Adult&amp;build=Muscular&amp;hair=Bald&amp;eyes=Amber&amp;skin=Grey&amp;expression=Determined&amp;weapon=Greataxe&amp;armour=Half+plate&amp;framing=Full+body&amp;setting=Tavern&amp;lighting=Warm+firelight&amp;pose=Standing+heroically&amp;style=Painterly+fantasy+illustration&amp;target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29">Goliath Fighter prompt</a> from the builder, unchanged. It asks for a goliath "standing seven to eight feet tall", in half-plate with a massive greataxe, in a tavern by warm firelight.</p>
+        <details>
+          <summary>Show the full prompt</summary>
+          <pre class="prompt">Generate an image.
+
+SUBJECT
+An adult, muscular male goliath, a humanoid of giant descent standing seven to eight feet tall, towering over the people and doorways around them, with skin marked by darker, stone-like patches, portrayed as a fighter, in well-maintained armour, with the disciplined bearing of a trained soldier. A fantasy tabletop RPG character.
+
+APPEARANCE
+hair: bald, eyes: amber, skin: grey, expression: determined.
+
+GEAR
+wearing half-plate armour, carrying a massive two-handed greataxe with a long haft and a broad, heavy blade.
+
+SCENE
+Framing: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: tavern. Lighting: warm firelight.
+
+STYLE
+Painterly fantasy illustration.
+
+REQUIREMENTS
+A single main character, clearly the focus of the image; other people may appear in the background, smaller, to show their size. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.</pre>
+        </details>
+        <p><strong>What happened:</strong> a good start. Grey skin with darker stone-like patches, half-plate over mail, and a properly big double-bladed axe. But nothing shows his height: everyone else is seated or far back by the door, so he looks like a big man rather than a seven-to-eight-foot one. The room is also fairly evenly lit rather than firelit.</p>
+      </div>
+    </section>
+
+    <section class="step">
+      <a class="step-img" href="original/step-2.jpg"><img src="img/step-2.webp" width="600" height="800" alt="The same goliath, now with an ordinary man holding a mug standing right beside him, his head reaching the goliath's chest" loading="lazy"></a>
+      <div class="step-text">
+        <h2>Step 2: show his height</h2>
+        <blockquote>He should look seven to eight feet tall, but nothing here shows it. Add an ordinary human tavern-goer standing right beside him, facing the viewer, so the top of the man's head only reaches the goliath's chest. Keep the goliath, his armour, his axe and the tavern exactly as they are.</blockquote>
+        <p><strong>What happened:</strong> exactly what we asked, and that was the problem. The man is chest-high and everything else is untouched, but he faces us with a mug and a smile, standing right behind the axe blade. It reads as a picture of two people, not one character.</p>
+      </div>
+    </section>
+
+    <section class="step">
+      <a class="step-img" href="original/step-3.jpg"><img src="img/step-3.webp" width="600" height="800" alt="The goliath unchanged, with the man now a few steps back walking towards the door, and the drinkers by the fireplace gone" loading="lazy"></a>
+      <div class="step-text">
+        <h2>Step 3: move him into the background</h2>
+        <blockquote>The man beside him makes this look like a picture of two people. Move him a few steps back and to the right, clear of the axe, walking away towards the fireplace with his back to us and his mug in hand. He should still be close enough that you can tell the top of his head would only reach the goliath's chest. Keep the goliath, his armour, his axe and the rest of the tavern exactly as they are.</blockquote>
+        <p><strong>What happened:</strong> one character again, and the goliath is unchanged. The man is mostly side-on rather than turned away, heading for the door. Two things changed that we didn't ask for: the drinkers by the fire disappeared along with their table, and the light turned slightly cooler. With the man further back, the height comparison is suggested rather than measured.</p>
+      </div>
+    </section>
+
+    <section class="step">
+      <a class="step-img" href="original/step-4.jpg"><img src="img/step-4.webp" width="600" height="800" alt="The same tavern scene, very slightly darker and warmer than the step before" loading="lazy"></a>
+      <div class="step-text">
+        <h2>Step 4: warm firelight</h2>
+        <blockquote>The prompt asked for warm firelight, but the room looks evenly lit and slightly cold. Make the fire and the lanterns the main light: a warm orange glow on his armour and face, with deeper shadows in the corners of the tavern. Change nothing else.</blockquote>
+        <p><strong>What happened:</strong> almost nothing you can see. Measured pixel by pixel, the image got about 10% darker and a little warmer, and nothing else moved. It obeyed "change nothing else" so strictly that the lighting change itself barely happened.</p>
+      </div>
+    </section>
+
+    <section class="step">
+      <a class="step-img" href="original/step-5.jpg"><img src="img/step-5.webp" width="600" height="800" alt="The goliath standing upright with the greataxe resting on his shoulder, plenty of space between his head and the ceiling beams, and a larger fire in the fireplace" loading="lazy"></a>
+      <div class="step-text">
+        <h2>Step 5: a new pose</h2>
+        <p>A battle-ready pose would make no sense in a quiet tavern, so we asked for something that suits the room and shows his size.</p>
+        <blockquote>Now change only his pose: he is walking towards the bar, stooping slightly so his head clears one of the low ceiling beams, with the greataxe resting on his shoulder. Keep his face, skin, armour, the axe itself, the man walking away and the tavern the same.</blockquote>
+        <p><strong>What happened:</strong> half of it. The axe is on his shoulder, still the same double-bladed axe, and he's clearly the same goliath even though his whole body was redrawn. But he isn't walking or stooping: he stands upright with plenty of room above his head, so he actually looks <em>less</em> tall. The fireplace was redrawn bigger, with a stronger fire.</p>
+      </div>
+    </section>
+
+    <section class="step">
+      <a class="step-img" href="original/step-6.jpg"><img src="img/step-6.webp" width="600" height="800" alt="The same image as step 5, but with the goliath's head tilted slightly down; the ceiling beams are unchanged" loading="lazy"></a>
+      <div class="step-text">
+        <h2>Step 6: two errors, then a smaller ask</h2>
+        <blockquote>He isn't stooping, and there's lots of room above his head. Make him tall enough that his head would hit the nearest ceiling beam, so he has to bend his neck and duck under it. Keep the axe on his shoulder and everything else the same.</blockquote>
+        <p>Gemini replied with an error, twice, to the identical message:</p>
+        <figure class="guide-shot">
+          <img src="img/step-6-error.webp" width="1416" height="486" alt="Screenshot of the Gemini app replying: I encountered an error doing what you asked. Could you try again?" loading="lazy">
+        </figure>
+        <p>So we asked for a smaller, more local change instead: move the beam, not the man.</p>
+        <blockquote>Lower the ceiling beam just above him so it almost touches the top of his head, and have him tilt his head down slightly to clear it. Keep everything else the same.</blockquote>
+        <p><strong>What happened:</strong> he tilted his head down, which reads more as a glare than ducking, and the beam didn't move at all. Three tries at the same idea: two errors and one half-done edit.</p>
+      </div>
+    </section>
+
+    <section class="step">
+      <a class="step-img" href="original/step-7.jpg"><img src="img/step-7.webp" width="600" height="800" alt="The goliath back in his original pose, holding the greataxe low across his body, with the small fire of the earlier steps" loading="lazy"></a>
+      <div class="step-text">
+        <h2>Step 7: back to the start</h2>
+        <blockquote>Put him back in the pose from the very first image: standing upright facing us, holding the greataxe low and diagonally across his body with one hand. Keep everything else as it is now.</blockquote>
+        <p><strong>What happened:</strong> the pose is back almost exactly as in step 1. But measured pixel by pixel, this image is closest to <em>step 4</em>: Gemini seems to have gone back to that earlier version rather than undoing the pose on the latest one. The bigger fire from step 5 and the head tilt from step 6 are gone too, despite "keep everything else as it is now".</p>
+      </div>
+    </section>
+
+    <section class="step">
+      <a class="step-img" href="original/step-8.jpg"><img src="img/step-8.webp" width="600" height="800" alt="A new image of a grey-skinned goliath fighter in half-plate in a low-ceilinged tavern, his bald head just below the beams, with seated drinkers around him by firelight" loading="lazy"></a>
+      <div class="step-text">
+        <h2>Step 8: a fresh chat and a changed prompt</h2>
+        <p>Editing kept failing at size and layout, so we tried the other approach: a new chat, the same builder settings, and one line in the builder's <strong>Extra notes</strong> box. <a href="/?ruleset=D%26D+5e&amp;ancestry=Goliath&amp;class=Fighter&amp;gender=Male&amp;age=Adult&amp;build=Muscular&amp;hair=Bald&amp;eyes=Amber&amp;skin=Grey&amp;expression=Determined&amp;weapon=Greataxe&amp;armour=Half+plate&amp;framing=Full+body&amp;setting=Tavern&amp;lighting=Warm+firelight&amp;pose=Standing+heroically&amp;style=Painterly+fantasy+illustration&amp;target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29&amp;notes=The+tavern+has+a+low%2C+beamed+ceiling%2C+and+he+has+to+stoop+to+fit+under+the+beams.">Open these settings in the builder</a>.</p>
+        <blockquote>The tavern has a low, beamed ceiling, and he has to stoop to fit under the beams.</blockquote>
+        <p><strong>What happened:</strong> on the first try, the ceiling is properly low, with the beams just above his head, so for the first time the room itself shows how tall he is. The light is warmer than in step 1 too. He still isn't clearly stooping, probably because the pose setting still says "standing heroically". And it's a new image, so he has a new face and a single-bladed axe: the same kind of goliath, not the same one.</p>
+      </div>
+    </section>
+
+    <h2>What we'd do next time</h2>
+    <ul>
+      <li><strong>Get the scene right in the prompt.</strong> Size, layout, ceiling height and lighting mood are much easier to get from a fresh prompt than from edits. Use the builder's settings and Extra notes for those.</li>
+      <li><strong>Use edits for small, local fixes</strong> once the scene is right: add or move a figure, swap one item, change an expression. That's where editing shines, because it keeps the character exactly the same.</li>
+      <li><strong>Ask for one change at a time,</strong> and look at the whole image after each step, not just the part you asked about. Things quietly disappear.</li>
+      <li><strong>If an edit errors, ask for something smaller</strong> rather than repeating it. "Lower the beam" got through where "make him taller" didn't.</li>
+      <li><strong>Keep every version you like.</strong> A later step can jump back to an earlier image without warning.</li>
+    </ul>
+
+    <h2>About these images</h2>
+    <p>All eight are 864 × 1152 JPEG files made in the Gemini app on 16 December 2026, downloaded with the app's download button and shown here resized but otherwise untouched. The originals carry Google's signed Content Credentials (C2PA), which record that they were made by AI. No visible watermark appeared on them. Make your own character in the <a href="/">prompt builder</a>, or see more portraits and their prompts in the <a href="/gallery/">gallery</a>.</p>
+  </main>
+
+  <footer class="site-footer">
+    <span>&copy; 2026 Tavern Portraits</span>
+    <a href="/">Prompt builder</a>
+    <a href="/gallery/">Gallery</a>
+    <a href="/changes">What's new</a>
+    <a href="/privacy.html">Privacy policy</a>
+  </footer>
+</div>
+</body>
+</html>

@@ -561,3 +561,25 @@ a.button:hover { filter: brightness(1.05); }
 select:disabled { opacity: 0.6; cursor: not-allowed; }
 .builder-note { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
 .compare-grid[style*="--cols: 2"] { max-width: 820px; }
+
+/* ---------- guides ---------- */
+.prose.guide { max-width: none; }
+.prose.guide > p, .prose.guide > ul, .prose.guide > h2 { max-width: 760px; }
+.guide-shot { margin: 18px 0 22px; max-width: 620px; }
+.guide-shot img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
+.guide-shot.small { max-width: 420px; }
+.guide-shot figcaption { color: var(--muted); font-size: 14px; margin-top: 6px; }
+.step { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 26px; align-items: start;
+  padding: 26px 0; border-top: 1px solid var(--line); }
+.step:first-of-type { margin-top: 26px; }
+.step-img img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); }
+.step-text h2 { margin-top: 0; }
+.prose blockquote { margin: 0 0 14px; padding: 12px 16px; border-left: 3px solid var(--ember);
+  background: var(--input); border-radius: 0 10px 10px 0; font-style: italic; }
+.prose details { margin: 0 0 14px; }
+.prose summary { cursor: pointer; color: var(--ember); }
+.prose details .prompt { margin-top: 10px; font-size: 13px; }
+@media (max-width: 760px) {
+  .step { grid-template-columns: 1fr; gap: 16px; }
+  .step-img { max-width: 420px; }
+}
