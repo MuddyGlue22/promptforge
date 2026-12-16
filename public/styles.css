@@ -325,6 +325,11 @@ input.other-input.show { display: block; }
 .site-footer a { color: var(--muted); }
 .site-footer a:hover { color: var(--ember); }
 
+/* ---------- home page intro under the builder ---------- */
+.panel.about { margin-top: 28px; max-width: none; }
+.panel.about > * { max-width: 760px; }
+.about h2:first-child { margin-top: 0; }
+
 /* ---------- prose pages (privacy, guides) ---------- */
 .prose {
   max-width: 760px;
