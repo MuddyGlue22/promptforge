@@ -3,28 +3,35 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Lizardfolk Ranger – AI Character Portrait &amp; Prompt | Tavern Portraits</title>
+<title>Lizardfolk Ranger | AI Character Portrait &amp; Prompt | Tavern Portraits</title>
 <meta name="description" content="A green-scaled lizardfolk ranger with a longbow in a misty swamp, by WAN 2.7 Pro. The full Pathfinder 2e prompt and the one thing WAN added.">
 <link rel="canonical" href="https://tavernportraits.com/gallery/lizardfolk-ranger/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Tavern Portraits">
-<meta property="og:title" content="Lizardfolk Ranger – AI character portrait and prompt">
+<meta property="og:title" content="Lizardfolk Ranger | AI character portrait and prompt">
 <meta property="og:description" content="A green-scaled lizardfolk ranger with a longbow in a misty swamp, by WAN 2.7 Pro. The full Pathfinder 2e prompt and the one thing WAN added.">
 <meta property="og:url" content="https://tavernportraits.com/gallery/lizardfolk-ranger/">
 <meta property="og:image" content="https://tavernportraits.com/gallery/img/10-lizardfolk-ranger-full.webp">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/sentient-300.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 <script defer src="/stats.js"></script>
 </head>
 <body>
 <div class="wrap">
-  <header>
-    <p class="breadcrumb"><a href="/gallery/">&larr; Character Gallery</a></p>
+  <header class="masthead">
+    <a class="wordmark" href="/">Tavern Portraits</a>
+    <nav aria-label="Site">
+      <a href="/gallery/" aria-current="page">Gallery</a>
+      <a href="/changes">What's new</a>
+    </nav>
+  </header>
+
+  <div class="page-head">
+    <p class="breadcrumb"><a href="/gallery/">Character gallery</a></p>
     <h1>Lizardfolk Ranger</h1>
     <p>Built with the Tavern Portraits prompt builder (Pathfinder 2e ruleset), then generated with WAN 2.7 Pro.</p>
-  </header>
+  </div>
 
   <main class="character">
     <figure class="character-img">
@@ -65,6 +72,7 @@ A single character, clearly the focus of the image. Correct anatomy with natural
       <div class="actions">
         <a class="button" href="/?ruleset=Pathfinder+2e&amp;ancestry=Lizardfolk&amp;class=Ranger&amp;gender=Female&amp;age=Adult&amp;build=Athletic&amp;eyes=Gold&amp;skin=Green&amp;expression=Wary&amp;weapon=Longbow&amp;armour=Studded+leather&amp;accessories=Hood&amp;framing=Full+body&amp;setting=Swamp&amp;lighting=Overcast+daylight&amp;pose=Crouched+and+alert&amp;style=Painterly+fantasy+illustration&amp;target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29">Try this character</a>
         <button type="button" id="copy-prompt">Copy prompt</button>
+        <p class="status" id="copy-status" role="status" aria-live="polite"></p>
       </div>
 
 
@@ -93,8 +101,8 @@ A single character, clearly the focus of the image. Correct anatomy with natural
   </main>
 
   <nav class="pager" aria-label="More characters">
-    <a href="/gallery/tengu-alchemist/">&larr; Tengu Alchemist</a>
-    <a href="/gallery/undead-wizard/">Undead Wizard &rarr;</a>
+    <a href="/gallery/tengu-alchemist/" rel="prev"><span class="pager-dir">Previous</span>Tengu Alchemist</a>
+    <a href="/gallery/undead-wizard/" rel="next"><span class="pager-dir">Next</span>Undead Wizard</a>
   </nav>
 
   <p class="ai-note">This image is AI-generated and shown exactly as WAN 2.7 Pro produced it, with no retouching or cropping.</p>
@@ -111,7 +119,12 @@ A single character, clearly the focus of the image. Correct anatomy with natural
 <script>
 document.getElementById("copy-prompt").addEventListener("click", () => {
   const btn = document.getElementById("copy-prompt");
-  navigator.clipboard.writeText(document.getElementById("prompt").textContent).then(() => {
+  const prompt = document.getElementById("prompt");
+  const status = document.getElementById("copy-status");
+  const copy = navigator.clipboard && window.isSecureContext
+    ? navigator.clipboard.writeText(prompt.textContent) : Promise.reject(new Error("no clipboard"));
+  copy.then(() => {
+    status.textContent = "";
     btn.textContent = "Copied!";
     btn.classList.add("copied");
     clearTimeout(btn._reset);
@@ -119,6 +132,17 @@ document.getElementById("copy-prompt").addEventListener("click", () => {
       btn.textContent = "Copy prompt";
       btn.classList.remove("copied");
     }, 1600);
+  }, () => {
+    // The browser refused: select the prompt so it can be copied by hand.
+    const range = document.createRange();
+    range.selectNodeContents(prompt);
+    const selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    const key = /Mac|iPhone|iPad/.test(navigator.platform) ? "Cmd+C" : "Ctrl+C";
+    status.textContent = window.matchMedia("(pointer: coarse)").matches
+      ? "Couldn't copy automatically. Press and hold the prompt, then choose Copy."
+      : `Couldn't copy automatically. The prompt is selected: press ${key} to copy it.`;
   });
 });
 </script>

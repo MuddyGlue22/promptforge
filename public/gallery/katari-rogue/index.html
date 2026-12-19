@@ -3,28 +3,35 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Katari Rogue – AI Character Portrait &amp; Prompt | Tavern Portraits</title>
+<title>Katari Rogue | AI Character Portrait &amp; Prompt | Tavern Portraits</title>
 <meta name="description" content="A snow-leopard katari rogue crouched in moonlit ruins, by Nano Banana 2.1. The Daggerheart prompt that gave her a big cat&#x27;s face instead of a house cat&#x27;s.">
 <link rel="canonical" href="https://tavernportraits.com/gallery/katari-rogue/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Tavern Portraits">
-<meta property="og:title" content="Katari Rogue – AI character portrait and prompt">
+<meta property="og:title" content="Katari Rogue | AI character portrait and prompt">
 <meta property="og:description" content="A snow-leopard katari rogue crouched in moonlit ruins, by Nano Banana 2.1. The Daggerheart prompt that gave her a big cat&#x27;s face instead of a house cat&#x27;s.">
 <meta property="og:url" content="https://tavernportraits.com/gallery/katari-rogue/">
 <meta property="og:image" content="https://tavernportraits.com/gallery/img/02-katari-rogue-full.webp">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/sentient-300.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 <script defer src="/stats.js"></script>
 </head>
 <body>
 <div class="wrap">
-  <header>
-    <p class="breadcrumb"><a href="/gallery/">&larr; Character Gallery</a></p>
+  <header class="masthead">
+    <a class="wordmark" href="/">Tavern Portraits</a>
+    <nav aria-label="Site">
+      <a href="/gallery/" aria-current="page">Gallery</a>
+      <a href="/changes">What's new</a>
+    </nav>
+  </header>
+
+  <div class="page-head">
+    <p class="breadcrumb"><a href="/gallery/">Character gallery</a></p>
     <h1>Katari Rogue</h1>
     <p>Built with the Tavern Portraits prompt builder (Daggerheart ruleset), then generated with Nano Banana 2.1.</p>
-  </header>
+  </div>
 
   <main class="character">
     <figure class="character-img">
@@ -65,6 +72,7 @@ A single character, clearly the focus of the image. Correct anatomy with natural
       <div class="actions">
         <a class="button" href="/?ruleset=Daggerheart&amp;ancestry=Katari&amp;class=Rogue&amp;gender=Female&amp;age=Young&amp;build=Slender&amp;hair=Black&amp;eyes=Green&amp;skin=Other&amp;skin-other=smoky+grey+with+dark+leopard+rosettes&amp;expression=Mischievous&amp;weapon=Dagger+pair&amp;armour=Leather&amp;accessories=Hood%2CSatchel&amp;framing=Waist+up&amp;setting=Ruined+city&amp;lighting=Moonlight&amp;pose=Crouched+and+alert&amp;style=Digital+concept+art&amp;target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29">Try this character</a>
         <button type="button" id="copy-prompt">Copy prompt</button>
+        <p class="status" id="copy-status" role="status" aria-live="polite"></p>
       </div>
 
 
@@ -94,8 +102,8 @@ A single character, clearly the focus of the image. Correct anatomy with natural
   </main>
 
   <nav class="pager" aria-label="More characters">
-    <a href="/gallery/clank-guardian/">&larr; Clank Guardian</a>
-    <a href="/gallery/faerie-sorcerer/">Faerie Sorcerer &rarr;</a>
+    <a href="/gallery/clank-guardian/" rel="prev"><span class="pager-dir">Previous</span>Clank Guardian</a>
+    <a href="/gallery/faerie-sorcerer/" rel="next"><span class="pager-dir">Next</span>Faerie Sorcerer</a>
   </nav>
 
   <p class="ai-note">This image is AI-generated and shown exactly as Nano Banana 2.1 produced it, with no retouching or cropping.</p>
@@ -112,7 +120,12 @@ A single character, clearly the focus of the image. Correct anatomy with natural
 <script>
 document.getElementById("copy-prompt").addEventListener("click", () => {
   const btn = document.getElementById("copy-prompt");
-  navigator.clipboard.writeText(document.getElementById("prompt").textContent).then(() => {
+  const prompt = document.getElementById("prompt");
+  const status = document.getElementById("copy-status");
+  const copy = navigator.clipboard && window.isSecureContext
+    ? navigator.clipboard.writeText(prompt.textContent) : Promise.reject(new Error("no clipboard"));
+  copy.then(() => {
+    status.textContent = "";
     btn.textContent = "Copied!";
     btn.classList.add("copied");
     clearTimeout(btn._reset);
@@ -120,6 +133,17 @@ document.getElementById("copy-prompt").addEventListener("click", () => {
       btn.textContent = "Copy prompt";
       btn.classList.remove("copied");
     }, 1600);
+  }, () => {
+    // The browser refused: select the prompt so it can be copied by hand.
+    const range = document.createRange();
+    range.selectNodeContents(prompt);
+    const selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    const key = /Mac|iPhone|iPad/.test(navigator.platform) ? "Cmd+C" : "Ctrl+C";
+    status.textContent = window.matchMedia("(pointer: coarse)").matches
+      ? "Couldn't copy automatically. Press and hold the prompt, then choose Copy."
+      : `Couldn't copy automatically. The prompt is selected: press ${key} to copy it.`;
   });
 });
 </script>

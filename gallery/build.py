@@ -152,10 +152,9 @@ def build_comparisons(comps, by_slug):
                 f'    <a class="panel related" href="/gallery/{e(rel["page"])}/">\n'
                 f'      <img src="/gallery/img/{e(rel["slug"])}-600.webp" width="{rel["thumb"][0]}" height="{rel["thumb"][1]}" '
                 f'alt="{e(rel["alt"])}" loading="lazy">\n'
-                f'      <span><span class="eyebrow-small">Same character, different style</span>\n'
-                f'      <span class="card-title">{e(rel["title"])}</span>\n'
-                f'      <span class="related-text">The same settings with the art style switched to '
-                f'{e(rel["settings"]["style"])}, made with {e(rel["model"])}. &rarr;</span></span>\n'
+                f'      <span><span class="card-title">{e(rel["title"])}</span>\n'
+                f'      <span class="related-text">Same character, different style: the same settings with the art style switched to '
+                f'{e(rel["settings"]["style"])}, made with {e(rel["model"])}.</span></span>\n'
                 f'    </a>')
         models = ", ".join(en["model"] for en in cmp["entries"])
         values = {
@@ -179,7 +178,7 @@ def comparison_cards(comps):
     for cmp in comps:
         thumbs = "".join(
             f'<img src="/gallery/img/{e(en["name"])}-600.webp" width="{en["thumb"][0]}" height="{en["thumb"][1]}" '
-            f'alt="" loading="lazy">' for en in cmp["entries"])
+            f'alt="">' for en in cmp["entries"])  # top of the gallery page, so not lazy
         cards.append(
             f'    <a class="compare-card" href="/gallery/compare/{e(cmp["slug"])}/" style="--cols: {len(cmp["entries"])}">'
             f'<span class="compare-thumbs">{thumbs}</span>'

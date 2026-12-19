@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Tavern Portraits – TTRPG Character Image Prompt Builder</title>
+<title>Tavern Portraits | TTRPG Character Image Prompt Builder</title>
 <meta name="description" content="Build a detailed AI image prompt for your tabletop RPG character. Pick ancestry, class, gear and scene, then copy the prompt into your image generator.">
 <link rel="canonical" href="https://tavernportraits.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tavern Portraits">
-<meta property="og:title" content="Tavern Portraits – TTRPG Character Image Prompt Builder">
+<meta property="og:title" content="Tavern Portraits | TTRPG Character Image Prompt Builder">
 <meta property="og:description" content="Build a detailed AI image prompt for your tabletop RPG character.">
 <meta property="og:url" content="https://tavernportraits.com/">
 <meta property="og:image" content="https://tavernportraits.com/gallery/img/share-card.jpg">
@@ -17,28 +17,35 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Three AI-generated fantasy character portraits made with the Tavern Portraits prompt builder: a leopard-spotted Katari rogue, a tiefling warlock and a dragonborn paladin">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/sentient-300.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <script defer src="/stats.js"></script>
 </head>
 <body>
 <div class="wrap">
-  <header>
-    <p class="eyebrow">Tavern Portraits</p>
-    <h1>Character Image Prompt Builder</h1>
-    <p>Choose a ruleset, ancestry, class, setting, and gear, then copy a structured prompt for your image generator. Need inspiration? <a href="/gallery/" style="color:var(--ember)">Browse the gallery</a>.</p>
+  <header class="masthead">
+    <a class="wordmark" href="/" aria-current="page">Tavern Portraits</a>
+    <nav aria-label="Site">
+      <a href="/gallery/">Gallery</a>
+      <a href="/changes">What's new</a>
+    </nav>
   </header>
+
+  <div class="page-head">
+    <h1>Character image prompt builder</h1>
+    <p>Choose a ruleset, ancestry, class, setting, and gear, then copy a structured prompt for your image generator. Need inspiration? <a href="/gallery/">Browse the gallery</a>.</p>
+  </div>
 
   <div class="layout">
     <div class="panel" id="form-panel">
       <div class="toolbar">
-        <button type="button" id="randomize" class="primary">Randomize</button>
+        <button type="button" id="randomize">Randomize</button>
         <button type="button" id="clear">Clear</button>
+        <p class="status" id="form-status" role="status" aria-live="polite"></p>
       </div>
 
-      <div class="section-title">Character</div>
+      <h2 class="section-title">Character</h2>
 
       <label>Ruleset
         <select id="ruleset"></select>
@@ -46,12 +53,14 @@
 
       <label>Ancestry
         <select id="ancestry"></select>
-        <input type="text" id="ancestry-other" class="other-input" placeholder="Describe the ancestry">
+        <input type="text" id="ancestry-other" class="other-input" placeholder="Describe the ancestry" aria-describedby="ancestry-other-hint">
+        <span class="field-hint" id="ancestry-other-hint" hidden></span>
       </label>
 
       <label>Class
         <select id="class"></select>
-        <input type="text" id="class-other" class="other-input" placeholder="Describe the class">
+        <input type="text" id="class-other" class="other-input" placeholder="Describe the class" aria-describedby="class-other-hint">
+        <span class="field-hint" id="class-other-hint" hidden></span>
       </label>
 
       <label>Gender
@@ -66,32 +75,35 @@
         <select id="build"></select>
       </label>
 
-      <div class="section-title">Appearance</div>
+      <h2 class="section-title">Appearance</h2>
 
       <label id="hair-field">Hair
         <select id="hair"></select>
-        <input type="text" id="hair-other" class="other-input" placeholder="Describe the hair">
+        <input type="text" id="hair-other" class="other-input" placeholder="Describe the hair" aria-describedby="hair-other-hint">
+        <span class="field-hint" id="hair-other-hint" hidden></span>
       </label>
 
       <label>Eyes
         <select id="eyes"></select>
-        <input type="text" id="eyes-other" class="other-input" placeholder="Describe the eyes">
+        <input type="text" id="eyes-other" class="other-input" placeholder="Describe the eyes" aria-describedby="eyes-other-hint">
+        <span class="field-hint" id="eyes-other-hint" hidden></span>
       </label>
 
       <label><span id="skin-label">Skin</span>
         <select id="skin"></select>
-        <input type="text" id="skin-other" class="other-input" placeholder="Describe the skin">
+        <input type="text" id="skin-other" class="other-input" placeholder="Describe the skin" aria-describedby="skin-other-hint">
+        <span class="field-hint" id="skin-other-hint" hidden></span>
       </label>
 
       <label>Expression
         <select id="expression"></select>
       </label>
 
-      <label>Distinguishing marks
+      <label class="wide">Distinguishing marks
         <input type="text" id="marks" placeholder="Scars, tattoos, horns, etc.">
       </label>
 
-      <div class="section-title">Gear</div>
+      <h2 class="section-title">Gear</h2>
 
       <label>Weapon
         <select id="weapon"></select>
@@ -101,11 +113,12 @@
         <select id="armour"></select>
       </label>
 
-      <label>Accessories
+      <fieldset class="checks-field wide">
+        <legend>Accessories</legend>
         <div class="checks" id="accessories"></div>
-      </label>
+      </fieldset>
 
-      <div class="section-title">Scene</div>
+      <h2 class="section-title">Scene</h2>
 
       <label>Framing
         <select id="framing"></select>
@@ -132,41 +145,79 @@
         <select id="target-model"></select>
       </label>
 
-      <label>Extra notes
-        <textarea id="notes" style="min-height:90px" placeholder="Anything else to include in the prompt"></textarea>
+      <label class="wide">Extra notes
+        <textarea id="notes" placeholder="Anything else to include in the prompt"></textarea>
       </label>
     </div>
 
-    <div class="panel output">
+    <div class="panel output stock">
+      <label class="prompt-label" for="output">Generated prompt</label>
       <div class="toolbar">
         <button type="button" id="copy" class="primary">Copy prompt</button>
         <button type="button" id="share">Share character</button>
+        <p class="status" id="copy-status" role="status" aria-live="polite"></p>
       </div>
-      <label>Generated prompt
-        <textarea id="output" readonly></textarea>
-      </label>
+      <textarea id="output" readonly></textarea>
     </div>
   </div>
 
-  <section class="panel prose about">
-    <h2>A prompt builder for tabletop RPG characters</h2>
-    <p>Tavern Portraits turns your character sheet into a detailed prompt for an AI image generator. Pick the ancestry, class, look, gear, setting and art style, and the builder writes a prompt in clear sections (subject, appearance, gear, scene, style) that you can copy into the image model of your choice. No sign-up, and nothing to install.</p>
+  <section class="results" aria-labelledby="results-heading">
+    <div class="results-head">
+      <h2 id="results-heading">See the results before you start</h2>
+      <p>The <a href="/gallery/">gallery</a> shows portraits made with this builder, each with the exact prompt, the settings behind it, the model that made it and honest notes on what came out right or wrong. The <a href="/gallery/compare/dwarf-warrior/">model comparison</a> sends one prompt, unchanged, to Seedream, Nano Banana, Qwen and WAN, so you can see how differently they read the same words.</p>
+    </div>
+    <div class="hang">
+      <a class="print" href="/gallery/katari-rogue/">
+        <span class="mat"><img src="/gallery/img/02-katari-rogue-600.webp" width="600" height="895" alt="" loading="lazy"></span>
+        <span class="print-title">Katari Rogue</span>
+        <span class="print-meta">Nano Banana 2.1</span>
+      </a>
+      <a class="print" href="/gallery/tiefling-warlock/">
+        <span class="mat"><img src="/gallery/img/04-tiefling-warlock-600.webp" width="600" height="895" alt="" loading="lazy"></span>
+        <span class="print-title">Tiefling Warlock</span>
+        <span class="print-meta">Nano Banana 2.1</span>
+      </a>
+      <a class="print" href="/gallery/dragonborn-paladin/">
+        <span class="mat"><img src="/gallery/img/06-dragonborn-paladin-600.webp" width="600" height="901" alt="" loading="lazy"></span>
+        <span class="print-title">Dragonborn Paladin</span>
+        <span class="print-meta">WAN 2.7 Pro</span>
+      </a>
+      <a class="print" href="/gallery/goliath-fighter/">
+        <span class="mat"><img src="/gallery/img/16-goliath-fighter-600.webp" width="600" height="895" alt="" loading="lazy"></span>
+        <span class="print-title">Goliath Fighter</span>
+        <span class="print-meta">Nano Banana 2.1</span>
+      </a>
+    </div>
+    <div class="results-foot">
+      <p>When you're happy with a character, <strong>Share character</strong> gives you a link that opens the builder with the same choices, ready to send to your table.</p>
+      <p>Want to fix a portrait after it's made? Our guide <a href="/guides/gemini-editing/">Editing an AI portrait in Gemini</a> follows one goliath through eight real steps in Nano Banana 3, showing what chat-based editing can and can't fix.</p>
+    </div>
+  </section>
 
-    <h2>Daggerheart, D&amp;D 5e and Pathfinder 2e</h2>
-    <p>Each ruleset has its own ancestries and classes, described from the rules so the prompt says what they actually look like, not just their name. A Daggerheart katari is a big cat, not a house cat; a D&amp;D goliath stands seven to eight feet tall; a Pathfinder leshy is a small plant creature with a body of bark, leaves and vines. There's also a Generic Fantasy option for any other game.</p>
-    <ul>
+  <section class="about">
+    <div class="about-block">
+      <h2>A prompt builder for tabletop RPG characters</h2>
+      <div>
+        <p class="dropcap">Tavern Portraits turns your character sheet into a detailed prompt for an AI image generator. Pick the ancestry, class, look, gear, setting and art style, and the builder writes a prompt in clear sections (subject, appearance, gear, scene, style) that you can copy into the image model of your choice. No sign-up, and nothing to install.</p>
+      </div>
+    </div>
+    <div class="about-block">
+      <h2>Daggerheart, D&amp;D 5e and Pathfinder 2e</h2>
+      <div>
+        <p>Each ruleset has its own ancestries and classes, described from the rules so the prompt says what they actually look like, not just their name. A Daggerheart katari is a big cat, not a house cat; a D&amp;D goliath stands seven to eight feet tall; a Pathfinder leshy is a small plant creature with a body of bark, leaves and vines. There's also a Generic Fantasy option for any other game.</p>
+        <ul>
       <li><strong>Daggerheart:</strong> Clank, Drakona, Faerie, Katari, Ribbet, Galapa, Infernis and every other ancestry in the rules, with classes from Guardian and Seraph to Assassin and Witch.</li>
       <li><strong>D&amp;D 5e:</strong> Human, Elf, Dwarf, Halfling, Dragonborn, Tiefling, Aasimar, Goliath, Tabaxi, Warforged and more, with all twelve classes.</li>
       <li><strong>Pathfinder 2e:</strong> Leshy, Lizardfolk, Tengu, Goblin and the core ancestries, with classes including Alchemist and Champion.</li>
     </ul>
-
-    <h2>Fourteen art styles, tuned for image models</h2>
-    <p>Choose from painterly fantasy, dark fantasy, oil painting, watercolour, ink and wash, comic book, anime, pixel art, stained glass, photorealistic and more. Painted miniature always shows the whole figure on its base, as if photographed on the gaming table. The prompt is written for current image models, with a variant for FLUX, and the wording is tested on real images and improved when a model gets something wrong. The <a href="/changes">What's new</a> page lists every change.</p>
-
-    <h2>See the results before you start</h2>
-    <p>The <a href="/gallery/">gallery</a> shows portraits made with this builder, each with the exact prompt, the settings behind it, the model that made it and honest notes on what came out right or wrong. The <a href="/gallery/compare/dwarf-warrior/">model comparison</a> sends one prompt, unchanged, to Seedream, Nano Banana, Qwen and WAN, so you can see how differently they read the same words.</p>
-    <p>When you're happy with a character, <strong>Share character</strong> gives you a link that opens the builder with the same choices, ready to send to your table.</p>
-    <p>Want to fix a portrait after it's made? Our guide <a href="/guides/gemini-editing/">Editing an AI portrait in Gemini</a> follows one goliath through eight real steps in Nano Banana 3, showing what chat-based editing can and can't fix.</p>
+      </div>
+    </div>
+    <div class="about-block">
+      <h2>Fourteen art styles, tuned for image models</h2>
+      <div>
+        <p>Choose from painterly fantasy, dark fantasy, oil painting, watercolour, ink and wash, comic book, anime, pixel art, stained glass, photorealistic and more. Painted miniature always shows the whole figure on its base, as if photographed on the gaming table. The prompt is written for current image models, with a variant for FLUX, and the wording is tested on real images and improved when a model gets something wrong. The <a href="/changes">What's new</a> page lists every change.</p>
+      </div>
+    </div>
   </section>
 
   <footer class="site-footer">
@@ -454,6 +505,23 @@ function indefinite(word) {
 function toggleOther(selectId, inputId) {
   const isOther = $(selectId).value === "Other";
   $(inputId).classList.toggle("show", isOther);
+  updateOtherHint(selectId);
+}
+
+// When "Other" is chosen but left blank, say what the prompt will use instead.
+const BLANK_OTHER = {
+  ancestry: () => 'Left blank, the prompt says "humanoid of unusual ancestry".',
+  class: () => 'Left blank, the prompt says "a unique adventurer".',
+  hair: () => "Left blank, the prompt leaves the hair out.",
+  eyes: () => "Left blank, the prompt leaves the eyes out.",
+  skin: () => `Left blank, the prompt leaves the ${surfaceLabel().toLowerCase()} out.`
+};
+function updateOtherHint(selectId) {
+  const hint = $(`${selectId}-other-hint`);
+  if (!hint) return;
+  const blank = $(selectId).value === "Other" && !$(`${selectId}-other`).value.trim();
+  hint.hidden = !blank;
+  if (blank) hint.textContent = BLANK_OTHER[selectId]();
 }
 
 const FREE_TEXT_TRAITS = ["hair", "eyes", "skin"];
@@ -478,15 +546,31 @@ function updateAncestryFields() {
   const label = surfaceLabel();
   $("skin-label").textContent = label;
   $("skin-other").placeholder = `Describe the ${label.toLowerCase()}`;
+  updateOtherHint("skin");
 }
 
+// Refill ancestry and class for the ruleset, keeping the current choices where the
+// new ruleset has them. Returns the names that had to be dropped.
 function refreshAncestries() {
   const ruleset = $("ruleset").value;
-  fillSelect($("ancestry"), DATA.ancestries[ruleset]);
-  fillSelect($("class"), DATA.classes[ruleset]);
+  const dropped = [];
+  [["ancestry", DATA.ancestries[ruleset]], ["class", DATA.classes[ruleset]]].forEach(([id, items]) => {
+    const previous = $(id).value;
+    fillSelect($(id), items);
+    if (previous && items.includes(previous)) $(id).value = previous;
+    else if (previous && previous !== "Other") dropped.push(previous);
+  });
   toggleOther("ancestry", "ancestry-other");
   toggleOther("class", "class-other");
   updateAncestryFields();
+  return dropped;
+}
+
+function onRulesetChange() {
+  const dropped = refreshAncestries();
+  if (dropped.length) {
+    setStatus("form-status", `${dropped.join(" and ")} ${dropped.length > 1 ? "aren't" : "isn't"} in ${$("ruleset").value}, so ${dropped.length > 1 ? "they were" : "it was"} reset.`);
+  }
 }
 
 function stripArticle(text) {
@@ -598,6 +682,7 @@ function buildPrompt() {
   sections.push("REQUIREMENTS\n" + requirementsText());
 
   $("output").value = "Generate an image.\n\n" + sections.join("\n\n");
+  saveCharacter();
 }
 
 // Painted miniatures are always full body: lock Framing while that style is chosen,
@@ -701,9 +786,9 @@ function clearAll() {
 
 // ---------- settings from the URL ----------
 // e.g. /?ruleset=D%26D+5e&ancestry=Tiefling&class=Warlock&accessories=Amulet,Cloak
-// Used by the gallery's "Try this character" links; unknown keys and values are ignored.
-function applyUrlSettings() {
-  const params = new URLSearchParams(window.location.search);
+// Used by the gallery's "Try this character" links, by undo and by the saved character;
+// unknown keys and values are ignored.
+function applySettings(params) {
   if (!params.toString()) return;
   const setField = (id, value) => {
     const el = document.getElementById(id);
@@ -747,13 +832,44 @@ function flash(btn, message) {
   }, 1600);
 }
 
-function copyPrompt(btn) {
-  navigator.clipboard.writeText($("output").value).then(() => flash(btn, "Copied!"));
-  window.countEvent?.("copy-prompt");
+// A short message beside a toolbar, with an optional action button. Clears itself.
+function setStatus(id, message, action) {
+  const el = $(id);
+  clearTimeout(el._reset);
+  el.textContent = message;
+  if (action) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.textContent = action.label;
+    btn.addEventListener("click", action.run);
+    el.append(" ", btn);
+  }
+  if (message) el._reset = setTimeout(() => { el.textContent = ""; }, action ? 10000 : 8000);
 }
 
-// A link that reopens the builder with the current character (read by applyUrlSettings).
-function shareUrl() {
+// Resolves when the text is on the clipboard; rejects where the browser refuses.
+function copyText(text) {
+  if (!navigator.clipboard || !window.isSecureContext) return Promise.reject(new Error("no clipboard"));
+  return navigator.clipboard.writeText(text);
+}
+
+const COPY_KEY = /Mac|iPhone|iPad/.test(navigator.platform) ? "Cmd+C" : "Ctrl+C";
+
+function copyPrompt(btn) {
+  window.countEvent?.("copy-prompt");
+  copyText($("output").value).then(() => flash(btn, "Copied!"), () => {
+    const output = $("output");
+    if (btn.id === "copy-mobile") output.scrollIntoView({ block: "center" });
+    output.focus();
+    output.select();
+    setStatus("copy-status", window.matchMedia("(pointer: coarse)").matches
+      ? "Couldn't copy automatically. Press and hold the prompt, then choose Copy."
+      : `Couldn't copy automatically. The prompt is selected: press ${COPY_KEY} to copy it.`);
+  });
+}
+
+// The current character as settings (read back by applySettings).
+function characterParams() {
   const params = new URLSearchParams();
   document.querySelectorAll("#form-panel select, #form-panel input[type=text], #form-panel textarea")
     .forEach(el => {
@@ -763,7 +879,45 @@ function shareUrl() {
     });
   const accessories = [...document.querySelectorAll("#accessories input:checked")].map(cb => cb.value);
   if (accessories.length) params.set("accessories", accessories.join(","));
-  return `${window.location.origin}${window.location.pathname}?${params}`;
+  return params;
+}
+
+// A link that reopens the builder with the current character.
+function shareUrl() {
+  return `${window.location.origin}${window.location.pathname}?${characterParams()}`;
+}
+
+// ---------- undo and the saved character ----------
+// Randomize and Clear keep the previous character for ten seconds.
+function withUndo(action, message) {
+  const before = characterParams();
+  action();
+  setStatus("form-status", message, {
+    label: "Undo",
+    run: () => {
+      clearAll();
+      applySettings(before);
+      buildPrompt();
+      setStatus("form-status", "Character restored.");
+    }
+  });
+}
+
+// The character is kept in this tab's session storage, so a refresh or a
+// back-swipe doesn't lose it. It never leaves the browser, and closing the tab ends it.
+const SAVE_KEY = "tavern-portraits-character";
+function saveCharacter() {
+  try {
+    sessionStorage.setItem(SAVE_KEY, JSON.stringify({ from: window.location.search, params: characterParams().toString() }));
+  } catch (e) { /* storage blocked: the builder still works, it just won't survive a refresh */ }
+}
+function savedCharacter() {
+  try {
+    const saved = JSON.parse(sessionStorage.getItem(SAVE_KEY));
+    // A different link in the address bar (a shared character, a gallery Try link) wins.
+    if (saved && saved.from === window.location.search) return new URLSearchParams(saved.params);
+  } catch (e) { /* nothing saved, or storage blocked */ }
+  return null;
 }
 
 // Phones get the native share sheet; everything else copies the link.
@@ -771,9 +925,19 @@ function shareCharacter(btn) {
   window.countEvent?.("share-character");
   const url = shareUrl();
   if (navigator.share && window.matchMedia("(pointer: coarse)").matches) {
-    navigator.share({ title: "My character – Tavern Portraits", url }).catch(() => {});
+    navigator.share({ title: "My character | Tavern Portraits", url }).catch(() => {});
   } else {
-    navigator.clipboard.writeText(url).then(() => flash(btn, "Link copied!"));
+    copyText(url).then(() => flash(btn, "Link copied!"), () => {
+      setStatus("copy-status", "Couldn't copy the link. Copy it from here:");
+      const field = document.createElement("input");
+      field.type = "text";
+      field.readOnly = true;
+      field.value = url;
+      field.setAttribute("aria-label", "Link to this character");
+      $("copy-status").append(field);
+      field.focus();
+      field.select();
+    });
   }
 }
 
@@ -798,7 +962,7 @@ function init() {
   fillSelect($("style"), DATA.styles);
   fillSelect($("target-model"), DATA.targetModels);
 
-  $("ruleset").addEventListener("change", refreshAncestries);
+  $("ruleset").addEventListener("change", onRulesetChange);
   $("ancestry").addEventListener("change", () => {
     toggleOther("ancestry", "ancestry-other");
     updateAncestryFields();
@@ -807,14 +971,20 @@ function init() {
   $("style").addEventListener("change", syncStyleFraming);
   FREE_TEXT_TRAITS.forEach(id =>
     $(id).addEventListener("change", () => toggleOther(id, `${id}-other`)));
+  ["ancestry", ...FREE_TEXT_TRAITS, "class"].forEach(id =>
+    $(`${id}-other`).addEventListener("input", () => updateOtherHint(id)));
+  // Once the player edits anything, an offered undo would throw that edit away.
+  $("form-panel").addEventListener("input", e => {
+    if (!e.target.closest("#form-status")) setStatus("form-status", "");
+  });
 
   document.querySelectorAll("#form-panel select, #form-panel input, #form-panel textarea")
     .forEach(el => el.addEventListener("input", buildPrompt));
   document.querySelectorAll("#form-panel select").forEach(el => el.addEventListener("change", buildPrompt));
   document.querySelectorAll("#accessories input").forEach(cb => cb.addEventListener("change", buildPrompt));
 
-  $("randomize").addEventListener("click", randomize);
-  $("clear").addEventListener("click", clearAll);
+  $("randomize").addEventListener("click", () => withUndo(randomize, "New random character."));
+  $("clear").addEventListener("click", () => withUndo(clearAll, "Cleared."));
   $("copy").addEventListener("click", () => copyPrompt($("copy")));
   $("copy-mobile").addEventListener("click", () => copyPrompt($("copy-mobile")));
   $("share").addEventListener("click", () => shareCharacter($("share")));
@@ -834,7 +1004,7 @@ function init() {
     target.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "start" });
   });
 
-  applyUrlSettings();
+  applySettings(savedCharacter() || new URLSearchParams(window.location.search));
   buildPrompt();
 }
 

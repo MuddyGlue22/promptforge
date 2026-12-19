@@ -12,19 +12,26 @@
 <meta property="og:description" content="One painted-miniature prompt on Seedream 5 Pro and Nano Banana 2.1: two very different tabletop minis of the same dwarf warrior, with the exact prompt.">
 <meta property="og:url" content="https://tavernportraits.com/gallery/compare/dwarf-warrior-miniature/">
 <meta property="og:image" content="https://tavernportraits.com/gallery/img/compare-dwarf-warrior-miniature-seedream-full.webp">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/sentient-300.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 <script defer src="/stats.js"></script>
 </head>
 <body>
 <div class="wrap">
-  <header>
-    <p class="breadcrumb"><a href="/gallery/">&larr; Character Gallery</a></p>
+  <header class="masthead">
+    <a class="wordmark" href="/">Tavern Portraits</a>
+    <nav aria-label="Site">
+      <a href="/gallery/" aria-current="page">Gallery</a>
+      <a href="/changes">What's new</a>
+    </nav>
+  </header>
+
+  <div class="page-head">
+    <p class="breadcrumb"><a href="/gallery/">Character gallery</a></p>
     <h1>Dwarf Warrior Miniature: one prompt, two models</h1>
     <p>The same dwarf with the Painted miniature style, which always asks for a full-body figure on its round base. One prompt, sent unchanged to two image models on OpenMov, and two very different takes on a painted mini.</p>
-  </header>
+  </div>
 
   <main>
     <div class="compare-grid" style="--cols: 2">
@@ -70,6 +77,7 @@ A single character, clearly the focus of the image. Correct anatomy with natural
       <div class="actions">
         <a class="button" href="/?ruleset=Generic+Fantasy&amp;ancestry=Dwarf&amp;class=Warrior&amp;gender=Male&amp;age=Middle-aged&amp;build=Stocky&amp;hair=Shaved&amp;eyes=Brown&amp;skin=Tan&amp;expression=Determined&amp;weapon=Greataxe&amp;armour=Plate&amp;accessories=Cloak%2CPauldron%2CGauntlets%2CTabard&amp;framing=Full+body&amp;setting=Ruined+city&amp;lighting=Warm+firelight&amp;pose=Relaxed+stance&amp;style=Painted+miniature&amp;target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29">Try this character</a>
         <button type="button" id="copy-prompt">Copy prompt</button>
+        <p class="status" id="copy-status" role="status" aria-live="polite"></p>
       </div>
 
 
@@ -114,7 +122,12 @@ A single character, clearly the focus of the image. Correct anatomy with natural
 <script>
 document.getElementById("copy-prompt").addEventListener("click", () => {
   const btn = document.getElementById("copy-prompt");
-  navigator.clipboard.writeText(document.getElementById("prompt").textContent).then(() => {
+  const prompt = document.getElementById("prompt");
+  const status = document.getElementById("copy-status");
+  const copy = navigator.clipboard && window.isSecureContext
+    ? navigator.clipboard.writeText(prompt.textContent) : Promise.reject(new Error("no clipboard"));
+  copy.then(() => {
+    status.textContent = "";
     btn.textContent = "Copied!";
     btn.classList.add("copied");
     clearTimeout(btn._reset);
@@ -122,6 +135,17 @@ document.getElementById("copy-prompt").addEventListener("click", () => {
       btn.textContent = "Copy prompt";
       btn.classList.remove("copied");
     }, 1600);
+  }, () => {
+    // The browser refused: select the prompt so it can be copied by hand.
+    const range = document.createRange();
+    range.selectNodeContents(prompt);
+    const selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    const key = /Mac|iPhone|iPad/.test(navigator.platform) ? "Cmd+C" : "Ctrl+C";
+    status.textContent = window.matchMedia("(pointer: coarse)").matches
+      ? "Couldn't copy automatically. Press and hold the prompt, then choose Copy."
+      : `Couldn't copy automatically. The prompt is selected: press ${key} to copy it.`;
   });
 });
 </script>

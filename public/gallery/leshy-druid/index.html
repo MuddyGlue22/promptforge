@@ -3,28 +3,35 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Leshy Druid – AI Character Portrait &amp; Prompt | Tavern Portraits</title>
+<title>Leshy Druid | AI Character Portrait &amp; Prompt | Tavern Portraits</title>
 <meta name="description" content="A bark-skinned leshy druid with a gourd head in a misty swamp, watercolour by Qwen Image Pro. The full Pathfinder 2e prompt and the details Qwen added.">
 <link rel="canonical" href="https://tavernportraits.com/gallery/leshy-druid/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Tavern Portraits">
-<meta property="og:title" content="Leshy Druid – AI character portrait and prompt">
+<meta property="og:title" content="Leshy Druid | AI character portrait and prompt">
 <meta property="og:description" content="A bark-skinned leshy druid with a gourd head in a misty swamp, watercolour by Qwen Image Pro. The full Pathfinder 2e prompt and the details Qwen added.">
 <meta property="og:url" content="https://tavernportraits.com/gallery/leshy-druid/">
 <meta property="og:image" content="https://tavernportraits.com/gallery/img/08-leshy-druid-full.webp">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/sentient-300.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 <script defer src="/stats.js"></script>
 </head>
 <body>
 <div class="wrap">
-  <header>
-    <p class="breadcrumb"><a href="/gallery/">&larr; Character Gallery</a></p>
+  <header class="masthead">
+    <a class="wordmark" href="/">Tavern Portraits</a>
+    <nav aria-label="Site">
+      <a href="/gallery/" aria-current="page">Gallery</a>
+      <a href="/changes">What's new</a>
+    </nav>
+  </header>
+
+  <div class="page-head">
+    <p class="breadcrumb"><a href="/gallery/">Character gallery</a></p>
     <h1>Leshy Druid</h1>
     <p>Built with the Tavern Portraits prompt builder (Pathfinder 2e ruleset), then generated with Qwen Image Pro.</p>
-  </header>
+  </div>
 
   <main class="character">
     <figure class="character-img">
@@ -65,6 +72,7 @@ A single character, clearly the focus of the image. Correct anatomy with natural
       <div class="actions">
         <a class="button" href="/?ruleset=Pathfinder+2e&amp;ancestry=Leshy&amp;class=Druid&amp;gender=Androgynous&amp;age=Ageless&amp;build=Slender&amp;eyes=Green&amp;skin=Other&amp;skin-other=mossy+oak+with+small+white+blossoms&amp;expression=Serene&amp;weapon=Staff&amp;armour=None&amp;accessories=Satchel&amp;framing=Full+body&amp;setting=Swamp&amp;lighting=Soft+natural+light&amp;pose=Relaxed+stance&amp;style=Watercolour&amp;target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29">Try this character</a>
         <button type="button" id="copy-prompt">Copy prompt</button>
+        <p class="status" id="copy-status" role="status" aria-live="polite"></p>
       </div>
 
 
@@ -93,8 +101,8 @@ A single character, clearly the focus of the image. Correct anatomy with natural
   </main>
 
   <nav class="pager" aria-label="More characters">
-    <a href="/gallery/halfling-bard/">&larr; Halfling Bard</a>
-    <a href="/gallery/tengu-alchemist/">Tengu Alchemist &rarr;</a>
+    <a href="/gallery/halfling-bard/" rel="prev"><span class="pager-dir">Previous</span>Halfling Bard</a>
+    <a href="/gallery/tengu-alchemist/" rel="next"><span class="pager-dir">Next</span>Tengu Alchemist</a>
   </nav>
 
   <p class="ai-note">This image is AI-generated and shown exactly as Qwen Image Pro produced it, with no retouching or cropping.</p>
@@ -111,7 +119,12 @@ A single character, clearly the focus of the image. Correct anatomy with natural
 <script>
 document.getElementById("copy-prompt").addEventListener("click", () => {
   const btn = document.getElementById("copy-prompt");
-  navigator.clipboard.writeText(document.getElementById("prompt").textContent).then(() => {
+  const prompt = document.getElementById("prompt");
+  const status = document.getElementById("copy-status");
+  const copy = navigator.clipboard && window.isSecureContext
+    ? navigator.clipboard.writeText(prompt.textContent) : Promise.reject(new Error("no clipboard"));
+  copy.then(() => {
+    status.textContent = "";
     btn.textContent = "Copied!";
     btn.classList.add("copied");
     clearTimeout(btn._reset);
@@ -119,6 +132,17 @@ document.getElementById("copy-prompt").addEventListener("click", () => {
       btn.textContent = "Copy prompt";
       btn.classList.remove("copied");
     }, 1600);
+  }, () => {
+    // The browser refused: select the prompt so it can be copied by hand.
+    const range = document.createRange();
+    range.selectNodeContents(prompt);
+    const selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    const key = /Mac|iPhone|iPad/.test(navigator.platform) ? "Cmd+C" : "Ctrl+C";
+    status.textContent = window.matchMedia("(pointer: coarse)").matches
+      ? "Couldn't copy automatically. Press and hold the prompt, then choose Copy."
+      : `Couldn't copy automatically. The prompt is selected: press ${key} to copy it.`;
   });
 });
 </script>
