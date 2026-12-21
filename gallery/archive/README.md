@@ -33,3 +33,10 @@ Earlier runs of the gallery, kept for a future write-up on how the builder and t
 - From the Undead Wizard on, Seedream was run at 3:4 instead of 2:3 by mistake (same model, Seedream 5 Pro), so those images are 1776x2368 JPEGs; Clank Guardian and Dwarf Cleric are 2:3 PNGs (1680x2512). WAN and Qwen came back at 1672x2508 apart from the Dragonborn (1365x2048).
 - Sources are in `gallery/run4/` (not tracked) and live in `gallery/images/`. `run4-openmov/` holds the run-4 sheet (`prompts.md`) and the live data at the end of the run (`characters.json`, `comparisons.json`).
 - Builder fixes that came out of run 5's planning: the Pathfinder goblin wasn't named, armour lacked an article ("wearing chain shirt"), and "empty hands" clashed with class text.
+
+## Run 5: OpenMov (21 December 2026)
+
+- 11 new characters (18–28) chosen to match search queries, plus remakes of Faerie Sorcerer, Tiefling Warlock and Dwarf Cleric after the 21 December builder fixes. Same model per remake as before; paid credits.
+- Every image came out at 3:4 rather than 2:3: Seedream 1776x2368 JPEG, Nano Banana 1792x2400 PNG, Qwen and WAN 1773x2364 PNG. Matched to the sheet by download order and size.
+- The Half-Orc Barbarian (WAN, comic book) came out bare-chested despite "torso fully covered"; kept with a note.
+- Sources are in `gallery/run5/` (not tracked) and live in `gallery/images/`; the sheet is `gallery/prompts.md`.

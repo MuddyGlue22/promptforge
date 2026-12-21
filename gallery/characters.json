@@ -69,7 +69,7 @@
  {
   "slug": "03-faerie-sorcerer",
   "title": "Faerie Sorcerer",
-  "description": "A silver-haired faerie sorcerer with veined insect wings, in watercolour by Qwen Image Pro. The full Daggerheart prompt and what the model kept or softened.",
+  "description": "A faerie sorcerer with veined insect wings in a misty watercolour forest, by Qwen Image Pro. The Daggerheart prompt behind it, ready to copy.",
   "settings": {
    "ruleset": "Daggerheart",
    "ancestry": "Faerie",
@@ -94,15 +94,14 @@
    "target-model": "Most models (GPT Image, Seedream, etc.)"
   },
   "model": "Qwen Image Pro",
-  "prompt": "Generate an image.\n\nSUBJECT\nAn ageless, slender non-binary faerie, a winged humanoid with membranous, insect-like wings and subtle insectile features, portrayed as a sorcerer, with raw magic crackling around their hands and subtle signs of a magical bloodline in their features. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: silver, eyes: violet, skin: pale, expression: serene.\n\nGEAR\nwearing cloth robes, empty hands, accessories: circlet.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: casting a spell. Setting: forest. Lighting: magical glow.\n\nSTYLE\nWatercolour.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
-  "note": "The rulebook-based Faerie description shows in the wings, now veined and membranous like an insect's rather than the iridescent butterfly wings of run 2. Silver hair, violet eyes, a circlet and crackling violet magic in a soft watercolour forest. The other insectile features stayed very subtle, and the face reads more elven than insect-like.",
-  "alt": "AI-generated watercolour of a pale, silver-haired faerie with violet eyes, pointed ears and veined, membranous insect wings, wearing simple robes and a circlet and holding crackling violet magic in a misty forest",
-  "builder_changed": true
+  "prompt": "Generate an image.\n\nSUBJECT\nAn ageless, slender non-binary faerie, a winged humanoid with membranous, insect-like wings and subtle insectile features, portrayed as a sorcerer, with raw magic crackling around their hands and subtle signs of a magical bloodline in their features. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: silver, eyes: violet, skin: pale, expression: serene.\n\nGEAR\nwearing cloth robes, no weapon, accessories: circlet.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: casting a spell. Setting: forest. Lighting: magical glow.\n\nSTYLE\nWatercolour.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "A fresh roll after the builder change, which only swapped \"empty hands\" for \"no weapon\". Veined, see-through wings, silver hair, violet eyes, a delicate circlet and long blue and green robes, with rainbow-coloured magic flaring from one hand. As in run 4, the face reads more elven than insect-like.",
+  "alt": "AI-generated watercolour of a pale, silver-haired faerie sorcerer with translucent veined wings and blue-green robes, conjuring multicoloured magic in a misty forest"
  },
  {
   "slug": "04-tiefling-warlock",
   "title": "Tiefling Warlock",
-  "description": "A crimson-skinned tiefling warlock glancing over her shoulder in a firelit tavern, by Nano Banana 2.1. The D&D prompt, and the glowing markings it gave her.",
+  "description": "A crimson-skinned tiefling warlock with a spellbook in a candlelit tavern, by Nano Banana 2.1. The D&D prompt behind it, ready to copy.",
   "settings": {
    "ruleset": "D&D 5e",
    "ancestry": "Tiefling",
@@ -128,15 +127,14 @@
    "target-model": "Most models (GPT Image, Seedream, etc.)"
   },
   "model": "Nano Banana 2.1",
-  "prompt": "Generate an image.\n\nSUBJECT\nAn adult, athletic female tiefling with curling horns, a long pointed tail, and solid-coloured eyes, portrayed as a warlock, with eldritch markings on the skin, an eerie otherworldly glow, and a token of their patron. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: black, eyes: gold, skin: deep crimson, expression: confident.\n\nGEAR\nwearing light cloak, carrying a spellbook, accessories: amulet.\n\nSCENE\nFraming: close-up portrait, head and shoulders. Pose: looking over shoulder. Setting: tavern. Lighting: warm firelight.\n\nSTYLE\nDark fantasy painting.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
-  "note": "Deep crimson skin, big curled horns, gold eyes and a pointed tail, glancing back over her shoulder with a spellbook held to her chest. The eldritch markings now glow violet to match the amulet, rather than the pale lines of run 3. The tavern behind her has a few blurred customers, even though the prompt asks for a single character.",
-  "alt": "AI-generated dark fantasy painting of a crimson-skinned tiefling woman with curled horns, gold eyes and glowing violet markings, wearing a hooded cloak and a glowing amulet and holding a spellbook, looking over her shoulder in a firelit tavern",
-  "builder_changed": true
+  "prompt": "Generate an image.\n\nSUBJECT\nAn adult, athletic female tiefling with curling horns, a long pointed tail, and solid-coloured eyes, portrayed as a warlock, with eldritch markings on the skin, an eerie otherworldly glow, and a token of their patron. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: black, eyes: gold, skin: deep crimson, expression: confident.\n\nGEAR\nwearing a light cloak, carrying a spellbook, accessories: amulet.\n\nSCENE\nFraming: close-up portrait, head and shoulders. Pose: looking over shoulder. Setting: tavern. Lighting: warm firelight.\n\nSTYLE\nDark fantasy painting.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "A fresh roll after the builder change, which only added \"a\" before \"light cloak\". Deep crimson skin, heavy ridged horns, glowing gold eyes and violet markings on her arm, holding a strapped spellbook. She glances back over her shoulder with a sly smile, and a few blurred figures sit in the tavern behind her again.",
+  "alt": "AI-generated dark fantasy painting of a crimson-skinned tiefling warlock with large curled horns, glowing gold eyes and long black hair, holding a leather-bound spellbook in a candlelit tavern"
  },
  {
   "slug": "05-dwarf-cleric",
   "title": "Dwarf Cleric",
-  "description": "A red-bearded dwarf cleric on a mountain pass, painted in oils by Seedream 5 Pro. The full D&D prompt, plus the holy symbol the model chose on its own.",
+  "description": "A red-bearded dwarf cleric with a warhammer on a stormy mountain pass, by Seedream 5 Pro. The D&D prompt behind it, ready to copy.",
   "settings": {
    "ruleset": "D&D 5e",
    "ancestry": "Dwarf",
@@ -162,10 +160,9 @@
    "target-model": "Most models (GPT Image, Seedream, etc.)"
   },
   "model": "Seedream 5 Pro",
-  "prompt": "Generate an image.\n\nSUBJECT\nA middle-aged, stocky male dwarf, short and broad-shouldered, with a sturdy frame and a thick, braided beard, portrayed as a cleric, with a prominently displayed holy symbol, vestments worn over armour, and a soft divine glow. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: red, eyes: brown, skin: fair, expression: grim.\n\nGEAR\nwearing chain shirt, carrying a warhammer, accessories: cloak, amulet.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: mountain pass. Lighting: dramatic side light.\n\nSTYLE\nClassic oil painting.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
-  "note": "Seedream's third near-identical version: a braided red beard, a chain shirt under a white, green and gold tabard, a black cloak and a halo-like glow on a rocky mountain pass. The warhammer is a proper hammer again, and this time the holy symbol is a ringed cross, though the prompt never names a faith.",
-  "alt": "AI-generated oil painting of a stern red-bearded dwarf cleric in chainmail, a white and green tabard with a gold ringed cross and a black cloak, holding a warhammer on a rocky mountain pass with a halo-like glow behind his head",
-  "builder_changed": true
+  "prompt": "Generate an image.\n\nSUBJECT\nA middle-aged, stocky male dwarf, short and broad-shouldered, with a sturdy frame and a thick, braided beard, portrayed as a cleric, with a prominently displayed holy symbol, vestments worn over armour, and a soft divine glow. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: red, eyes: brown, skin: fair, expression: grim.\n\nGEAR\nwearing a chain shirt, carrying a warhammer, accessories: cloak, amulet.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: mountain pass. Lighting: dramatic side light.\n\nSTYLE\nClassic oil painting.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "A fresh roll after the builder change, which only added \"a\" before \"chain shirt\". A braided red beard, a chain shirt under a red and green tabard, a green cloak and a warhammer raised in one hand. The glowing holy symbol on his chest is a triangle this time, though the prompt never names a faith.",
+  "alt": "AI-generated classic oil painting of a stocky, red-bearded dwarf cleric in a chain shirt, tabard and green cloak, raising a warhammer on a rocky mountain pass under storm clouds, a glowing holy symbol on his chest"
  },
  {
   "slug": "06-dragonborn-paladin",
@@ -543,5 +540,361 @@
   "prompt": "Generate an image.\n\nSUBJECT\nAn adult, athletic female orc with prominent tusks, a heavy brow, and a broad, powerful build, portrayed as a ranger, in weathered, earth-toned travel layers, with a quiver, a hunting knife, and road-worn boots. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: black, eyes: amber, skin: green, expression: wary.\n\nGEAR\nwearing studded leather armour, carrying a longbow.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: looking over shoulder. Setting: forest. Lighting: soft natural light.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
   "note": "Green skin, tusks, pointed ears and long braided black hair, in studded leather with a longbow, a quiver on her back and a hunting knife at her belt. 'Looking over shoulder' came out properly this time: she has her back half to us and glances round, in a sunlit forest.",
   "alt": "AI-generated painterly illustration of a green-skinned orc woman ranger with tusks, pointed ears and long black braids, in studded leather with a longbow, a quiver and a knife, looking back over her shoulder in a sunlit forest"
+ },
+ {
+  "slug": "18-elf-wizard",
+  "title": "Elf Wizard",
+  "description": "A silver-haired elf wizard casting a spell in a ruined city, by Seedream 5 Pro. The D&D 5e prompt behind it, ready to copy.",
+  "settings": {
+   "ruleset": "D&D 5e",
+   "ancestry": "Elf",
+   "class": "Wizard",
+   "gender": "Female",
+   "age": "Adult",
+   "build": "Slender",
+   "hair": "Silver",
+   "eyes": "Violet",
+   "skin": "Fair",
+   "expression": "Serene",
+   "weapon": "Spellbook",
+   "armour": "Cloth robes",
+   "accessories": [
+    "Circlet"
+   ],
+   "framing": "Three-quarter",
+   "setting": "Ruined city",
+   "lighting": "Magical glow",
+   "pose": "Casting a spell",
+   "style": "Painterly fantasy illustration",
+   "target-model": "Most models (GPT Image, Seedream, etc.)"
+  },
+  "model": "Seedream 5 Pro",
+  "prompt": "Generate an image.\n\nSUBJECT\nAn adult, slender female elf with long, pointed ears, fine-boned features, and a graceful, ageless air, portrayed as a wizard, with ink-stained fingers, a satchel of scrolls, and faint arcane sigils glowing in the air nearby. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: silver, eyes: violet, skin: fair, expression: serene.\n\nGEAR\nwearing cloth robes, carrying a spellbook, accessories: circlet.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: casting a spell. Setting: ruined city. Lighting: magical glow.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "Silver hair, violet eyes, pointed ears and white and violet robes, with violet magic coiling around both hands and faint runes in the air. The spellbook is tucked into a satchel stuffed with scrolls, which comes from the wizard description rather than the weapon choice. The circlet shows as a small jewel on her forehead.",
+  "alt": "AI-generated painterly illustration of a silver-haired female elf wizard in white robes casting violet magic among ruined stone towers, with a satchel holding a spellbook and scrolls"
+ },
+ {
+  "slug": "19-human-fighter",
+  "title": "Human Fighter",
+  "description": "A red-haired human fighter in a chain shirt and green cloak on a mountain pass, by Nano Banana 2.1. The gallery's first photorealistic D&D 5e prompt.",
+  "settings": {
+   "ruleset": "D&D 5e",
+   "ancestry": "Human",
+   "class": "Fighter",
+   "gender": "Female",
+   "age": "Adult",
+   "build": "Athletic",
+   "hair": "Red",
+   "eyes": "Green",
+   "skin": "Tan",
+   "expression": "Determined",
+   "weapon": "Longsword",
+   "armour": "Chain shirt",
+   "accessories": [
+    "Cloak"
+   ],
+   "framing": "Full body",
+   "setting": "Mountain pass",
+   "lighting": "Overcast daylight",
+   "pose": "Standing heroically",
+   "style": "Photorealistic",
+   "target-model": "Most models (GPT Image, Seedream, etc.)"
+  },
+  "model": "Nano Banana 2.1",
+  "prompt": "Generate an image.\n\nSUBJECT\nAn adult, athletic female human, portrayed as a fighter, in well-maintained armour, with the disciplined bearing of a trained soldier. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: red, eyes: green, skin: tan, expression: determined.\n\nGEAR\nwearing a chain shirt, carrying a longsword, accessories: cloak.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: mountain pass. Lighting: overcast daylight.\n\nSTYLE\nPhotorealistic, like a still from a high-budget fantasy film: real skin and material textures, practical costume and props, and a shallow depth of field.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "Photorealistic and plain in the best way: a red-haired woman in a chain shirt, leather bracers and a heavy green cloak, one hand on a longsword, standing on a rocky mountain track under grey skies. It looks like a still from a film, as the style asks. There's nothing magical in the picture at all.",
+  "alt": "AI-generated photorealistic image of a red-haired female human fighter in a chain shirt and long green cloak, holding a longsword at her side on a misty mountain path"
+ },
+ {
+  "slug": "20-half-elf-bard",
+  "title": "Half-Elf Bard",
+  "description": "A grinning half-elf bard with a lute and rapier in a sunny castle courtyard, by Qwen Image Pro. The D&D 5e prompt behind it, ready to copy.",
+  "settings": {
+   "ruleset": "D&D 5e",
+   "ancestry": "Half-Elf",
+   "class": "Bard",
+   "gender": "Male",
+   "age": "Young",
+   "build": "Lanky",
+   "hair": "Brown",
+   "eyes": "Blue",
+   "skin": "Olive",
+   "expression": "Mischievous",
+   "weapon": "Rapier",
+   "armour": "Studded leather",
+   "accessories": [
+    "Satchel",
+    "Feathered cap"
+   ],
+   "framing": "Three-quarter",
+   "setting": "Castle courtyard",
+   "lighting": "Soft natural light",
+   "pose": "Relaxed stance",
+   "style": "Painterly fantasy illustration",
+   "target-model": "Most models (GPT Image, Seedream, etc.)"
+  },
+  "model": "Qwen Image Pro",
+  "prompt": "Generate an image.\n\nSUBJECT\nA young adult, lanky male half-elf with softly pointed ears and features blending human and elven traits, portrayed as a bard, with a musical instrument close at hand, flamboyant layered clothing, and a confident, expressive bearing. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: brown, eyes: blue, skin: olive, expression: mischievous.\n\nGEAR\nwearing studded leather armour, carrying a rapier, accessories: satchel, feathered cap.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: relaxed stance. Setting: castle courtyard. Lighting: soft natural light.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "The lute comes from the bard description, since the weapon choice was the rapier. A purple cap with a long feather, a green waistcoat over a loose shirt, a satchel and a mischievous grin, in a courtyard full of climbing roses. The pointed ears are clear. The studded leather armour hardly shows, apart from a bracer.",
+  "alt": "AI-generated painterly illustration of a smiling young half-elf bard in a feathered purple cap and green waistcoat, holding a lute with a rapier at his hip, in a rose-covered castle courtyard"
+ },
+ {
+  "slug": "21-aasimar-paladin",
+  "title": "Aasimar Paladin",
+  "description": "An aasimar paladin with glowing eyes and a golden halo in a castle courtyard, by Seedream 5 Pro. The D&D 5e prompt behind it, ready to copy.",
+  "settings": {
+   "ruleset": "D&D 5e",
+   "ancestry": "Aasimar",
+   "class": "Paladin",
+   "gender": "Female",
+   "age": "Adult",
+   "build": "Athletic",
+   "hair": "White",
+   "eyes": "Gold",
+   "skin": "Brown",
+   "expression": "Serene",
+   "weapon": "Longsword",
+   "armour": "Plate",
+   "accessories": [
+    "Gauntlets",
+    "Tabard"
+   ],
+   "framing": "Full body",
+   "setting": "Castle courtyard",
+   "lighting": "Dramatic side light",
+   "pose": "Leaning on weapon",
+   "style": "Classic oil painting",
+   "target-model": "Most models (GPT Image, Seedream, etc.)"
+  },
+  "model": "Seedream 5 Pro",
+  "prompt": "Generate an image.\n\nSUBJECT\nAn adult, athletic female aasimar with an otherworldly beauty, faintly luminous eyes, and a subtle celestial radiance, portrayed as a paladin, in polished armour bearing a sacred emblem, with a tabard and an air of righteous resolve. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: white, eyes: gold, skin: brown, expression: serene.\n\nGEAR\nwearing full plate armour, carrying a longsword, accessories: gauntlets, tabard.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: leaning on weapon. Setting: castle courtyard. Lighting: dramatic side light.\n\nSTYLE\nClassic oil painting.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "Glowing gold eyes and a ring of golden light around her helmet show the aasimar's celestial side. Full plate, a red tabard with a sun emblem, and both hands resting on the pommel of a longsword whose point touches the ground. The helmet hides most of her white hair, leaving just a braid. She stands rather than leans on the sword.",
+  "alt": "AI-generated classic oil painting of a brown-skinned female aasimar paladin in full plate and a red sun tabard, glowing gold eyes and a halo above her helmet, hands on a longsword in a castle courtyard"
+ },
+ {
+  "slug": "22-half-orc-barbarian",
+  "title": "Half-Orc Barbarian",
+  "description": "A green-skinned half-orc barbarian with a greataxe in a comic book forest, by WAN 2.7 Pro. The D&D 5e prompt behind it, and where it missed.",
+  "settings": {
+   "ruleset": "D&D 5e",
+   "ancestry": "Half-Orc",
+   "class": "Barbarian",
+   "gender": "Male",
+   "age": "Adult",
+   "build": "Muscular",
+   "hair": "Black",
+   "eyes": "Brown",
+   "skin": "Green",
+   "expression": "Fierce",
+   "weapon": "Greataxe",
+   "armour": "Leather",
+   "framing": "Full body",
+   "setting": "Forest",
+   "lighting": "Dramatic side light",
+   "pose": "Mid-action",
+   "style": "Comic book",
+   "target-model": "Most models (GPT Image, Seedream, etc.)"
+  },
+  "model": "WAN 2.7 Pro",
+  "prompt": "Generate an image.\n\nSUBJECT\nAn adult, muscular male half-orc with a strong jaw, small protruding tusks, and a powerful, muscular frame, portrayed as a barbarian, draped in a heavy fur mantle, torso fully covered by their armour or clothing, with powerful arms, war paint, and a fierce, untamed look. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: black, eyes: brown, skin: green, expression: fierce.\n\nGEAR\nwearing leather armour, carrying a massive two-handed greataxe with a long haft and a broad, heavy blade.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: mid-action. Setting: forest. Lighting: dramatic side light.\n\nSTYLE\nComic book art: bold ink outlines, flat colours, and dramatic shading.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "Bold ink lines and flat colours, as the comic book style asks, with a proper long-hafted greataxe over his shoulder. But he's bare-chested: WAN gave him a fur mantle, a fur kilt and leather straps, despite the prompt saying \"torso fully covered\" and \"leather armour\". The Orc Barbarian did the same in run 3. He's barefoot too. We kept it to show what can happen.",
+  "alt": "AI-generated comic book illustration of a muscular green-skinned half-orc barbarian with tusks, bare-chested under a fur mantle, holding a large greataxe in a forest"
+ },
+ {
+  "slug": "23-gnome-rogue",
+  "title": "Gnome Rogue",
+  "description": "A bespectacled gnome rogue creeping through a dungeon, in a storybook style by Nano Banana 2.1. The D&D 5e prompt behind it, ready to copy.",
+  "settings": {
+   "ruleset": "D&D 5e",
+   "ancestry": "Gnome",
+   "class": "Rogue",
+   "gender": "Female",
+   "age": "Young",
+   "build": "Slender",
+   "hair": "Blonde",
+   "eyes": "Amber",
+   "skin": "Fair",
+   "expression": "Mischievous",
+   "weapon": "Dagger pair",
+   "armour": "Leather",
+   "accessories": [
+    "Hood",
+    "Spectacles"
+   ],
+   "framing": "Full body",
+   "setting": "Dungeon",
+   "lighting": "Magical glow",
+   "pose": "Crouched and alert",
+   "style": "Storybook illustration",
+   "target-model": "Most models (GPT Image, Seedream, etc.)"
+  },
+  "model": "Nano Banana 2.1",
+  "prompt": "Generate an image.\n\nSUBJECT\nA young adult, slender female gnome, very small with a large nose, bright curious eyes, and an animated expression, portrayed as a rogue, in dark, close-fitting clothing with hidden blades and pouches, half in shadow, with a sly, watchful look. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: blonde, eyes: amber, skin: fair, expression: mischievous.\n\nGEAR\nwearing leather armour, carrying a pair of daggers, accessories: hood, spectacles.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: crouched and alert. Setting: dungeon. Lighting: magical glow.\n\nSTYLE\nClassic storybook illustration: delicate pen lines and gentle colour washes, like a fairy-tale picture book.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "A big nose, round spectacles and blonde hair under a dark hood, with a sly grin. Dark leather, a dagger in one hand and a second blade sheathed at her hip, crouching on a dungeon floor. The pen lines and soft washes look like a picture book, as the style asks. With no one else in the scene, nothing shows how small she is.",
+  "alt": "AI-generated storybook illustration of a hooded female gnome rogue with round spectacles and blonde hair, crouching in a dungeon with a dagger in her hand"
+ },
+ {
+  "slug": "24-drakona-warrior",
+  "title": "Drakona Warrior",
+  "description": "A copper-scaled drakona warrior with a glaive on a mountain pass, by Seedream 5 Pro. The Daggerheart prompt behind it, ready to copy.",
+  "settings": {
+   "ruleset": "Daggerheart",
+   "ancestry": "Drakona",
+   "class": "Warrior",
+   "gender": "Male",
+   "age": "Adult",
+   "build": "Muscular",
+   "eyes": "Gold",
+   "skin": "Other",
+   "skin-other": "copper-red",
+   "expression": "Fierce",
+   "weapon": "Glaive",
+   "armour": "Scale mail",
+   "accessories": [
+    "Pauldron"
+   ],
+   "framing": "Full body",
+   "setting": "Mountain pass",
+   "lighting": "Dramatic side light",
+   "pose": "Leaning on weapon",
+   "style": "Digital concept art",
+   "target-model": "Most models (GPT Image, Seedream, etc.)"
+  },
+  "model": "Seedream 5 Pro",
+  "prompt": "Generate an image.\n\nSUBJECT\nAn adult, muscular male drakona, a wingless dragon in humanoid form, with thick scales and long, sharp teeth, portrayed as a warrior, in practical, battle-worn gear, with visible scars and a well-used weapon. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: gold, scales: copper-red, expression: fierce.\n\nGEAR\nwearing scale mail, carrying a glaive, a long polearm topped with a single curved blade, accessories: pauldron.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: leaning on weapon. Setting: mountain pass. Lighting: dramatic side light.\n\nSTYLE\nDigital concept art.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "A wingless dragon-headed humanoid with copper-red scales, fangs and a crest of horns, in dark scale mail and a ragged cloak. He grips a tall glaive with a single curved blade, the polearm the builder describes, and stands with one foot up on a rock rather than leaning on it.",
+  "alt": "AI-generated digital concept art of a copper-red scaled drakona warrior with a dragon's head, in scale mail and a tattered cloak, holding a tall curved-bladed glaive on a rocky mountain pass"
+ },
+ {
+  "slug": "25-firbolg-druid",
+  "title": "Firbolg Druid",
+  "description": "An elderly firbolg druid with horns and a leafy staff in a sunlit forest, in watercolour by Qwen Image Pro. The Daggerheart prompt behind it.",
+  "settings": {
+   "ruleset": "Daggerheart",
+   "ancestry": "Firbolg",
+   "class": "Druid",
+   "gender": "Female",
+   "age": "Elderly",
+   "build": "Heavy",
+   "hair": "White",
+   "eyes": "Green",
+   "skin": "Other",
+   "skin-other": "grey-brown",
+   "expression": "Serene",
+   "weapon": "Staff",
+   "armour": "Light cloak",
+   "accessories": [
+    "Amulet",
+    "Satchel"
+   ],
+   "framing": "Full body",
+   "setting": "Forest",
+   "lighting": "Soft natural light",
+   "pose": "Relaxed stance",
+   "style": "Watercolour",
+   "target-model": "Most models (GPT Image, Seedream, etc.)"
+  },
+  "model": "Qwen Image Pro",
+  "prompt": "Generate an image.\n\nSUBJECT\nAn elderly, heavy female firbolg, a tall, muscular bovine humanoid covered in fur, with a broad nose, long drooping ears, and often horns, portrayed as a druid, dressed in natural materials like leaves, bark, and bone, with moss or vines woven into their gear. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: white, eyes: green, fur: grey-brown, expression: serene.\n\nGEAR\nwearing a light cloak, carrying a staff, accessories: amulet, satchel.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: relaxed stance. Setting: forest. Lighting: soft natural light.\n\nSTYLE\nWatercolour.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "A gentle, cow-like face with small horns, long drooping ears and long white hair, grey-brown fur and hoof-like feet. She wears a cloak over clothes of leaves, moss and bark, with a bone pendant and a woven satchel, and holds a staff sprouting leaves. With no one beside her, the firbolg's height doesn't show.",
+  "alt": "AI-generated watercolour of an elderly female firbolg druid with a bovine face, small horns and white hair, in a cream cloak and leafy clothing, holding a sprouting staff in a sunlit forest"
+ },
+ {
+  "slug": "26-ribbet-bard",
+  "title": "Ribbet Bard",
+  "description": "A cheerful frog-folk ribbet bard playing a lute in a firefly-lit swamp, in a storybook style by Nano Banana 2.1. The Daggerheart prompt behind it.",
+  "settings": {
+   "ruleset": "Daggerheart",
+   "ancestry": "Ribbet",
+   "class": "Bard",
+   "gender": "Male",
+   "age": "Young",
+   "build": "Slender",
+   "eyes": "Gold",
+   "skin": "Green",
+   "expression": "Cheerful",
+   "weapon": "None visible",
+   "armour": "Leather",
+   "accessories": [
+    "Scarf",
+    "Feathered cap"
+   ],
+   "framing": "Full body",
+   "setting": "Swamp",
+   "lighting": "Warm firelight",
+   "pose": "Relaxed stance",
+   "style": "Storybook illustration",
+   "target-model": "Most models (GPT Image, Seedream, etc.)"
+  },
+  "model": "Nano Banana 2.1",
+  "prompt": "Generate an image.\n\nSUBJECT\nA young adult, slender male ribbet, a frog-like humanoid with protruding eyes set on the sides of the head, smooth, moist skin, and webbed hands and feet, portrayed as a bard, with a musical instrument close at hand, flamboyant layered clothing, and a confident, expressive bearing. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: gold, skin: green, expression: cheerful.\n\nGEAR\nwearing leather armour, no weapon, accessories: scarf, feathered cap.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: relaxed stance. Setting: swamp. Lighting: warm firelight.\n\nSTYLE\nClassic storybook illustration: delicate pen lines and gentle colour washes, like a fairy-tale picture book.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "With no weapon chosen, the bard's \"musical instrument close at hand\" became a lute he's actually playing. Big round eyes, webbed hands and feet, a feathered cap and a long striped scarf over patched clothes, standing on a mossy bank. The \"warm firelight\" comes from fireflies and a glow in the corner rather than a fire.",
+  "alt": "AI-generated storybook illustration of a green frog-like ribbet bard in a feathered cap and striped scarf, playing a lute in a swamp lit by fireflies"
+ },
+ {
+  "slug": "27-faun-witch",
+  "title": "Faun Witch",
+  "description": "A faun witch with goat legs and a scrying orb in a moonlit forest, by WAN 2.7 Pro. The Daggerheart prompt behind it, ready to copy.",
+  "settings": {
+   "ruleset": "Daggerheart",
+   "ancestry": "Faun",
+   "class": "Witch",
+   "gender": "Female",
+   "age": "Middle-aged",
+   "build": "Lanky",
+   "hair": "Black",
+   "eyes": "Amber",
+   "skin": "Tan",
+   "expression": "Wary",
+   "weapon": "None visible",
+   "armour": "Light cloak",
+   "accessories": [
+    "Hood",
+    "Amulet"
+   ],
+   "framing": "Three-quarter",
+   "setting": "Forest",
+   "lighting": "Moonlight",
+   "pose": "Casting a spell",
+   "style": "Dark fantasy painting",
+   "target-model": "Most models (GPT Image, Seedream, etc.)"
+  },
+  "model": "WAN 2.7 Pro",
+  "prompt": "Generate an image.\n\nSUBJECT\nA middle-aged, lanky female faun, a goat-like humanoid with curving horns, square pupils, a fur-covered goat-like lower body, and cloven hooves, portrayed as a witch, hung with charms, herbs, bones, and handmade talismans, with a small pet or a scrying stone close at hand and an air of old, mysterious magic. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: black, eyes: amber, skin: tan, expression: wary.\n\nGEAR\nwearing a light cloak, no weapon, accessories: hood, amulet.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: casting a spell. Setting: forest. Lighting: moonlight.\n\nSTYLE\nDark fantasy painting.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "Curving horns, goat ears, yellow eyes and long black hair under a grey hood, with furred goat legs ending in cloven hooves. She's hung with bones, charms and talismans and holds a glowing scrying orb, both from the witch description. The prompt asked for knees-up framing, but WAN showed her head to hoof.",
+  "alt": "AI-generated dark fantasy painting of a faun witch with curving horns, goat legs and hooves, in a grey hooded cloak hung with bones and charms, casting a spell and holding a glowing orb in a moonlit forest"
+ },
+ {
+  "slug": "28-goblin-alchemist",
+  "title": "Goblin Alchemist",
+  "description": "A grinning goblin alchemist holding a pink potion in a torchlit dungeon, by Qwen Image Pro. The Pathfinder 2e prompt behind it, ready to copy.",
+  "settings": {
+   "ruleset": "Pathfinder 2e",
+   "ancestry": "Goblin",
+   "class": "Alchemist",
+   "gender": "Male",
+   "age": "Young",
+   "build": "Slender",
+   "hair": "Bald",
+   "eyes": "Red",
+   "skin": "Green",
+   "expression": "Mischievous",
+   "weapon": "None visible",
+   "armour": "Leather",
+   "accessories": [
+    "Satchel",
+    "Spectacles"
+   ],
+   "framing": "Full body",
+   "setting": "Dungeon",
+   "lighting": "Warm firelight",
+   "pose": "Mid-action",
+   "style": "Painterly fantasy illustration",
+   "target-model": "Most models (GPT Image, Seedream, etc.)"
+  },
+  "model": "Qwen Image Pro",
+  "prompt": "Generate an image.\n\nSUBJECT\nA young adult, slender male goblin, a small, quick-witted humanoid with large ears and sharp features, portrayed as an alchemist, with bandoliers of glass vials, goggles, stained gloves, and a bubbling flask in hand. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: bald, eyes: red, skin: green, expression: mischievous.\n\nGEAR\nwearing leather armour, no weapon, accessories: satchel, spectacles.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: mid-action. Setting: dungeon. Lighting: warm firelight.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "note": "Green skin, huge pointed ears and a wide grin, holding up a flask of bubbling pink liquid. Bandoliers of coloured vials, leather armour and a satchel. He wears goggles and spectacles at once: the alchemist description asks for goggles, and the spectacles were picked as an accessory. The prompt asked for a full-body shot, but he's cut off at the thighs.",
+  "alt": "AI-generated painterly illustration of a green-skinned goblin alchemist with large pointed ears, goggles and spectacles, holding a flask of pink liquid in a torchlit dungeon, with bandoliers of potion vials"
  }
 ]
