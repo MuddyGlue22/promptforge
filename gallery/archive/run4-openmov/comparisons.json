@@ -1,0 +1,109 @@
+[
+ {
+  "slug": "dwarf-warrior",
+  "title": "Dwarf Warrior",
+  "description": "One photorealistic dwarf warrior prompt, four AI models: Seedream, Nano Banana, Qwen and WAN. See how each drew the greataxe and what each one added.",
+  "settings": {
+   "ruleset": "Generic Fantasy",
+   "ancestry": "Dwarf",
+   "class": "Warrior",
+   "gender": "Male",
+   "age": "Middle-aged",
+   "build": "Stocky",
+   "hair": "Shaved",
+   "eyes": "Brown",
+   "skin": "Tan",
+   "expression": "Determined",
+   "weapon": "Greataxe",
+   "armour": "Plate",
+   "accessories": [
+    "Cloak",
+    "Pauldron",
+    "Gauntlets",
+    "Tabard"
+   ],
+   "framing": "Three-quarter",
+   "setting": "Ruined city",
+   "lighting": "Warm firelight",
+   "pose": "Relaxed stance",
+   "style": "Photorealistic",
+   "target-model": "Most models (GPT Image, Seedream, etc.)"
+  },
+  "prompt": "Generate an image.\n\nSUBJECT\nA middle-aged, stocky male dwarf, short and broad-shouldered, with a sturdy frame and a thick, braided beard, portrayed as a warrior, in practical, battle-worn gear, with visible scars and a well-used weapon. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: shaved, eyes: brown, skin: tan, expression: determined.\n\nGEAR\nwearing full plate armour, carrying a massive two-handed greataxe with a long haft and a broad, heavy blade, accessories: cloak, pauldron, gauntlets, tabard.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: relaxed stance. Setting: ruined city. Lighting: warm firelight.\n\nSTYLE\nPhotorealistic, like a still from a high-budget fantasy film: real skin and material textures, practical costume and props, and a shallow depth of field.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "related": "13-dwarf-warrior-miniature",
+  "intro": "One prompt from the builder, using the new Photorealistic style, sent unchanged to four image models on OpenMov. Same words, same settings, four quite different dwarves. Each image is shown exactly as it came out.",
+  "entries": [
+   {
+    "key": "seedream",
+    "model": "Seedream 5 Pro",
+    "note": "Still the most convincing film still: dusk light, embers in the air and real skin texture, with a braided red beard and a yellow tabard with a red lion. The greataxe is a real two-hander this time, on a haft as tall as he is, held upright beside him.",
+    "alt": "AI-generated photorealistic image of a bald dwarf warrior with a braided red beard, plate armour, a dark cloak and a yellow lion tabard, holding a tall long-hafted greataxe upright in burning city ruins at dusk"
+   },
+   {
+    "key": "nano-banana",
+    "model": "Nano Banana 2.1",
+    "note": "Heavy engraved plate, beads in his braided beard and a ragged leather tabard, holding a big double-bladed greataxe across his body in both hands. The ruins behind him are burning, with embers drifting in the air.",
+    "alt": "AI-generated photorealistic image of a bald dwarf warrior with beads in his braided beard, engraved plate armour and a ragged tabard, holding a double-bladed greataxe across his body in burning ruins"
+   },
+   {
+    "key": "qwen",
+    "model": "Qwen Image Pro",
+    "note": "A big improvement on Qwen's run-2 version: proper plate, gauntlets and a red tabard, and a huge greataxe over his shoulder instead of a hand axe. The axe head runs off the top-left corner of the frame, and the long braided beard is as impressive as ever.",
+    "alt": "AI-generated photorealistic image of a bald, scarred dwarf warrior with a long braided beard, steel plate armour, a red tabard and a dark cloak, holding a large greataxe over his shoulder in burning ruins"
+   },
+   {
+    "key": "wan",
+    "model": "WAN 2.7 Pro",
+    "note": "The fullest suit of plate of the four, with a scarred, weathered face and grey-brown braids that now match his beard. WAN still lit the scene with torches, but the ruins are properly ruined this time, and the greataxe is a long-hafted double-bladed one held low across his body.",
+    "alt": "AI-generated photorealistic image of a bald, scarred dwarf warrior with braids in his beard, wearing full steel plate armour and a cloak, holding a long double-bladed greataxe in ruins lit by torches"
+   }
+  ]
+ },
+ {
+  "slug": "dwarf-warrior-miniature",
+  "title": "Dwarf Warrior Miniature",
+  "description": "One painted-miniature prompt on Seedream 5 Pro and Nano Banana 2.1: two very different tabletop minis of the same dwarf warrior, with the exact prompt.",
+  "settings": {
+   "ruleset": "Generic Fantasy",
+   "ancestry": "Dwarf",
+   "class": "Warrior",
+   "gender": "Male",
+   "age": "Middle-aged",
+   "build": "Stocky",
+   "hair": "Shaved",
+   "eyes": "Brown",
+   "skin": "Tan",
+   "expression": "Determined",
+   "weapon": "Greataxe",
+   "armour": "Plate",
+   "accessories": [
+    "Cloak",
+    "Pauldron",
+    "Gauntlets",
+    "Tabard"
+   ],
+   "framing": "Full body",
+   "setting": "Ruined city",
+   "lighting": "Warm firelight",
+   "pose": "Relaxed stance",
+   "style": "Painted miniature",
+   "target-model": "Most models (GPT Image, Seedream, etc.)"
+  },
+  "prompt": "Generate an image.\n\nSUBJECT\nA middle-aged, stocky male dwarf, short and broad-shouldered, with a sturdy frame and a thick, braided beard, portrayed as a warrior, in practical, battle-worn gear, with visible scars and a well-used weapon. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: shaved, eyes: brown, skin: tan, expression: determined.\n\nGEAR\nwearing full plate armour, carrying a massive two-handed greataxe with a long haft and a broad, heavy blade, accessories: cloak, pauldron, gauntlets, tabard.\n\nSCENE\nFraming: full-body shot, the entire figure visible from head to toe, standing on its round base. Pose: relaxed stance. Setting: ruined city. Lighting: warm firelight.\n\nSTYLE\nA hand-painted tabletop miniature figure on a round base, photographed close up, with fine brushwork, crisp highlights, and the setting shown as a small painted diorama.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "intro": "The same dwarf with the Painted miniature style, which always asks for a full-body figure on its round base. One prompt, sent unchanged to two image models on OpenMov, and two very different takes on a painted mini.",
+  "entries": [
+   {
+    "key": "seedream",
+    "model": "Seedream 5 Pro",
+    "note": "The whole figure on its round base again, with skulls in the rubble and a little brazier. Seedream gave him a horned helmet, hiding the shaved head, and a bold paint job: a ginger braided beard, a blue tabard with gold stars and lion emblems on his plate. The greataxe is held low at his side.",
+    "alt": "AI-generated image of a painted tabletop miniature of a dwarf warrior in a horned helmet with a braided ginger beard, plate armour with gold trim and a blue tabard with stars, holding a greataxe low on a round base with skulls, in front of ruined columns"
+   },
+   {
+    "key": "nano-banana",
+    "model": "Nano Banana 2.1",
+    "note": "Again the one that looks most like a photo of a real painted figure on a gaming table, with ruined-wall terrain and small fires behind. Bald, bronze plate, a red tabard and a two-handed greataxe held across the body in both hands.",
+    "alt": "AI-generated image of a painted tabletop miniature of a bald dwarf warrior with a braided beard, bronze plate armour and a red tabard, holding a two-handed greataxe across his body on a round base among ruined wall terrain with small fires"
+   }
+  ]
+ }
+]

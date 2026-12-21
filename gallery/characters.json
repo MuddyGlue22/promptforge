@@ -96,7 +96,8 @@
   "model": "Qwen Image Pro",
   "prompt": "Generate an image.\n\nSUBJECT\nAn ageless, slender non-binary faerie, a winged humanoid with membranous, insect-like wings and subtle insectile features, portrayed as a sorcerer, with raw magic crackling around their hands and subtle signs of a magical bloodline in their features. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: silver, eyes: violet, skin: pale, expression: serene.\n\nGEAR\nwearing cloth robes, empty hands, accessories: circlet.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: casting a spell. Setting: forest. Lighting: magical glow.\n\nSTYLE\nWatercolour.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
   "note": "The rulebook-based Faerie description shows in the wings, now veined and membranous like an insect's rather than the iridescent butterfly wings of run 2. Silver hair, violet eyes, a circlet and crackling violet magic in a soft watercolour forest. The other insectile features stayed very subtle, and the face reads more elven than insect-like.",
-  "alt": "AI-generated watercolour of a pale, silver-haired faerie with violet eyes, pointed ears and veined, membranous insect wings, wearing simple robes and a circlet and holding crackling violet magic in a misty forest"
+  "alt": "AI-generated watercolour of a pale, silver-haired faerie with violet eyes, pointed ears and veined, membranous insect wings, wearing simple robes and a circlet and holding crackling violet magic in a misty forest",
+  "builder_changed": true
  },
  {
   "slug": "04-tiefling-warlock",
@@ -129,7 +130,8 @@
   "model": "Nano Banana 2.1",
   "prompt": "Generate an image.\n\nSUBJECT\nAn adult, athletic female tiefling with curling horns, a long pointed tail, and solid-coloured eyes, portrayed as a warlock, with eldritch markings on the skin, an eerie otherworldly glow, and a token of their patron. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: black, eyes: gold, skin: deep crimson, expression: confident.\n\nGEAR\nwearing light cloak, carrying a spellbook, accessories: amulet.\n\nSCENE\nFraming: close-up portrait, head and shoulders. Pose: looking over shoulder. Setting: tavern. Lighting: warm firelight.\n\nSTYLE\nDark fantasy painting.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
   "note": "Deep crimson skin, big curled horns, gold eyes and a pointed tail, glancing back over her shoulder with a spellbook held to her chest. The eldritch markings now glow violet to match the amulet, rather than the pale lines of run 3. The tavern behind her has a few blurred customers, even though the prompt asks for a single character.",
-  "alt": "AI-generated dark fantasy painting of a crimson-skinned tiefling woman with curled horns, gold eyes and glowing violet markings, wearing a hooded cloak and a glowing amulet and holding a spellbook, looking over her shoulder in a firelit tavern"
+  "alt": "AI-generated dark fantasy painting of a crimson-skinned tiefling woman with curled horns, gold eyes and glowing violet markings, wearing a hooded cloak and a glowing amulet and holding a spellbook, looking over her shoulder in a firelit tavern",
+  "builder_changed": true
  },
  {
   "slug": "05-dwarf-cleric",
@@ -162,7 +164,8 @@
   "model": "Seedream 5 Pro",
   "prompt": "Generate an image.\n\nSUBJECT\nA middle-aged, stocky male dwarf, short and broad-shouldered, with a sturdy frame and a thick, braided beard, portrayed as a cleric, with a prominently displayed holy symbol, vestments worn over armour, and a soft divine glow. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: red, eyes: brown, skin: fair, expression: grim.\n\nGEAR\nwearing chain shirt, carrying a warhammer, accessories: cloak, amulet.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: mountain pass. Lighting: dramatic side light.\n\nSTYLE\nClassic oil painting.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
   "note": "Seedream's third near-identical version: a braided red beard, a chain shirt under a white, green and gold tabard, a black cloak and a halo-like glow on a rocky mountain pass. The warhammer is a proper hammer again, and this time the holy symbol is a ringed cross, though the prompt never names a faith.",
-  "alt": "AI-generated oil painting of a stern red-bearded dwarf cleric in chainmail, a white and green tabard with a gold ringed cross and a black cloak, holding a warhammer on a rocky mountain pass with a halo-like glow behind his head"
+  "alt": "AI-generated oil painting of a stern red-bearded dwarf cleric in chainmail, a white and green tabard with a gold ringed cross and a black cloak, holding a warhammer on a rocky mountain pass with a halo-like glow behind his head",
+  "builder_changed": true
  },
  {
   "slug": "06-dragonborn-paladin",

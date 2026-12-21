@@ -375,12 +375,15 @@ const CLASS_DETAILS_UNARMOURED = {
   "Champion": "bearing a deity's emblem, with a shield raised protectively"
 };
 
-// Armour names that are ambiguous on their own ("wearing leather", "wearing none").
+// Armour names that are ambiguous on their own ("wearing leather", "wearing none")
+// or need an article ("wearing a chain shirt").
 const ARMOUR_DETAILS = {
   "Leather": "leather armour",
   "Studded leather": "studded leather armour",
   "Plate": "full plate armour",
   "Half plate": "half-plate armour",
+  "Chain shirt": "a chain shirt",
+  "Light cloak": "a light cloak",
   "None": "no armour, just simple clothing"
 };
 
@@ -425,7 +428,7 @@ const ANCESTRY_DETAILS = {
   "Fungril": "a mushroom-folk humanoid with a cap of fungus instead of hair and spore-dusted skin",
   "Galapa": "a galapa, a turtle-like humanoid with a large, domed shell and a slow, deliberate manner",
   "Giant": "a giant, a towering humanoid around eight feet tall with broad shoulders, long arms, and a massive frame, clearly dwarfing the doorways, furniture, and any people nearby",
-  "Goblin": "a small, quick-witted humanoid with large ears and sharp features",
+  "Goblin": "a goblin, a small, quick-witted humanoid with large ears and sharp features",
   "Infernis": "an infernis, a demon-descended humanoid with horns, pointed ears, sharp canine teeth, long fingers with pointed nails, and sometimes a long, thin tail",
   "Simiah": "a simiah, a monkey- or ape-like humanoid with long limbs, dexterous prehensile feet, and sometimes a prehensile tail",
 
@@ -658,7 +661,8 @@ function buildPrompt() {
   sections.push(`APPEARANCE\n${appearance.join(", ")}.`);
   
   const weapon = $("weapon").value;
-  const handsPart = weapon === "None visible" ? "empty hands"
+  // "Empty hands" contradicted class text such as an alchemist's "flask in hand".
+  const handsPart = weapon === "None visible" ? "no weapon"
     : `carrying ${weaponText(weapon)}`;
   const accessories = [...$("accessories").querySelectorAll("input:checked")].map(cb => cb.value);
   const armour = $("armour").value;
