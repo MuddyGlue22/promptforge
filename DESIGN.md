@@ -29,7 +29,7 @@ Fonts are self-hosted in `public/fonts/` (Sentient 300 and 400 under the ITF Fre
 
 ## Controls
 - Primary: ink fill, paper text · 3px radius · 44px. One per page: Copy prompt on the builder, Try this character on gallery pages.
-- Secondary: 1px ink outline, transparent, fills ink on hover · same radius and height.
+- Secondary: 1px ink outline, transparent; on hover a paper-2 fill with a 2px ink edge, so it never looks like the primary · same radius and height.
 - Fields: card-coloured, 1px muted edge, inset focus outline in the slate focus colour.
 - The slate accent stays under 4% of a screen: link underlines, the drop cap, the focus ring, the copied state.
 

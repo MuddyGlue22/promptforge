@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/fonts/sentient-300.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="/styles.css?v=2026-12-22">
 <script defer src="/stats.js"></script>
 </head>
 <body>
@@ -32,6 +32,7 @@
     </nav>
   </header>
 
+  <main>
   <div class="page-head">
     <h1>Character Image Prompt Builder</h1>
     <p>Choose a ruleset, ancestry, class, setting, and gear, then copy a structured prompt for your image generator. Need inspiration? <a href="/gallery/">Browse the gallery</a>.</p>
@@ -41,155 +42,185 @@
     <div class="panel" id="form-panel">
       <div class="toolbar">
         <button type="button" id="randomize">Randomize</button>
-        <button type="button" id="clear">Clear</button>
+        <button type="button" id="randomize-rest" aria-describedby="randomize-rest-hint">Randomize the rest</button>
+        <button type="button" id="clear">Start over</button>
+        <span class="visually-hidden" id="randomize-rest-hint">Keeps your Character choices and randomizes looks, gear and scene.</span>
         <p class="status" id="form-status" role="status" aria-live="polite"></p>
       </div>
 
-      <h2 class="section-title">Character</h2>
+      <section class="form-section" data-section="character" aria-labelledby="h-character">
+        <h2 class="section-title" id="h-character">Character</h2>
+        <div class="section-body">
+          <label>Ruleset
+            <select id="ruleset"></select>
+          </label>
 
-      <label>Ruleset
-        <select id="ruleset"></select>
-      </label>
+          <label>Ancestry
+            <select id="ancestry"></select>
+            <input type="text" id="ancestry-other" class="other-input" placeholder="Describe the ancestry" aria-label="Custom ancestry" aria-describedby="ancestry-other-hint">
+            <span class="field-hint" id="ancestry-other-hint" hidden></span>
+          </label>
 
-      <label>Ancestry
-        <select id="ancestry"></select>
-        <input type="text" id="ancestry-other" class="other-input" placeholder="Describe the ancestry" aria-describedby="ancestry-other-hint">
-        <span class="field-hint" id="ancestry-other-hint" hidden></span>
-      </label>
+          <label>Class
+            <select id="class"></select>
+            <input type="text" id="class-other" class="other-input" placeholder="Describe the class" aria-label="Custom class" aria-describedby="class-other-hint">
+            <span class="field-hint" id="class-other-hint" hidden></span>
+          </label>
 
-      <label>Class
-        <select id="class"></select>
-        <input type="text" id="class-other" class="other-input" placeholder="Describe the class" aria-describedby="class-other-hint">
-        <span class="field-hint" id="class-other-hint" hidden></span>
-      </label>
+          <label>Gender
+            <select id="gender"></select>
+          </label>
 
-      <label>Gender
-        <select id="gender"></select>
-      </label>
+          <label>Age
+            <select id="age"></select>
+          </label>
 
-      <label>Age
-        <select id="age"></select>
-      </label>
+          <label>Build
+            <select id="build" aria-describedby="build-hint"></select>
+            <span class="field-hint" id="build-hint" hidden></span>
+          </label>
+        </div>
+      </section>
 
-      <label>Build
-        <select id="build"></select>
-      </label>
+      <details class="form-section" data-section="appearance">
+        <summary><h2 class="section-title">Appearance</h2><span class="section-summary" id="sum-appearance"></span></summary>
+        <div class="section-body">
+          <label id="hair-field">Hair
+            <select id="hair" aria-describedby="hair-hint"></select>
+            <input type="text" id="hair-other" class="other-input" placeholder="Describe the hair" aria-label="Custom hair" aria-describedby="hair-other-hint">
+            <span class="field-hint" id="hair-other-hint" hidden></span>
+            <span class="field-hint" id="hair-hint" hidden></span>
+          </label>
 
-      <h2 class="section-title">Appearance</h2>
+          <label>Eyes
+            <select id="eyes"></select>
+            <input type="text" id="eyes-other" class="other-input" placeholder="Describe the eyes" aria-label="Custom eyes" aria-describedby="eyes-other-hint">
+            <span class="field-hint" id="eyes-other-hint" hidden></span>
+          </label>
 
-      <label id="hair-field">Hair
-        <select id="hair"></select>
-        <input type="text" id="hair-other" class="other-input" placeholder="Describe the hair" aria-describedby="hair-other-hint">
-        <span class="field-hint" id="hair-other-hint" hidden></span>
-      </label>
+          <label><span id="skin-label">Skin</span>
+            <select id="skin"></select>
+            <input type="text" id="skin-other" class="other-input" placeholder="Describe the skin" aria-label="Custom skin" aria-describedby="skin-other-hint">
+            <span class="field-hint" id="skin-other-hint" hidden></span>
+          </label>
 
-      <label>Eyes
-        <select id="eyes"></select>
-        <input type="text" id="eyes-other" class="other-input" placeholder="Describe the eyes" aria-describedby="eyes-other-hint">
-        <span class="field-hint" id="eyes-other-hint" hidden></span>
-      </label>
+          <label>Expression
+            <select id="expression"></select>
+          </label>
 
-      <label><span id="skin-label">Skin</span>
-        <select id="skin"></select>
-        <input type="text" id="skin-other" class="other-input" placeholder="Describe the skin" aria-describedby="skin-other-hint">
-        <span class="field-hint" id="skin-other-hint" hidden></span>
-      </label>
+          <label class="wide">Distinguishing marks
+            <input type="text" id="marks" placeholder="Scars, tattoos, piercings, a missing ear">
+          </label>
+        </div>
+      </details>
 
-      <label>Expression
-        <select id="expression"></select>
-      </label>
+      <details class="form-section" data-section="gear">
+        <summary><h2 class="section-title">Gear</h2><span class="section-summary" id="sum-gear"></span></summary>
+        <div class="section-body">
+          <label>Weapon
+            <select id="weapon"></select>
+          </label>
 
-      <label class="wide">Distinguishing marks
-        <input type="text" id="marks" placeholder="Scars, tattoos, horns, etc.">
-      </label>
+          <label>Armour
+            <select id="armour"></select>
+          </label>
 
-      <h2 class="section-title">Gear</h2>
+          <fieldset class="checks-field wide">
+            <legend>Accessories</legend>
+            <div class="checks" id="accessories"></div>
+          </fieldset>
+        </div>
+      </details>
 
-      <label>Weapon
-        <select id="weapon"></select>
-      </label>
+      <details class="form-section" data-section="scene">
+        <summary><h2 class="section-title">Scene</h2><span class="section-summary" id="sum-scene"></span></summary>
+        <div class="section-body">
+          <label>Framing
+            <select id="framing"></select>
+            <span class="field-hint" id="framing-hint" hidden>Painted miniatures are always full body, so the base is in view.</span>
+          </label>
 
-      <label>Armour
-        <select id="armour"></select>
-      </label>
+          <label>Setting
+            <select id="setting"></select>
+          </label>
 
-      <fieldset class="checks-field wide">
-        <legend>Accessories</legend>
-        <div class="checks" id="accessories"></div>
-      </fieldset>
+          <label>Lighting
+            <select id="lighting"></select>
+          </label>
 
-      <h2 class="section-title">Scene</h2>
+          <label>Pose
+            <select id="pose"></select>
+          </label>
+        </div>
+      </details>
 
-      <label>Framing
-        <select id="framing"></select>
-        <span class="field-hint" id="framing-hint" hidden>Painted miniatures are always full body, so the base is in view.</span>
-      </label>
+      <section class="form-section" data-section="style" aria-labelledby="h-style">
+        <h2 class="section-title" id="h-style">Style</h2>
+        <div class="section-body">
+          <label>Art style
+            <select id="style" aria-describedby="style-about"></select>
+          </label>
 
-      <label>Setting
-        <select id="setting"></select>
-      </label>
+          <div class="style-example" id="style-example">
+            <p class="field-hint" id="style-about"></p>
+            <a class="style-print" id="style-link" href="/gallery/" hidden>
+              <span class="mat"><img id="style-img" src="/gallery/img/02-katari-rogue-600.webp" width="600" height="895" alt="" loading="lazy"></span>
+              <span id="style-caption"></span>
+            </a>
+          </div>
 
-      <label>Lighting
-        <select id="lighting"></select>
-      </label>
-
-      <label>Pose
-        <select id="pose"></select>
-      </label>
-
-      <label>Art style
-        <select id="style"></select>
-      </label>
-
-      <label>Image model
-        <select id="target-model"></select>
-      </label>
-
-      <label class="wide">Extra notes
-        <textarea id="notes" placeholder="Anything else to include in the prompt"></textarea>
-      </label>
+          <label class="wide">Extra notes
+            <textarea id="notes" placeholder="Anything else to include in the prompt"></textarea>
+          </label>
+        </div>
+      </section>
     </div>
 
-    <div class="panel output stock">
-      <label class="prompt-label" for="output">Generated prompt</label>
+    <section class="panel output stock" aria-labelledby="prompt-heading">
+      <h2 class="prompt-label" id="prompt-heading" tabindex="-1">Generated prompt</h2>
+      <label class="model-field">Writing for
+        <select id="target-model" aria-describedby="model-hint"></select>
+        <span class="field-hint" id="model-hint">Most models covers Nano Banana, Seedream, GPT Image, Qwen and WAN. Pick FLUX if you use it.</span>
+      </label>
       <div class="toolbar">
         <button type="button" id="copy" class="primary">Copy prompt</button>
         <button type="button" id="share">Share character</button>
         <p class="status" id="copy-status" role="status" aria-live="polite"></p>
       </div>
-      <textarea id="output" readonly></textarea>
-    </div>
+      <p class="paste-hint">Paste it into Gemini, ChatGPT, Seedream or whichever image tool you use. To fix a portrait afterwards, see <a href="/guides/gemini-editing/">Editing an AI portrait in Gemini</a>.</p>
+      <div id="output" class="prompt-out" role="textbox" aria-readonly="true" aria-multiline="true" aria-labelledby="prompt-heading" tabindex="0"></div>
+    </section>
   </div>
 
   <section class="results" aria-labelledby="results-heading">
     <div class="results-head">
-      <h2 id="results-heading">See the results before you start</h2>
+      <h2 id="results-heading">See what these prompts make</h2>
       <p>The <a href="/gallery/">gallery</a> shows portraits made with this builder, each with the exact prompt, the settings behind it, the model that made it and honest notes on what came out right or wrong. The <a href="/gallery/compare/dwarf-warrior/">model comparison</a> sends one prompt, unchanged, to Seedream, Nano Banana, Qwen and WAN, so you can see how differently they read the same words.</p>
     </div>
     <div class="hang">
       <a class="print" href="/gallery/katari-rogue/">
         <span class="mat"><img src="/gallery/img/02-katari-rogue-600.webp" width="600" height="895" alt="" loading="lazy"></span>
         <span class="print-title">Katari Rogue</span>
-        <span class="print-meta">Nano Banana 2.1</span>
+        <span class="print-meta">AI-generated · Nano Banana 2.1</span>
       </a>
       <a class="print" href="/gallery/tiefling-warlock/">
         <span class="mat"><img src="/gallery/img/04-tiefling-warlock-600.webp" width="600" height="895" alt="" loading="lazy"></span>
         <span class="print-title">Tiefling Warlock</span>
-        <span class="print-meta">Nano Banana 2.1</span>
+        <span class="print-meta">AI-generated · Nano Banana 2.1</span>
       </a>
       <a class="print" href="/gallery/dragonborn-paladin/">
         <span class="mat"><img src="/gallery/img/06-dragonborn-paladin-600.webp" width="600" height="901" alt="" loading="lazy"></span>
         <span class="print-title">Dragonborn Paladin</span>
-        <span class="print-meta">WAN 2.7 Pro</span>
+        <span class="print-meta">AI-generated · WAN 2.7 Pro</span>
       </a>
       <a class="print" href="/gallery/goliath-fighter/">
         <span class="mat"><img src="/gallery/img/16-goliath-fighter-600.webp" width="600" height="895" alt="" loading="lazy"></span>
         <span class="print-title">Goliath Fighter</span>
-        <span class="print-meta">Nano Banana 2.1</span>
+        <span class="print-meta">AI-generated · Nano Banana 2.1</span>
       </a>
     </div>
     <div class="results-foot">
-      <p>When you're happy with a character, <strong>Share character</strong> gives you a link that opens the builder with the same choices, ready to send to your table.</p>
+      <p>When you're happy with a character, the Share character button gives you a link that opens the builder with the same choices, ready to send to your table.</p>
       <p>Want to fix a portrait after it's made? Our guide <a href="/guides/gemini-editing/">Editing an AI portrait in Gemini</a> follows one goliath through eight real steps in Nano Banana 3, showing what chat-based editing can and can't fix.</p>
     </div>
   </section>
@@ -219,13 +250,14 @@
       </div>
     </div>
   </section>
+  </main>
 
   <footer class="site-footer">
     <span>&copy; 2026 Tavern Portraits</span>
-    <a href="./">Prompt builder</a>
+    <a href="/">Prompt builder</a>
     <a href="/gallery/">Gallery</a>
-    <a href="changes.html">What's new</a>
-    <a href="privacy.html">Privacy policy</a>
+    <a href="/changes">What's new</a>
+    <a href="/privacy">Privacy policy</a>
   </footer>
 
   <div class="mobile-bar">
@@ -285,7 +317,7 @@ const DATA = {
   builds: ["Slender", "Athletic", "Stocky", "Heavy", "Lanky", "Muscular"],
   hairs: ["Black", "Brown", "Blonde", "Red", "White", "Silver", "Blue", "Green", "Bald", "Shaved"],
   eyes: ["Brown", "Blue", "Green", "Amber", "Violet", "Gold", "Red", "Glowing", "Heterochromatic"],
-  skins: ["Pale", "Fair", "Olive", "Tan", "Brown", "Dark", "Blue", "Green", "Grey", "Scaled"],
+  skins: ["Pale", "Fair", "Olive", "Tan", "Brown", "Dark", "Blue", "Green", "Grey"],
   weapons: [
     "None visible", "Longsword", "Greataxe", "Warhammer", "Shortbow", "Longbow",
     "Staff", "Rapier", "Dagger pair", "Crossbow", "Glaive", "Spellbook"
@@ -316,13 +348,63 @@ const DATA = {
     "Leaning on weapon", "Casting a spell", "Looking over shoulder", "Relaxed stance"
   ],
   // Prompt wording is tuned per model family (see requirementsText).
-  targetModels: ["Most models (GPT Image, Seedream, etc.)", "FLUX"],
+  targetModels: ["Most models", "FLUX"],
   styles: [
     "Painterly fantasy illustration", "Dark fantasy painting", "Classic oil painting",
     "Watercolour", "Ink and wash", "Pencil sketch", "Storybook illustration",
     "Digital concept art", "Photorealistic", "Painted miniature", "Comic book",
     "Anime-inspired", "Pixel art", "Stained glass"
   ]
+};
+
+// Old share links and gallery links may carry an option's earlier name.
+const LEGACY_VALUES = {
+  "target-model": {
+    "Most models (GPT Image, Seedream, etc.)": DATA.targetModels[0],
+    "Most models (Nano Banana, Seedream, GPT Image, Qwen, WAN)": DATA.targetModels[0]
+  }
+};
+
+// The colours offered under Skin when an ancestry has scales, fur, bark and so on.
+// Every value a gallery character uses is kept, so its Try link still works.
+const SURFACE_OPTIONS = {
+  "Scales": ["Bronze", "Copper", "Brass", "Gold", "Silver", "Red", "Blue", "Green", "Black", "White"],
+  "Fur": ["Tawny", "Tan", "Brown", "Black", "White", "Grey", "Ginger", "Cream", "Spotted", "Striped"],
+  "Feathers": ["Black", "Brown", "Grey", "White", "Crimson", "Blue", "Speckled"],
+  "Bark": ["Pale birch", "Dark oak", "Mossy green", "Reddish cedar", "Grey ash", "Autumn-coloured"],
+  "Metal plating": ["Bronze", "Brass", "Copper", "Iron", "Steel", "Gilded", "Verdigris", "Rusted"],
+  "Plating": ["Grey", "Iron", "Steel", "Bronze", "Dark stone", "Pale stone", "Rusted"]
+};
+
+// One line under Art style, and a gallery portrait made in it where there is one.
+const STYLE_ABOUT = {
+  "Painterly fantasy illustration": "Painted colour and visible brushwork, like a fantasy book cover.",
+  "Dark fantasy painting": "A darker, moodier painting with deep shadows.",
+  "Classic oil painting": "The look of a traditional oil portrait.",
+  "Watercolour": "Soft washes of transparent colour.",
+  "Ink and wash": "Ink lines with diluted ink washes for shading.",
+  "Pencil sketch": "Graphite linework and soft shading on textured paper.",
+  "Storybook illustration": "Delicate pen lines and gentle colour, like a fairy-tale picture book.",
+  "Digital concept art": "Polished digital painting, like game or film concept art.",
+  "Photorealistic": "Like a still from a fantasy film, with real materials and textures.",
+  "Painted miniature": "A hand-painted tabletop miniature on its base, always shown full body.",
+  "Comic book": "Bold ink outlines, flat colours and dramatic shading.",
+  "Anime-inspired": "Clean lines and bright colour in an anime style.",
+  "Pixel art": "Retro game pixel art with a limited palette.",
+  "Stained glass": "A stained glass window with lead lines and jewel-toned glass."
+};
+const STYLE_EXAMPLES = {
+  "Painterly fantasy illustration": ["goliath-fighter", "16-goliath-fighter", "Goliath Fighter"],
+  "Dark fantasy painting": ["tiefling-warlock", "04-tiefling-warlock", "Tiefling Warlock"],
+  "Classic oil painting": ["dwarf-cleric", "05-dwarf-cleric", "Dwarf Cleric"],
+  "Watercolour": ["leshy-druid", "08-leshy-druid", "Leshy Druid"],
+  "Ink and wash": ["tengu-alchemist", "09-tengu-alchemist", "Tengu Alchemist"],
+  "Storybook illustration": ["gnome-rogue", "23-gnome-rogue", "Gnome Rogue"],
+  "Digital concept art": ["katari-rogue", "02-katari-rogue", "Katari Rogue"],
+  "Photorealistic": ["human-fighter", "19-human-fighter", "Human Fighter"],
+  "Painted miniature": ["dwarf-warrior-miniature", "13-dwarf-warrior-miniature", "Dwarf Warrior Miniature"],
+  "Comic book": ["half-orc-barbarian", "22-half-orc-barbarian", "Half-Orc Barbarian"],
+  "Anime-inspired": ["halfling-bard", "07-halfling-bard", "Halfling Bard"]
 };
 
 // Fuller wording for styles that need more than their name to land well.
@@ -454,6 +536,21 @@ const ANCESTRY_DETAILS = {
   "Undead": "an undead humanoid with gaunt, withered features, hollow cheeks, and an unnatural pallor"
 };
 
+// A slender or lanky build contradicts ancestry text that promises bulk, so that
+// part of the description is dropped. The katari keeps its big-cat frame on purpose.
+const SLIGHT_BUILDS = ["Slender", "Lanky"];
+const BUILD_CONFLICTS = [
+  [", a snout, and a powerful build,", " and a snout,"],
+  [", a heavy brow, and a broad, powerful build", " and a heavy brow"],
+  [", and a powerful, muscular frame", ""],
+  [", pointed ears, and a muscular build", " and pointed ears"],
+  ["a tall, muscular bovine humanoid", "a tall bovine humanoid"]
+];
+function fitBuild(text) {
+  if (!SLIGHT_BUILDS.includes($("build").value)) return text;
+  return BUILD_CONFLICTS.reduce((t, [from, to]) => t.replace(from, to), text);
+}
+
 // What the "Skin" field describes for ancestries without ordinary skin.
 const SURFACE_LABELS = {
   "Clank": "Metal plating",
@@ -543,13 +640,46 @@ function surfaceLabel() {
   return SURFACE_LABELS[$("ancestry").value] || "Skin";
 }
 
-// Hide Hair for hairless ancestries and rename Skin to fit (scales, fur, ...).
+function surfaceOptions() {
+  return SURFACE_OPTIONS[surfaceLabel()] || DATA.skins;
+}
+
+// Turn Hair off for hairless ancestries, and rename Skin and refill its colours to fit
+// (scales, fur, ...), keeping the chosen colour where the new list has it.
 function updateAncestryFields() {
-  $("hair-field").hidden = NO_HAIR_ANCESTRIES.includes($("ancestry").value);
+  const ancestry = $("ancestry").value;
+  const noHair = NO_HAIR_ANCESTRIES.includes(ancestry);
+  $("hair").disabled = noHair;
+  $("hair-field").classList.toggle("off", noHair);
+  $("hair-hint").hidden = !noHair;
+  if (noHair) {
+    $("hair-other").classList.remove("show");
+    $("hair-other-hint").hidden = true;
+    $("hair-hint").textContent = "This ancestry has no hair, so the prompt leaves it out.";
+  } else {
+    toggleOther("hair", "hair-other");
+  }
   const label = surfaceLabel();
   $("skin-label").textContent = label;
   $("skin-other").placeholder = `Describe the ${label.toLowerCase()}`;
-  updateOtherHint("skin");
+  const options = [...surfaceOptions(), "Other"];
+  const skin = $("skin");
+  if (skin.dataset.list !== label || skin.options.length !== options.length) {
+    const previous = skin.value;
+    fillSelect(skin, options);
+    skin.dataset.list = label;
+    if (options.includes(previous)) skin.value = previous;
+  }
+  toggleOther("skin", "skin-other");
+  updateBuildHint();
+}
+
+function updateBuildHint() {
+  const hint = $("build-hint");
+  const own = (RULESET_ANCESTRY_DETAILS[$("ruleset").value] || {})[$("ancestry").value] || ANCESTRY_DETAILS[$("ancestry").value] || "";
+  const trimmed = fitBuild(own) !== own;
+  hint.hidden = !trimmed;
+  if (trimmed) hint.textContent = `The ${$("ancestry").value.toLowerCase()} description usually mentions a powerful build; with ${$("build").value.toLowerCase()} the prompt leaves that out.`;
 }
 
 // Refill ancestry and class for the ruleset, keeping the current choices where the
@@ -570,9 +700,12 @@ function refreshAncestries() {
 }
 
 function onRulesetChange() {
+  const before = { ancestry: $("ancestry").value, class: $("class").value };
   const dropped = refreshAncestries();
   if (dropped.length) {
-    setStatus("form-status", `${dropped.join(" and ")} ${dropped.length > 1 ? "aren't" : "isn't"} in ${$("ruleset").value}, so ${dropped.length > 1 ? "they were" : "it was"} reset.`);
+    const now = ["ancestry", "class"].filter(id => before[id] !== $(id).value)
+      .map(id => `${id === "ancestry" ? "Ancestry" : "Class"} is now ${$(id).value}`);
+    setStatus("form-status", `${dropped.join(" and ")} ${dropped.length > 1 ? "aren't" : "isn't"} in ${$("ruleset").value}, so ${now.join(" and ")}.`);
   }
 }
 
@@ -596,7 +729,7 @@ function ancestryText() {
   const choice = $("ancestry").value;
   if (choice === "Other") return stripArticle($("ancestry-other").value.trim()) || "humanoid of unusual ancestry";
   const own = (RULESET_ANCESTRY_DETAILS[$("ruleset").value] || {})[choice];
-  return stripArticle(own || ANCESTRY_DETAILS[choice] || choice);
+  return stripArticle(fitBuild(own || ANCESTRY_DETAILS[choice] || choice));
 }
 
 // Class with its article and visual cues, e.g. "a wizard, with ink-stained fingers...".
@@ -685,8 +818,75 @@ function buildPrompt() {
 
   sections.push("REQUIREMENTS\n" + requirementsText());
 
-  $("output").value = "Generate an image.\n\n" + sections.join("\n\n");
+  PROMPT = "Generate an image.\n\n" + sections.join("\n\n");
+  renderPrompt(sections);
+  updateSummaries();
+  updateStyleExample();
+  updateBuildHint();
   saveCharacter();
+}
+
+let PROMPT = "";
+let lastSections = null;
+
+// The prompt is shown as sections so a change can be pointed at: the sections whose
+// text changed are tinted for a moment and the first is scrolled into view.
+function renderPrompt(sections) {
+  const out = $("output");
+  const changed = [];
+  out.textContent = "";
+  out.append("Generate an image.\n\n");
+  sections.forEach((text, i) => {
+    const span = document.createElement("span");
+    span.className = "prompt-section";
+    span.textContent = text;
+    if (lastSections && !lastSections.includes(text)) changed.push(span);
+    out.append(span);
+    if (i < sections.length - 1) out.append("\n\n");
+  });
+  lastSections = sections;
+  if (!changed.length || !renderPrompt.live) return;
+  changed.forEach(span => span.classList.add("changed"));
+  requestAnimationFrame(() => requestAnimationFrame(() => changed.forEach(span => span.classList.remove("changed"))));
+  const first = changed[0];
+  if (out.scrollHeight > out.clientHeight) {
+    const top = first.offsetTop; // #output is the span's positioned parent
+    if (top < out.scrollTop || top + first.offsetHeight > out.scrollTop + out.clientHeight) {
+      out.scrollTop = Math.max(0, top - 16);
+    }
+  }
+}
+
+// One line under each collapsed section saying what is chosen in it.
+function updateSummaries() {
+  const lc = id => traitText(id);
+  const appearance = [];
+  if (!$("hair").disabled && lc("hair")) appearance.push(`${lc("hair")} hair`);
+  if (lc("eyes")) appearance.push(`${lc("eyes")} eyes`);
+  if (lc("skin")) appearance.push(`${lc("skin")} ${surfaceLabel().toLowerCase()}`);
+  appearance.push($("expression").value.toLowerCase());
+  const accessories = [...$("accessories").querySelectorAll("input:checked")].map(cb => cb.value.toLowerCase());
+  const gear = [$("weapon").value === "None visible" ? "no weapon" : $("weapon").value.toLowerCase(),
+    $("armour").value === "None" ? "no armour" : stripArticle(ARMOUR_DETAILS[$("armour").value] || $("armour").value.toLowerCase()), ...accessories];
+  const scene = [$("framing").value.toLowerCase(), $("setting").value.toLowerCase(),
+    $("lighting").value.toLowerCase(), $("pose").value.toLowerCase()];
+  const sentence = list => { const t = list.join(", "); return t.charAt(0).toUpperCase() + t.slice(1); };
+  $("sum-appearance").textContent = sentence(appearance);
+  $("sum-gear").textContent = sentence(gear);
+  $("sum-scene").textContent = sentence(scene);
+}
+
+// The one-line description and gallery example for the chosen art style.
+function updateStyleExample() {
+  const style = $("style").value;
+  $("style-about").textContent = STYLE_ABOUT[style] || "";
+  const example = STYLE_EXAMPLES[style];
+  $("style-link").hidden = !example;
+  if (!example) return;
+  const [page, file, title] = example;
+  $("style-link").href = `/gallery/${page}/`;
+  $("style-img").src = `/gallery/img/${file}-600.webp`;
+  $("style-caption").textContent = `See the ${title} in the gallery, made in this style`;
 }
 
 // Painted miniatures are always full body: lock Framing while that style is chosen,
@@ -739,18 +939,21 @@ function randomPose(cls, weapon) {
     !(pose === "Leaning on weapon" && NOTHING_TO_LEAN_ON.includes(weapon))));
 }
 
-function randomize() {
-  $("ruleset").value = pick(DATA.rulesets);
-  refreshAncestries();
-  $("ancestry").value = pick(DATA.ancestries[$("ruleset").value].filter(a => a !== "Other"));
+// keepCharacter: "Randomize the rest" keeps the Character section as the player set it.
+function randomize(keepCharacter) {
+  if (!keepCharacter) {
+    $("ruleset").value = pick(DATA.rulesets);
+    refreshAncestries();
+    $("ancestry").value = pick(DATA.ancestries[$("ruleset").value].filter(a => a !== "Other"));
+    $("class").value = pick(DATA.classes[$("ruleset").value].filter(c => c !== "Other"));
+    $("gender").value = pick(DATA.genders);
+    $("age").value = pick(DATA.ages);
+    $("build").value = pick(DATA.builds);
+  }
   updateAncestryFields();
-  $("class").value = pick(DATA.classes[$("ruleset").value].filter(c => c !== "Other"));
-  $("gender").value = pick(DATA.genders);
-  $("age").value = pick(DATA.ages);
-  $("build").value = pick(DATA.builds);
   $("hair").value = pick(DATA.hairs);
   $("eyes").value = pick(DATA.eyes);
-  $("skin").value = pick(DATA.skins);
+  $("skin").value = pick(surfaceOptions());
   $("expression").value = pick(DATA.expressions);
   $("framing").value = pick(DATA.framings);
   const gear = CLASS_GEAR[$("class").value];
@@ -769,22 +972,40 @@ function randomize() {
   toggleOther("ancestry", "ancestry-other");
   toggleOther("class", "class-other");
   toggleTraitOthers();
+  updateAncestryFields();
   buildPrompt();
 }
 
-function clearAll() {
-  document.querySelectorAll("input[type=text], textarea").forEach(el => el.value = "");
+// Every field back to the first item of its list (the state settings are applied
+// over). The image model is a preference, not part of the character, so it stays.
+function resetFields() {
+  document.querySelectorAll("#form-panel input[type=text], #form-panel textarea").forEach(el => el.value = "");
   document.querySelectorAll("#accessories input").forEach(cb => cb.checked = false);
-  const model = $("target-model").value; // a preference, not part of the character
-  document.querySelectorAll("select").forEach(sel => sel.selectedIndex = 0);
-  $("target-model").value = model;
+  document.querySelectorAll("#form-panel select").forEach(sel => sel.selectedIndex = 0);
   $("framing").disabled = false;
   delete $("framing").dataset.previous;
-  syncStyleFraming();
   refreshAncestries();
+  $("ancestry").selectedIndex = 0;
+  $("class").selectedIndex = 0;
   toggleOther("ancestry", "ancestry-other");
   toggleOther("class", "class-other");
-  toggleTraitOthers();
+  updateAncestryFields();
+  syncStyleFraming();
+}
+
+// The character a new visitor starts with: the Katari Rogue from the gallery, so the
+// first prompt on screen is one whose image they can see.
+const STARTER = {
+  "ruleset": "Daggerheart", "ancestry": "Katari", "class": "Rogue", "gender": "Female", "age": "Young",
+  "build": "Slender", "hair": "Black", "eyes": "Green", "skin": "Other",
+  "skin-other": "smoky grey with dark leopard rosettes", "expression": "Mischievous",
+  "weapon": "Dagger pair", "armour": "Leather", "accessories": "Hood,Satchel", "framing": "Waist up",
+  "setting": "Ruined city", "lighting": "Moonlight", "pose": "Crouched and alert", "style": "Digital concept art"
+};
+
+function startOver() {
+  resetFields();
+  applySettings(new URLSearchParams(STARTER));
   buildPrompt();
 }
 
@@ -796,8 +1017,9 @@ function applySettings(params) {
   if (!params.toString()) return;
   const setField = (id, value) => {
     const el = document.getElementById(id);
-    if (!el || !el.closest("#form-panel")) return;
+    if (!el || !isBuilderField(el)) return;
     if (el.tagName === "SELECT") {
+      value = (LEGACY_VALUES[id] || {})[value] || value;
       if ([...el.options].some(o => o.value === value)) el.value = value;
     } else if (el.tagName === "INPUT" || el.tagName === "TEXTAREA") {
       el.value = value;
@@ -807,8 +1029,11 @@ function applySettings(params) {
     setField("ruleset", params.get("ruleset"));
     refreshAncestries();
   }
+  // Ancestry first: it decides which colours Skin offers.
+  if (params.has("ancestry")) setField("ancestry", params.get("ancestry"));
+  updateAncestryFields();
   params.forEach((value, key) => {
-    if (key !== "ruleset" && key !== "accessories") setField(key, value);
+    if (!["ruleset", "ancestry", "accessories"].includes(key)) setField(key, value);
   });
   if (params.has("accessories")) {
     const wanted = params.get("accessories").split(",");
@@ -836,8 +1061,10 @@ function flash(btn, message) {
   }, 1600);
 }
 
-// A short message beside a toolbar, with an optional action button. Clears itself.
-function setStatus(id, message, action) {
+// A short message beside a toolbar, with an optional action button. A plain message
+// clears itself; one with a button or a field stays until the next edit or action,
+// so nobody has to beat a timer to use it.
+function setStatus(id, message, action, keep) {
   const el = $(id);
   clearTimeout(el._reset);
   el.textContent = message;
@@ -848,7 +1075,7 @@ function setStatus(id, message, action) {
     btn.addEventListener("click", action.run);
     el.append(" ", btn);
   }
-  if (message) el._reset = setTimeout(() => { el.textContent = ""; }, action ? 10000 : 8000);
+  if (message && !action && !keep) el._reset = setTimeout(() => { el.textContent = ""; }, 8000);
 }
 
 // Resolves when the text is on the clipboard; rejects where the browser refuses.
@@ -859,13 +1086,25 @@ function copyText(text) {
 
 const COPY_KEY = /Mac|iPhone|iPad/.test(navigator.platform) ? "Cmd+C" : "Ctrl+C";
 
+// Select the whole prompt, for copying by hand.
+function selectPrompt() {
+  const range = document.createRange();
+  range.selectNodeContents($("output"));
+  const sel = window.getSelection();
+  sel.removeAllRanges();
+  sel.addRange(range);
+}
+
 function copyPrompt(btn) {
   window.countEvent?.("copy-prompt");
-  copyText($("output").value).then(() => flash(btn, "Copied!"), () => {
+  copyText(PROMPT).then(() => {
+    flash(btn, "Copied!");
+    setStatus("copy-status", "Prompt copied. Now paste it into your image tool.");
+  }, () => {
     const output = $("output");
     if (btn.id === "copy-mobile") output.scrollIntoView({ block: "center" });
     output.focus();
-    output.select();
+    selectPrompt();
     setStatus("copy-status", window.matchMedia("(pointer: coarse)").matches
       ? "Couldn't copy automatically. Press and hold the prompt, then choose Copy."
       : `Couldn't copy automatically. The prompt is selected: press ${COPY_KEY} to copy it.`);
@@ -873,14 +1112,29 @@ function copyPrompt(btn) {
 }
 
 // The current character as settings (read back by applySettings).
+// The builder's fields: the form, plus the image model beside the prompt.
+function builderFields() {
+  return [...document.querySelectorAll("#form-panel select, #form-panel input[type=text], #form-panel textarea"), $("target-model")];
+}
+function isBuilderField(el) {
+  return !!el.closest("#form-panel") || el.id === "target-model";
+}
+
+// A value left out of a link means the first item of its list, so links stay short.
+// Ruleset, ancestry and class are always written, since the others depend on them.
 function characterParams() {
   const params = new URLSearchParams();
-  document.querySelectorAll("#form-panel select, #form-panel input[type=text], #form-panel textarea")
-    .forEach(el => {
-      if (!el.id) return;
-      const value = el.tagName === "SELECT" ? el.value : el.value.trim();
-      if (value) params.set(el.id, value);
-    });
+  builderFields().forEach(el => {
+    if (!el.id) return;
+    const value = el.tagName === "SELECT" ? el.value : el.value.trim();
+    if (!value) return;
+    // Text left in a hidden "Other" box isn't part of the character.
+    if (el.id.endsWith("-other") && $(el.id.slice(0, -6)).value !== "Other") return;
+    const always = ["ruleset", "ancestry", "class"].includes(el.id);
+    if (el.tagName === "SELECT" && !always && el.selectedIndex === 0) return;
+    if (el.tagName === "SELECT" && el.disabled && el.id === "hair") return;
+    params.set(el.id, value);
+  });
   const accessories = [...document.querySelectorAll("#accessories input:checked")].map(cb => cb.value);
   if (accessories.length) params.set("accessories", accessories.join(","));
   return params;
@@ -892,19 +1146,27 @@ function shareUrl() {
 }
 
 // ---------- undo and the saved character ----------
-// Randomize and Clear keep the previous character for ten seconds.
-function withUndo(action, message) {
+// Randomize and Start over keep the previous character until the next edit.
+function withUndo(action, message, trigger) {
   const before = characterParams();
   action();
-  setStatus("form-status", message, {
+  setStatus("form-status", typeof message === "function" ? message() : message, {
     label: "Undo",
     run: () => {
-      clearAll();
+      resetFields();
       applySettings(before);
       buildPrompt();
       setStatus("form-status", "Character restored.");
+      trigger.focus();
     }
   });
+}
+
+// Randomize leaves the free-text notes alone; say so when there are some.
+function keptNote() {
+  const kept = [["marks", "distinguishing marks"], ["notes", "extra notes"]]
+    .filter(([id]) => $(id).value.trim()).map(([, name]) => name);
+  return kept.length ? ` Kept your ${kept.join(" and ")}.` : "";
 }
 
 // The character is kept in this tab's session storage, so a refresh or a
@@ -932,7 +1194,7 @@ function shareCharacter(btn) {
     navigator.share({ title: "My character | Tavern Portraits", url }).catch(() => {});
   } else {
     copyText(url).then(() => flash(btn, "Link copied!"), () => {
-      setStatus("copy-status", "Couldn't copy the link. Copy it from here:");
+      setStatus("copy-status", "Couldn't copy the link. Copy it from here:", null, true);
       const field = document.createElement("input");
       field.type = "text";
       field.readOnly = true;
@@ -977,39 +1239,76 @@ function init() {
     $(id).addEventListener("change", () => toggleOther(id, `${id}-other`)));
   ["ancestry", ...FREE_TEXT_TRAITS, "class"].forEach(id =>
     $(`${id}-other`).addEventListener("input", () => updateOtherHint(id)));
-  // Once the player edits anything, an offered undo would throw that edit away.
-  $("form-panel").addEventListener("input", e => {
-    if (!e.target.closest("#form-status")) setStatus("form-status", "");
-  });
 
-  document.querySelectorAll("#form-panel select, #form-panel input, #form-panel textarea")
-    .forEach(el => el.addEventListener("input", buildPrompt));
-  document.querySelectorAll("#form-panel select").forEach(el => el.addEventListener("change", buildPrompt));
+  // Once the player edits anything, an offered undo would throw that edit away.
+  // The last field they touched is where "Back to form" returns to on phones.
+  let lastField = null;
+  const onEdit = e => {
+    if (e.target.closest("#form-status")) return;
+    setStatus("form-status", "");
+    if (e.target.closest("#form-panel")) lastField = e.target;
+  };
+  $("form-panel").addEventListener("input", onEdit);
+  $("target-model").addEventListener("input", onEdit);
+
+  builderFields().forEach(el => {
+    el.addEventListener("input", buildPrompt);
+    if (el.tagName === "SELECT") el.addEventListener("change", buildPrompt);
+  });
   document.querySelectorAll("#accessories input").forEach(cb => cb.addEventListener("change", buildPrompt));
 
-  $("randomize").addEventListener("click", () => withUndo(randomize, "New random character."));
-  $("clear").addEventListener("click", () => withUndo(clearAll, "Cleared."));
+  $("randomize").addEventListener("click", () =>
+    withUndo(() => randomize(false), () => "New random character." + keptNote(), $("randomize")));
+  $("randomize-rest").addEventListener("click", () =>
+    withUndo(() => randomize(true), () => "New looks, gear and scene. Kept your Character choices." + keptNote(), $("randomize-rest")));
+  $("clear").addEventListener("click", () =>
+    withUndo(startOver, "Started over with the Katari Rogue from the gallery.", $("clear")));
   $("copy").addEventListener("click", () => copyPrompt($("copy")));
   $("copy-mobile").addEventListener("click", () => copyPrompt($("copy-mobile")));
   $("share").addEventListener("click", () => shareCharacter($("share")));
 
-  // Phone bar: jump to the prompt, or back to the form once the prompt is on screen.
+  // Phone bar: jump to the prompt, or back to the field last edited once the prompt is on screen.
   const outputPanel = document.querySelector(".panel.output");
   let outputVisible = false;
+  const fieldName = el => {
+    const label = el && el.closest("label, fieldset");
+    if (!label) return "";
+    const own = label.tagName === "FIELDSET" ? label.querySelector("legend") : (label.querySelector("#skin-label") || label.firstChild);
+    return (own && own.textContent || "").trim();
+  };
+  const jumpLabel = () => {
+    const name = fieldName(lastField);
+    $("jump").textContent = outputVisible ? (name ? `Back to ${name}` : "Back to form") : "View prompt";
+  };
   if ("IntersectionObserver" in window) {
     new IntersectionObserver(([entry]) => {
       outputVisible = entry.isIntersecting;
-      $("jump").textContent = outputVisible ? "Back to form" : "View prompt";
-    }, { threshold: 0.25 }).observe(outputPanel);
+      jumpLabel();
+    }, { rootMargin: "0px 0px -50% 0px" }).observe(outputPanel); // "on screen" = reaches the top half
   }
   $("jump").addEventListener("click", () => {
-    const target = outputVisible ? $("form-panel") : outputPanel;
     const smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    target.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "start" });
+    const behavior = smooth ? "smooth" : "auto";
+    if (outputVisible) {
+      const target = lastField && lastField.isConnected ? lastField : $("form-panel");
+      const details = target.closest("details");
+      if (details) details.open = true;
+      target.scrollIntoView({ behavior, block: "center" });
+      target.focus({ preventScroll: true });
+    } else {
+      outputPanel.scrollIntoView({ behavior, block: "start" });
+      $("prompt-heading").focus({ preventScroll: true });
+    }
   });
 
-  applySettings(savedCharacter() || new URLSearchParams(window.location.search));
+  const saved = savedCharacter();
+  const fromUrl = new URLSearchParams(window.location.search);
+  if (saved) applySettings(saved);
+  // A link counts as a character only if it names a field (utm_ tags and the like don't).
+  else if ([...fromUrl.keys()].some(k => k === "accessories" || ($(k) && isBuilderField($(k))))) applySettings(fromUrl);
+  else applySettings(new URLSearchParams(STARTER));
   buildPrompt();
+  renderPrompt.live = true;
 }
 
 init();

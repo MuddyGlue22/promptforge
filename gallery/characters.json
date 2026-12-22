@@ -25,7 +25,7 @@
    "lighting": "Overcast daylight",
    "pose": "Standing heroically",
    "style": "Painterly fantasy illustration",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "Seedream 5 Pro",
   "prompt": "Generate an image.\n\nSUBJECT\nAn adult, stocky male sentient, mechanical being of metal and gears, with visible rivets, hinges, and a glowing core, portrayed as a guardian, braced behind a heavy shield, broad-shouldered and firmly planted, in battle-scarred armour. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: glowing, metal plating: weathered bronze with green verdigris, expression: determined.\n\nGEAR\nwearing full plate armour, carrying a warhammer, accessories: pauldron, tabard.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: castle courtyard. Lighting: overcast daylight.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -59,7 +59,7 @@
    "lighting": "Moonlight",
    "pose": "Crouched and alert",
    "style": "Digital concept art",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "Nano Banana 2.1",
   "prompt": "Generate an image.\n\nSUBJECT\nA young adult, slender female katari, a feline humanoid with the powerful frame and broad, strong-jawed face of a big cat like a tiger, lion, or leopard rather than a house cat, with vertically slit pupils, high triangular ears, long whiskers, and retractable claws, portrayed as a rogue, in dark, close-fitting clothing with hidden blades and pouches, half in shadow, with a sly, watchful look. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: black, eyes: green, fur: smoky grey with dark leopard rosettes, expression: mischievous.\n\nGEAR\nwearing leather armour, carrying a pair of daggers, accessories: hood, satchel.\n\nSCENE\nFraming: medium shot, framed from the waist up. Pose: crouched and alert. Setting: ruined city. Lighting: moonlight.\n\nSTYLE\nDigital concept art.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -91,7 +91,7 @@
    "lighting": "Magical glow",
    "pose": "Casting a spell",
    "style": "Watercolour",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "Qwen Image Pro",
   "prompt": "Generate an image.\n\nSUBJECT\nAn ageless, slender non-binary faerie, a winged humanoid with membranous, insect-like wings and subtle insectile features, portrayed as a sorcerer, with raw magic crackling around their hands and subtle signs of a magical bloodline in their features. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: silver, eyes: violet, skin: pale, expression: serene.\n\nGEAR\nwearing cloth robes, no weapon, accessories: circlet.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: casting a spell. Setting: forest. Lighting: magical glow.\n\nSTYLE\nWatercolour.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -124,7 +124,7 @@
    "lighting": "Warm firelight",
    "pose": "Looking over shoulder",
    "style": "Dark fantasy painting",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "Nano Banana 2.1",
   "prompt": "Generate an image.\n\nSUBJECT\nAn adult, athletic female tiefling with curling horns, a long pointed tail, and solid-coloured eyes, portrayed as a warlock, with eldritch markings on the skin, an eerie otherworldly glow, and a token of their patron. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: black, eyes: gold, skin: deep crimson, expression: confident.\n\nGEAR\nwearing a light cloak, carrying a spellbook, accessories: amulet.\n\nSCENE\nFraming: close-up portrait, head and shoulders. Pose: looking over shoulder. Setting: tavern. Lighting: warm firelight.\n\nSTYLE\nDark fantasy painting.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -157,7 +157,7 @@
    "lighting": "Dramatic side light",
    "pose": "Standing heroically",
    "style": "Classic oil painting",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "Seedream 5 Pro",
   "prompt": "Generate an image.\n\nSUBJECT\nA middle-aged, stocky male dwarf, short and broad-shouldered, with a sturdy frame and a thick, braided beard, portrayed as a cleric, with a prominently displayed holy symbol, vestments worn over armour, and a soft divine glow. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: red, eyes: brown, skin: fair, expression: grim.\n\nGEAR\nwearing a chain shirt, carrying a warhammer, accessories: cloak, amulet.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: mountain pass. Lighting: dramatic side light.\n\nSTYLE\nClassic oil painting.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -189,7 +189,7 @@
    "lighting": "Rim light",
    "pose": "Leaning on weapon",
    "style": "Digital concept art",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "WAN 2.7 Pro",
   "prompt": "Generate an image.\n\nSUBJECT\nAn adult, muscular male dragonborn, a tall draconic humanoid with a scaled, dragon-like head, a snout, and a powerful build, without a tail, portrayed as a paladin, in polished armour bearing a sacred emblem, with a tabard and an air of righteous resolve. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: amber, scales: burnished bronze, expression: determined.\n\nGEAR\nwearing full plate armour, carrying a longsword, accessories: cloak.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: leaning on weapon. Setting: desert ruins. Lighting: rim light.\n\nSTYLE\nDigital concept art.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -222,7 +222,7 @@
    "lighting": "Warm firelight",
    "pose": "Relaxed stance",
    "style": "Anime-inspired",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "Nano Banana 2.1",
   "prompt": "Generate an image.\n\nSUBJECT\nA young adult, slender female halfling, small and nimble, about half the height of a human, with bare, sturdy feet, portrayed as a bard, with a musical instrument close at hand, flamboyant layered clothing, and a confident, expressive bearing. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: brown, eyes: blue, skin: tan, expression: cheerful.\n\nGEAR\nwearing leather armour, carrying a rapier, accessories: scarf, feathered cap.\n\nSCENE\nFraming: medium shot, framed from the waist up. Pose: relaxed stance. Setting: tavern. Lighting: warm firelight.\n\nSTYLE\nAnime-inspired.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -254,7 +254,7 @@
    "lighting": "Soft natural light",
    "pose": "Relaxed stance",
    "style": "Watercolour",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "Qwen Image Pro",
   "prompt": "Generate an image.\n\nSUBJECT\nAn ageless, slender androgynous leshy, a small plant creature with a body of bark, leaves, and vines, and a gourd- or flower-like head, portrayed as a druid, dressed in natural materials like leaves, bark, and bone, with moss or vines woven into their gear. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: green, bark: mossy oak with small white blossoms, expression: serene.\n\nGEAR\nwearing no armour, just simple clothing, carrying a staff, accessories: satchel.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: relaxed stance. Setting: swamp. Lighting: soft natural light.\n\nSTYLE\nWatercolour.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -287,7 +287,7 @@
    "lighting": "Magical glow",
    "pose": "Mid-action",
    "style": "Ink and wash",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "Qwen Image Pro",
   "prompt": "Generate an image.\n\nSUBJECT\nAn adult, lanky male tengu, a bird-like humanoid with a sharp beak, feathered head, and taloned hands, portrayed as an alchemist, with bandoliers of glass vials, goggles, stained gloves, and a bubbling flask in hand. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: amber, feathers: glossy black with a blue sheen, expression: mischievous.\n\nGEAR\nwearing leather armour, carrying a crossbow, accessories: satchel, spectacles.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: mid-action. Setting: ruined city. Lighting: magical glow.\n\nSTYLE\nInk and wash.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -318,7 +318,7 @@
    "lighting": "Overcast daylight",
    "pose": "Crouched and alert",
    "style": "Painterly fantasy illustration",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "WAN 2.7 Pro",
   "prompt": "Generate an image.\n\nSUBJECT\nAn adult, athletic female lizardfolk, a reptilian humanoid with a long snout, sharp teeth, and a thick tail, portrayed as a ranger, in weathered, earth-toned travel layers, with a quiver, a hunting knife, and road-worn boots. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: gold, scales: green, expression: wary.\n\nGEAR\nwearing studded leather armour, carrying a longbow, accessories: hood.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: crouched and alert. Setting: swamp. Lighting: overcast daylight.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -351,7 +351,7 @@
    "lighting": "Magical glow",
    "pose": "Casting a spell",
    "style": "Dark fantasy painting",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "Seedream 5 Pro",
   "prompt": "Generate an image.\n\nSUBJECT\nAn elderly, slender male undead humanoid with gaunt, withered features, hollow cheeks, and an unnatural pallor, portrayed as a wizard, with ink-stained fingers, a satchel of scrolls, and faint arcane sigils glowing in the air nearby. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: white, eyes: glowing, skin: grey, expression: haunted.\n\nGEAR\nwearing ceremonial vestments, carrying a spellbook, accessories: circlet, amulet.\n\nSCENE\nFraming: close-up portrait, head and shoulders. Pose: casting a spell. Setting: dungeon. Lighting: magical glow.\n\nSTYLE\nDark fantasy painting.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -384,7 +384,7 @@
    "lighting": "Dramatic side light",
    "pose": "Mid-action",
    "style": "Digital concept art",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "WAN 2.7 Pro",
   "prompt": "Generate an image.\n\nSUBJECT\nAn adult, muscular female orc with prominent tusks, a heavy brow, and a broad, powerful build, portrayed as a barbarian, draped in a heavy fur mantle, torso fully covered by their armour or clothing, with powerful arms, war paint, and a fierce, untamed look. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: black, eyes: brown, skin: green, expression: fierce.\n\nGEAR\nwearing leather armour, carrying a massive two-handed greataxe with a long haft and a broad, heavy blade, accessories: cloak, gauntlets.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: mid-action. Setting: frozen tundra. Lighting: dramatic side light.\n\nSTYLE\nDigital concept art.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -419,7 +419,7 @@
    "lighting": "Warm firelight",
    "pose": "Relaxed stance",
    "style": "Painted miniature",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "Seedream 5 Pro",
   "prompt": "Generate an image.\n\nSUBJECT\nA middle-aged, stocky male dwarf, short and broad-shouldered, with a sturdy frame and a thick, braided beard, portrayed as a warrior, in practical, battle-worn gear, with visible scars and a well-used weapon. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: shaved, eyes: brown, skin: tan, expression: determined.\n\nGEAR\nwearing full plate armour, carrying a massive two-handed greataxe with a long haft and a broad, heavy blade, accessories: cloak, pauldron, gauntlets, tabard.\n\nSCENE\nFraming: full-body shot, the entire figure visible from head to toe, standing on its round base. Pose: relaxed stance. Setting: ruined city. Lighting: warm firelight.\n\nSTYLE\nA hand-painted tabletop miniature figure on a round base, photographed close up, with fine brushwork, crisp highlights, and the setting shown as a small painted diorama.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -447,7 +447,7 @@
    "lighting": "Dramatic side light",
    "pose": "Standing heroically",
    "style": "Painterly fantasy illustration",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "Seedream 5 Pro",
   "prompt": "Generate an image.\n\nSUBJECT\nAn ageless, heavy androgynous warforged, a living construct built for war, its body made of interlocking metal and stone plates over bundles of wood-like fibres, with a hairless, helmet-like head and a simple, mask-like face, portrayed as a paladin, bearing a sacred emblem, with a tabard and an air of righteous resolve. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: glowing, plating: grey, expression: serene.\n\nGEAR\nwearing ceremonial vestments, carrying a longsword.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: castle courtyard. Lighting: dramatic side light.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -476,7 +476,7 @@
    "lighting": "Moonlight",
    "pose": "Crouched and alert",
    "style": "Painterly fantasy illustration",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "Seedream 5 Pro",
   "prompt": "Generate an image.\n\nSUBJECT\nA young adult, slender female tabaxi, a feline humanoid with the face of a wild cat such as a jaguar or leopard rather than a house cat, with fur patterned in spots or stripes, slit pupils, whiskers, pointed ears, retractable claws, and a long tail, portrayed as a rogue, in dark, close-fitting clothing with hidden blades and pouches, half in shadow, with a sly, watchful look. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: black, eyes: green, fur: tan, expression: mischievous.\n\nGEAR\nwearing leather armour, carrying a pair of daggers.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: crouched and alert. Setting: ruined city. Lighting: moonlight.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -505,7 +505,7 @@
    "lighting": "Warm firelight",
    "pose": "Standing heroically",
    "style": "Painterly fantasy illustration",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "Nano Banana 2.1",
   "prompt": "Generate an image.\n\nSUBJECT\nAn adult, muscular male goliath, a humanoid of giant descent standing seven to eight feet tall, towering over the people and doorways around them, with skin marked by darker, stone-like patches, portrayed as a fighter, in well-maintained armour, with the disciplined bearing of a trained soldier. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: bald, eyes: amber, skin: grey, expression: determined.\n\nGEAR\nwearing half-plate armour, carrying a massive two-handed greataxe with a long haft and a broad, heavy blade.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: tavern. Lighting: warm firelight.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single main character, clearly the focus of the image; other people may appear in the background, smaller, to show their size. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -534,7 +534,7 @@
    "lighting": "Soft natural light",
    "pose": "Looking over shoulder",
    "style": "Painterly fantasy illustration",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "Seedream 5 Pro",
   "prompt": "Generate an image.\n\nSUBJECT\nAn adult, athletic female orc with prominent tusks, a heavy brow, and a broad, powerful build, portrayed as a ranger, in weathered, earth-toned travel layers, with a quiver, a hunting knife, and road-worn boots. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: black, eyes: amber, skin: green, expression: wary.\n\nGEAR\nwearing studded leather armour, carrying a longbow.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: looking over shoulder. Setting: forest. Lighting: soft natural light.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -566,7 +566,7 @@
    "lighting": "Magical glow",
    "pose": "Casting a spell",
    "style": "Painterly fantasy illustration",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "Seedream 5 Pro",
   "prompt": "Generate an image.\n\nSUBJECT\nAn adult, slender female elf with long, pointed ears, fine-boned features, and a graceful, ageless air, portrayed as a wizard, with ink-stained fingers, a satchel of scrolls, and faint arcane sigils glowing in the air nearby. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: silver, eyes: violet, skin: fair, expression: serene.\n\nGEAR\nwearing cloth robes, carrying a spellbook, accessories: circlet.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: casting a spell. Setting: ruined city. Lighting: magical glow.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -598,7 +598,7 @@
    "lighting": "Overcast daylight",
    "pose": "Standing heroically",
    "style": "Photorealistic",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "Nano Banana 2.1",
   "prompt": "Generate an image.\n\nSUBJECT\nAn adult, athletic female human, portrayed as a fighter, in well-maintained armour, with the disciplined bearing of a trained soldier. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: red, eyes: green, skin: tan, expression: determined.\n\nGEAR\nwearing a chain shirt, carrying a longsword, accessories: cloak.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: mountain pass. Lighting: overcast daylight.\n\nSTYLE\nPhotorealistic, like a still from a high-budget fantasy film: real skin and material textures, practical costume and props, and a shallow depth of field.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -631,7 +631,7 @@
    "lighting": "Soft natural light",
    "pose": "Relaxed stance",
    "style": "Painterly fantasy illustration",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "Qwen Image Pro",
   "prompt": "Generate an image.\n\nSUBJECT\nA young adult, lanky male half-elf with softly pointed ears and features blending human and elven traits, portrayed as a bard, with a musical instrument close at hand, flamboyant layered clothing, and a confident, expressive bearing. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: brown, eyes: blue, skin: olive, expression: mischievous.\n\nGEAR\nwearing studded leather armour, carrying a rapier, accessories: satchel, feathered cap.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: relaxed stance. Setting: castle courtyard. Lighting: soft natural light.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -664,7 +664,7 @@
    "lighting": "Dramatic side light",
    "pose": "Leaning on weapon",
    "style": "Classic oil painting",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "Seedream 5 Pro",
   "prompt": "Generate an image.\n\nSUBJECT\nAn adult, athletic female aasimar with an otherworldly beauty, faintly luminous eyes, and a subtle celestial radiance, portrayed as a paladin, in polished armour bearing a sacred emblem, with a tabard and an air of righteous resolve. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: white, eyes: gold, skin: brown, expression: serene.\n\nGEAR\nwearing full plate armour, carrying a longsword, accessories: gauntlets, tabard.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: leaning on weapon. Setting: castle courtyard. Lighting: dramatic side light.\n\nSTYLE\nClassic oil painting.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -693,7 +693,7 @@
    "lighting": "Dramatic side light",
    "pose": "Mid-action",
    "style": "Comic book",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "WAN 2.7 Pro",
   "prompt": "Generate an image.\n\nSUBJECT\nAn adult, muscular male half-orc with a strong jaw, small protruding tusks, and a powerful, muscular frame, portrayed as a barbarian, draped in a heavy fur mantle, torso fully covered by their armour or clothing, with powerful arms, war paint, and a fierce, untamed look. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: black, eyes: brown, skin: green, expression: fierce.\n\nGEAR\nwearing leather armour, carrying a massive two-handed greataxe with a long haft and a broad, heavy blade.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: mid-action. Setting: forest. Lighting: dramatic side light.\n\nSTYLE\nComic book art: bold ink outlines, flat colours, and dramatic shading.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -726,7 +726,7 @@
    "lighting": "Magical glow",
    "pose": "Crouched and alert",
    "style": "Storybook illustration",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "Nano Banana 2.1",
   "prompt": "Generate an image.\n\nSUBJECT\nA young adult, slender female gnome, very small with a large nose, bright curious eyes, and an animated expression, portrayed as a rogue, in dark, close-fitting clothing with hidden blades and pouches, half in shadow, with a sly, watchful look. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: blonde, eyes: amber, skin: fair, expression: mischievous.\n\nGEAR\nwearing leather armour, carrying a pair of daggers, accessories: hood, spectacles.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: crouched and alert. Setting: dungeon. Lighting: magical glow.\n\nSTYLE\nClassic storybook illustration: delicate pen lines and gentle colour washes, like a fairy-tale picture book.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -758,7 +758,7 @@
    "lighting": "Dramatic side light",
    "pose": "Leaning on weapon",
    "style": "Digital concept art",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "Seedream 5 Pro",
   "prompt": "Generate an image.\n\nSUBJECT\nAn adult, muscular male drakona, a wingless dragon in humanoid form, with thick scales and long, sharp teeth, portrayed as a warrior, in practical, battle-worn gear, with visible scars and a well-used weapon. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: gold, scales: copper-red, expression: fierce.\n\nGEAR\nwearing scale mail, carrying a glaive, a long polearm topped with a single curved blade, accessories: pauldron.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: leaning on weapon. Setting: mountain pass. Lighting: dramatic side light.\n\nSTYLE\nDigital concept art.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -792,7 +792,7 @@
    "lighting": "Soft natural light",
    "pose": "Relaxed stance",
    "style": "Watercolour",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "Qwen Image Pro",
   "prompt": "Generate an image.\n\nSUBJECT\nAn elderly, heavy female firbolg, a tall, muscular bovine humanoid covered in fur, with a broad nose, long drooping ears, and often horns, portrayed as a druid, dressed in natural materials like leaves, bark, and bone, with moss or vines woven into their gear. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: white, eyes: green, fur: grey-brown, expression: serene.\n\nGEAR\nwearing a light cloak, carrying a staff, accessories: amulet, satchel.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: relaxed stance. Setting: forest. Lighting: soft natural light.\n\nSTYLE\nWatercolour.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -824,7 +824,7 @@
    "lighting": "Warm firelight",
    "pose": "Relaxed stance",
    "style": "Storybook illustration",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "Nano Banana 2.1",
   "prompt": "Generate an image.\n\nSUBJECT\nA young adult, slender male ribbet, a frog-like humanoid with protruding eyes set on the sides of the head, smooth, moist skin, and webbed hands and feet, portrayed as a bard, with a musical instrument close at hand, flamboyant layered clothing, and a confident, expressive bearing. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: gold, skin: green, expression: cheerful.\n\nGEAR\nwearing leather armour, no weapon, accessories: scarf, feathered cap.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: relaxed stance. Setting: swamp. Lighting: warm firelight.\n\nSTYLE\nClassic storybook illustration: delicate pen lines and gentle colour washes, like a fairy-tale picture book.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -857,7 +857,7 @@
    "lighting": "Moonlight",
    "pose": "Casting a spell",
    "style": "Dark fantasy painting",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "WAN 2.7 Pro",
   "prompt": "Generate an image.\n\nSUBJECT\nA middle-aged, lanky female faun, a goat-like humanoid with curving horns, square pupils, a fur-covered goat-like lower body, and cloven hooves, portrayed as a witch, hung with charms, herbs, bones, and handmade talismans, with a small pet or a scrying stone close at hand and an air of old, mysterious magic. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: black, eyes: amber, skin: tan, expression: wary.\n\nGEAR\nwearing a light cloak, no weapon, accessories: hood, amulet.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: casting a spell. Setting: forest. Lighting: moonlight.\n\nSTYLE\nDark fantasy painting.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
@@ -890,7 +890,7 @@
    "lighting": "Warm firelight",
    "pose": "Mid-action",
    "style": "Painterly fantasy illustration",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "model": "Qwen Image Pro",
   "prompt": "Generate an image.\n\nSUBJECT\nA young adult, slender male goblin, a small, quick-witted humanoid with large ears and sharp features, portrayed as an alchemist, with bandoliers of glass vials, goggles, stained gloves, and a bubbling flask in hand. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: bald, eyes: red, skin: green, expression: mischievous.\n\nGEAR\nwearing leather armour, no weapon, accessories: satchel, spectacles.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: mid-action. Setting: dungeon. Lighting: warm firelight.\n\nSTYLE\nPainterly fantasy illustration.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",

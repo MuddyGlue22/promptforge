@@ -27,7 +27,7 @@
    "lighting": "Warm firelight",
    "pose": "Relaxed stance",
    "style": "Photorealistic",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "prompt": "Generate an image.\n\nSUBJECT\nA middle-aged, stocky male dwarf, short and broad-shouldered, with a sturdy frame and a thick, braided beard, portrayed as a warrior, in practical, battle-worn gear, with visible scars and a well-used weapon. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: shaved, eyes: brown, skin: tan, expression: determined.\n\nGEAR\nwearing full plate armour, carrying a massive two-handed greataxe with a long haft and a broad, heavy blade, accessories: cloak, pauldron, gauntlets, tabard.\n\nSCENE\nFraming: three-quarter shot, framed from the knees up. Pose: relaxed stance. Setting: ruined city. Lighting: warm firelight.\n\nSTYLE\nPhotorealistic, like a still from a high-budget fantasy film: real skin and material textures, practical costume and props, and a shallow depth of field.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
   "related": "13-dwarf-warrior-miniature",
@@ -87,7 +87,7 @@
    "lighting": "Warm firelight",
    "pose": "Relaxed stance",
    "style": "Painted miniature",
-   "target-model": "Most models (GPT Image, Seedream, etc.)"
+   "target-model": "Most models"
   },
   "prompt": "Generate an image.\n\nSUBJECT\nA middle-aged, stocky male dwarf, short and broad-shouldered, with a sturdy frame and a thick, braided beard, portrayed as a warrior, in practical, battle-worn gear, with visible scars and a well-used weapon. A fantasy tabletop RPG character.\n\nAPPEARANCE\nhair: shaved, eyes: brown, skin: tan, expression: determined.\n\nGEAR\nwearing full plate armour, carrying a massive two-handed greataxe with a long haft and a broad, heavy blade, accessories: cloak, pauldron, gauntlets, tabard.\n\nSCENE\nFraming: full-body shot, the entire figure visible from head to toe, standing on its round base. Pose: relaxed stance. Setting: ruined city. Lighting: warm firelight.\n\nSTYLE\nA hand-painted tabletop miniature figure on a round base, photographed close up, with fine brushwork, crisp highlights, and the setting shown as a small painted diorama.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
   "intro": "The same dwarf with the Painted miniature style, which always asks for a full-body figure on its round base. One prompt, sent unchanged to two image models on OpenMov, and two very different takes on a painted mini.",
