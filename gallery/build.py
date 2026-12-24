@@ -29,7 +29,7 @@ SITE = "https://tavernportraits.com"
 
 SURFACE = {"Clank": "Metal plating", "Drakona": "Scales", "Dragonborn": "Scales",
            "Lizardfolk": "Scales", "Katari": "Fur", "Tabaxi": "Fur", "Warforged": "Plating", "Firbolg": "Fur", "Tengu": "Feathers", "Leshy": "Bark"}
-NUMBERS = {2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six", 12: "Twelve", 13: "Thirteen", 14: "Fourteen", 15: "Fifteen", 16: "Sixteen", 17: "Seventeen"}
+NUMBERS = {42: "Forty-two", 2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six", 12: "Twelve", 13: "Thirteen", 14: "Fourteen", 15: "Fifteen", 16: "Sixteen", 17: "Seventeen"}
 
 e = lambda s: html.escape(str(s), quote=True)
 
@@ -81,7 +81,10 @@ def settings_rows(s):
              ("Expression", s["expression"]), ("Weapon", s["weapon"]), ("Armour", s["armour"]),
              ("Accessories", ", ".join(s.get("accessories", [])) or "None"),
              ("Framing", s["framing"]), ("Setting", s["setting"]), ("Lighting", s["lighting"]),
-             ("Pose", s["pose"]), ("Art style", s["style"]), ("Image model", s["target-model"])]
+             ("Pose", s["pose"]), ("Art style", s["style"])]
+    if s.get("notes"):
+        rows.append(("Extra notes", s["notes"]))
+    rows.append(("Image model", s["target-model"]))
     return "\n".join(f"        <dt>{e(k)}</dt><dd>{e(v)}</dd>" for k, v in rows)
 
 
@@ -110,7 +113,17 @@ def process_image(src, name, item):
 
 def original_link(item):
     return (f'<a href="/gallery/original/{e(item["original"])}">View original file</a> ({e(item["original_label"])}): '
-            f'the full-size image exactly as downloaded from OpenMov, before it was resized for the web.')
+            f'the full-size image exactly as downloaded from {e(source(item))}, before it was resized for the web.')
+
+
+def source(item):
+    """Where the image was made: OpenMov unless the entry says otherwise (e.g. "the Gemini app")."""
+    return item.get("source", "OpenMov")
+
+
+def made_with(item):
+    src = item.get("source")
+    return item["model"] if not src or src == item["model"] else f"{item['model']} in {src}"
 
 
 BUILDER_NOTE = ('      <p class="builder-note">The builder has been improved since this image was made, so these '
@@ -226,12 +239,12 @@ def main():
                              f"{c['title']} AI portrait made with {c['model']}: the exact prompt, "
                              f"builder settings and notes on how it turned out."),
             "SUBTITLE": e(f"Built with the Tavern Portraits prompt builder ({s['ruleset']} ruleset), "
-                          f"then generated with {c['model']}."),
+                          f"then generated with {made_with(c)}."),
             "FULL_W": str(c["full"][0]), "FULL_H": str(c["full"][1]), "ALT": e(c["alt"]),
             "MODEL": e(c["model"]), "STYLE": e(s["style"]), "FRAMING": e(s["framing"]),
             "NOTE": e(c["note"]), "PROMPT": e(c["prompt"]), "TRY_URL": e(try_url(s)),
             "SETTINGS": settings_rows(s), "BUILDER_NOTE": builder_note(c),
-            "ORIGINAL": e(c["original"]), "ORIGINAL_LABEL": e(c["original_label"]),
+            "ORIGINAL": e(c["original"]), "SOURCE": e(source(c)), "ORIGINAL_LABEL": e(c["original_label"]),
             "PREV_PAGE": e(prev["page"]), "PREV_TITLE": e(prev["title"]),
             "NEXT_PAGE": e(nxt["page"]), "NEXT_TITLE": e(nxt["title"]),
         }

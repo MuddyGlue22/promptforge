@@ -1,449 +1,495 @@
-# Gallery prompts (OpenMov), fifth run
+# Gallery prompts, sixth run (chat apps)
 
-14 images, made from the live builder on 21 December 2026: eleven new characters for ancestries and classes the gallery doesn't have yet, chosen to match what people search for (Search Console shows queries like "lizardfolk ranger" and "halfling bard art"), plus three remakes whose prompts changed with today's builder fixes.
+14 new characters, made from the live builder on 24 December 2026. This run uses the image tools inside the chat apps people already have open (Gemini, ChatGPT and Grok) instead of OpenMov, so the gallery shows what a reader gets by pasting a prompt into the app they use.
 
-What changed in the builder: the Pathfinder 2e goblin is now named in the prompt; armour gets an article ("wearing a chain shirt", "wearing a light cloak"); "no visible weapon" now gives "no weapon" instead of "empty hands", which clashed with an alchemist's flask or a bard's instrument.
+The picks fill gaps people search for: the gallery's first Monk, Seraph and Champion, the Daggerheart ancestries it doesn't have yet (Infernis, Galapa, Simiah, Fungril), and common D&D pairs such as Elf Ranger, Tiefling Bard and Goliath Barbarian.
+
+Claude isn't in the list: it can write prompts but can't make images.
 
 ## Before you start
 
-- **Use paid credits.** OpenMov's commercial licence is "subject to payment of applicable fees", free images are watermarked, and Alibaba's terms (Qwen, WAN) make free trials evaluation-only.
-- **Save OpenMov's terms as a PDF** the day you generate (browser: File → Export as PDF on https://openmov.ai/terms-and-conditions).
-- **Don't use the "General" model**; OpenMov doesn't say which model it is, so its terms can't be checked.
+- **Save each app's terms as a PDF** on the day you generate (File → Export as PDF): Google's Generative AI Additional Terms (https://policies.google.com/terms/generative-ai), OpenAI's Terms of Use (https://openai.com/policies/terms-of-use) and xAI's Terms of Service (https://x.ai/legal/terms-of-service). Put them in `gallery/run6/terms/`.
+- Note which account and plan you use in each app (free or paid). It can change the model and any watermark.
 
 ## For every image
 
-- Paste the prompt exactly as written. (Each section also has a builder link that loads the same settings; it gives the identical prompt.)
-- Aspect ratio **2:3 portrait**. Check it before each image: in run 4 it slipped to 3:4 halfway through.
-- **Download the original file and keep it untouched.** Don't screenshot, re-save, convert or rename the extension.
-- Save each download into **`gallery/run5/`** as `<file name>.<extension it came with>`, or leave them in Downloads and tell me the order. Image sizes no longer tell the models apart reliably, so the order matters.
-- If you switch model, re-roll, or anything gets refused, note it so the gallery notes stay accurate.
+- **Start a new chat for each image**, so earlier characters don't leak in.
+- Paste the prompt exactly as written, once. Each section also has a builder link that loads the same settings and gives the identical prompt.
+- The prompt asks for a tall 2:3 image in its NOTES line, because chat apps have no aspect ratio setting. If the app gives another shape, keep it and tell me.
+- **Record the model name the app shows** (for example under the image or in the model picker). The gallery names only what the app displays.
+- If the app asks a question, rewrites the prompt, refuses, or gives more than one image, note what happened. Take the first image unless it refused.
+- **Download the original** with the app's own download button (in Gemini, "Download full size"). Don't screenshot or re-save. Keep any watermark or mark the app adds.
+- Save each download into **`gallery/run6/`** as `<file name>.<extension it came with>`, or leave them in Downloads and tell me the order.
 
 ## Worth watching
 
-- **Goblin Alchemist**: does Qwen now draw a recognisable goblin, and does it give him a flask even with "no weapon"?
-- **Ribbet Bard**: with no weapon chosen, does a musical instrument appear?
-- **Half-Orc Barbarian**: the greataxe on WAN, and whether the torso stays covered in the comic book style.
-- **Gnome Rogue** and **Firbolg Druid**: does the size read? Gnomes should be very small and firbolgs tall, but each is the only figure in the scene.
-- **Human Fighter**: the gallery's first photorealistic character.
+- **Goliath Barbarian** (ChatGPT): the greataxe, which shrinks on some models, and whether the courtyard has people to show her size.
+- **Halfling Monk** (Gemini) and **Gnome Wizard** (ChatGPT): does the small size read when they're the only figure?
+- **Fungril Druid** (Gemini, stained glass) and **Halfling Monk** (pixel art): the gallery's first stained glass and pixel art.
+- **Galapa Guardian** and **Simiah Rogue**: models won't know these names, so the builder's description has to carry them. Does the galapa get a shell, and the simiah a tail?
+- **Human Champion** (ChatGPT, photorealistic): any refusal or softening of a photorealistic armed man.
+- In Gemini, the guide's Goliath prompt once failed an adult-content check, which seemed to come from the full-body framing line. If a full-body prompt is refused, note it and don't edit the prompt.
 
-| # | Image | Model | Why |
+| # | Image | App | Ruleset |
 |---|---|---|---|
-| 1 | Faerie Sorcerer | Qwen Image Pro | Remake: prompt changed with the builder fixes |
-| 2 | Tiefling Warlock | Nano Banana 2.1 | Remake: prompt changed with the builder fixes |
-| 3 | Dwarf Cleric | Seedream 5 Pro | Remake: prompt changed with the builder fixes |
-| 4 | Elf Wizard | Seedream 5 Pro | New: D&D 5e |
-| 5 | Human Fighter | Nano Banana 2.1 | New: D&D 5e |
-| 6 | Half-Elf Bard | Qwen Image Pro | New: D&D 5e |
-| 7 | Aasimar Paladin | Seedream 5 Pro | New: D&D 5e |
-| 8 | Half-Orc Barbarian | WAN 2.7 Pro | New: D&D 5e |
-| 9 | Gnome Rogue | Nano Banana 2.1 | New: D&D 5e |
-| 10 | Drakona Warrior | Seedream 5 Pro | New: Daggerheart |
-| 11 | Firbolg Druid | Qwen Image Pro | New: Daggerheart |
-| 12 | Ribbet Bard | Nano Banana 2.1 | New: Daggerheart |
-| 13 | Faun Witch | WAN 2.7 Pro | New: Daggerheart |
-| 14 | Goblin Alchemist | Qwen Image Pro | New: Pathfinder 2e |
+| 1 | Human Cleric | Gemini | D&D 5e |
+| 2 | Elf Ranger | ChatGPT | D&D 5e |
+| 3 | Dragonborn Sorcerer | Grok | D&D 5e |
+| 4 | Tiefling Bard | Gemini | D&D 5e |
+| 5 | Goliath Barbarian | ChatGPT | D&D 5e |
+| 6 | Tabaxi Monk | Grok | D&D 5e |
+| 7 | Gnome Wizard | ChatGPT | D&D 5e |
+| 8 | Infernis Sorcerer | Gemini | Daggerheart |
+| 9 | Galapa Guardian | Grok | Daggerheart |
+| 10 | Simiah Rogue | ChatGPT | Daggerheart |
+| 11 | Fungril Druid | Gemini | Daggerheart |
+| 12 | Human Seraph | Grok | Daggerheart |
+| 13 | Human Champion | ChatGPT | Pathfinder 2e |
+| 14 | Halfling Monk | Gemini | Pathfinder 2e |
 
-## 1. Faerie Sorcerer (remake)
+## 1. Human Cleric
 
-- **File name:** `03-faerie-sorcerer`
-- **Model:** Qwen Image Pro
-- **Settings:** Daggerheart · Watercolour · Three-quarter
-- **Builder link:** https://tavernportraits.com/?ruleset=Daggerheart&ancestry=Faerie&class=Sorcerer&gender=Non-binary&age=Ageless&build=Slender&hair=Silver&eyes=Violet&skin=Pale&expression=Serene&weapon=None+visible&armour=Cloth+robes&accessories=Circlet&framing=Three-quarter&setting=Forest&lighting=Magical+glow&pose=Casting+a+spell&style=Watercolour&target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29
-
-```text
-Generate an image.
-
-SUBJECT
-An ageless, slender non-binary faerie, a winged humanoid with membranous, insect-like wings and subtle insectile features, portrayed as a sorcerer, with raw magic crackling around their hands and subtle signs of a magical bloodline in their features. A fantasy tabletop RPG character.
-
-APPEARANCE
-hair: silver, eyes: violet, skin: pale, expression: serene.
-
-GEAR
-wearing cloth robes, no weapon, accessories: circlet.
-
-SCENE
-Framing: three-quarter shot, framed from the knees up. Pose: casting a spell. Setting: forest. Lighting: magical glow.
-
-STYLE
-Watercolour.
-
-REQUIREMENTS
-A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
-```
-
-## 2. Tiefling Warlock (remake)
-
-- **File name:** `04-tiefling-warlock`
-- **Model:** Nano Banana 2.1
-- **Settings:** D&D 5e · Dark fantasy painting · Portrait
-- **Builder link:** https://tavernportraits.com/?ruleset=D%26D+5e&ancestry=Tiefling&class=Warlock&gender=Female&age=Adult&build=Athletic&hair=Black&eyes=Gold&skin=Other&skin-other=deep+crimson&expression=Confident&weapon=Spellbook&armour=Light+cloak&accessories=Amulet&framing=Portrait&setting=Tavern&lighting=Warm+firelight&pose=Looking+over+shoulder&style=Dark+fantasy+painting&target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29
+- **File name:** `29-human-cleric`
+- **App:** Gemini
+- **Settings:** D&D 5e · Classic oil painting · Three-quarter
+- **Builder link:** https://tavernportraits.com/?ruleset=D%26D+5e&ancestry=Human&class=Cleric&gender=Male&age=Middle-aged&build=Stocky&hair=Brown&eyes=Brown&skin=Dark&expression=Determined&weapon=Warhammer&armour=Chain+shirt&accessories=Amulet%2CTabard&framing=Three-quarter&setting=Castle+courtyard&lighting=Soft+natural+light&pose=Standing+heroically&style=Classic+oil+painting&notes=Tall+portrait+image%2C+2%3A3+aspect+ratio.&target-model=Most+models
 
 ```text
 Generate an image.
 
 SUBJECT
-An adult, athletic female tiefling with curling horns, a long pointed tail, and solid-coloured eyes, portrayed as a warlock, with eldritch markings on the skin, an eerie otherworldly glow, and a token of their patron. A fantasy tabletop RPG character.
+A middle-aged, stocky male human, portrayed as a cleric, with a prominently displayed holy symbol, vestments worn over armour, and a soft divine glow. A fantasy tabletop RPG character.
 
 APPEARANCE
-hair: black, eyes: gold, skin: deep crimson, expression: confident.
+hair: brown, eyes: brown, skin: dark, expression: determined.
 
 GEAR
-wearing a light cloak, carrying a spellbook, accessories: amulet.
+wearing a chain shirt, carrying a warhammer, accessories: amulet, tabard.
 
 SCENE
-Framing: close-up portrait, head and shoulders. Pose: looking over shoulder. Setting: tavern. Lighting: warm firelight.
-
-STYLE
-Dark fantasy painting.
-
-REQUIREMENTS
-A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
-```
-
-## 3. Dwarf Cleric (remake)
-
-- **File name:** `05-dwarf-cleric`
-- **Model:** Seedream 5 Pro
-- **Settings:** D&D 5e · Classic oil painting · Full body
-- **Builder link:** https://tavernportraits.com/?ruleset=D%26D+5e&ancestry=Dwarf&class=Cleric&gender=Male&age=Middle-aged&build=Stocky&hair=Red&eyes=Brown&skin=Fair&expression=Grim&weapon=Warhammer&armour=Chain+shirt&accessories=Amulet%2CCloak&framing=Full+body&setting=Mountain+pass&lighting=Dramatic+side+light&pose=Standing+heroically&style=Classic+oil+painting&target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29
-
-```text
-Generate an image.
-
-SUBJECT
-A middle-aged, stocky male dwarf, short and broad-shouldered, with a sturdy frame and a thick, braided beard, portrayed as a cleric, with a prominently displayed holy symbol, vestments worn over armour, and a soft divine glow. A fantasy tabletop RPG character.
-
-APPEARANCE
-hair: red, eyes: brown, skin: fair, expression: grim.
-
-GEAR
-wearing a chain shirt, carrying a warhammer, accessories: cloak, amulet.
-
-SCENE
-Framing: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: mountain pass. Lighting: dramatic side light.
+Framing: three-quarter shot, framed from the knees up. Pose: standing heroically. Setting: castle courtyard. Lighting: soft natural light.
 
 STYLE
 Classic oil painting.
 
+NOTES
+Tall portrait image, 2:3 aspect ratio.
+
 REQUIREMENTS
 A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
 ```
 
-## 4. Elf Wizard
+## 2. Elf Ranger
 
-- **File name:** `18-elf-wizard`
-- **Model:** Seedream 5 Pro
-- **Settings:** D&D 5e · Painterly fantasy illustration · Three-quarter
-- **Builder link:** https://tavernportraits.com/?ruleset=D%26D+5e&ancestry=Elf&class=Wizard&gender=Female&age=Adult&build=Slender&hair=Silver&eyes=Violet&skin=Fair&expression=Serene&weapon=Spellbook&armour=Cloth+robes&accessories=Circlet&framing=Three-quarter&setting=Ruined+city&lighting=Magical+glow&pose=Casting+a+spell&style=Painterly+fantasy+illustration&target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29
+- **File name:** `30-elf-ranger`
+- **App:** ChatGPT
+- **Settings:** D&D 5e · Painterly fantasy illustration · Full body
+- **Builder link:** https://tavernportraits.com/?ruleset=D%26D+5e&ancestry=Elf&class=Ranger&gender=Female&age=Adult&build=Slender&hair=Blonde&eyes=Green&skin=Fair&expression=Wary&weapon=Longbow&armour=Leather&accessories=Cloak%2CHood&framing=Full+body&setting=Forest&lighting=Soft+natural+light&pose=Crouched+and+alert&style=Painterly+fantasy+illustration&notes=Tall+portrait+image%2C+2%3A3+aspect+ratio.&target-model=Most+models
 
 ```text
 Generate an image.
 
 SUBJECT
-An adult, slender female elf with long, pointed ears, fine-boned features, and a graceful, ageless air, portrayed as a wizard, with ink-stained fingers, a satchel of scrolls, and faint arcane sigils glowing in the air nearby. A fantasy tabletop RPG character.
+An adult, slender female elf with long, pointed ears, fine-boned features, and a graceful, ageless air, portrayed as a ranger, in weathered, earth-toned travel layers, with a quiver, a hunting knife, and road-worn boots. A fantasy tabletop RPG character.
 
 APPEARANCE
-hair: silver, eyes: violet, skin: fair, expression: serene.
+hair: blonde, eyes: green, skin: fair, expression: wary.
 
 GEAR
-wearing cloth robes, carrying a spellbook, accessories: circlet.
+wearing leather armour, carrying a longbow, accessories: cloak, hood.
 
 SCENE
-Framing: three-quarter shot, framed from the knees up. Pose: casting a spell. Setting: ruined city. Lighting: magical glow.
+Framing: full-body shot, the entire character visible from head to toe. Pose: crouched and alert. Setting: forest. Lighting: soft natural light.
 
 STYLE
 Painterly fantasy illustration.
 
-REQUIREMENTS
-A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
-```
-
-## 5. Human Fighter
-
-- **File name:** `19-human-fighter`
-- **Model:** Nano Banana 2.1
-- **Settings:** D&D 5e · Photorealistic · Full body
-- **Builder link:** https://tavernportraits.com/?ruleset=D%26D+5e&ancestry=Human&class=Fighter&gender=Female&age=Adult&build=Athletic&hair=Red&eyes=Green&skin=Tan&expression=Determined&weapon=Longsword&armour=Chain+shirt&accessories=Cloak&framing=Full+body&setting=Mountain+pass&lighting=Overcast+daylight&pose=Standing+heroically&style=Photorealistic&target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29
-
-```text
-Generate an image.
-
-SUBJECT
-An adult, athletic female human, portrayed as a fighter, in well-maintained armour, with the disciplined bearing of a trained soldier. A fantasy tabletop RPG character.
-
-APPEARANCE
-hair: red, eyes: green, skin: tan, expression: determined.
-
-GEAR
-wearing a chain shirt, carrying a longsword, accessories: cloak.
-
-SCENE
-Framing: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: mountain pass. Lighting: overcast daylight.
-
-STYLE
-Photorealistic, like a still from a high-budget fantasy film: real skin and material textures, practical costume and props, and a shallow depth of field.
+NOTES
+Tall portrait image, 2:3 aspect ratio.
 
 REQUIREMENTS
 A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
 ```
 
-## 6. Half-Elf Bard
+## 3. Dragonborn Sorcerer
 
-- **File name:** `20-half-elf-bard`
-- **Model:** Qwen Image Pro
-- **Settings:** D&D 5e · Painterly fantasy illustration · Three-quarter
-- **Builder link:** https://tavernportraits.com/?ruleset=D%26D+5e&ancestry=Half-Elf&class=Bard&gender=Male&age=Young&build=Lanky&hair=Brown&eyes=Blue&skin=Olive&expression=Mischievous&weapon=Rapier&armour=Studded+leather&accessories=Satchel%2CFeathered+cap&framing=Three-quarter&setting=Castle+courtyard&lighting=Soft+natural+light&pose=Relaxed+stance&style=Painterly+fantasy+illustration&target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29
-
-```text
-Generate an image.
-
-SUBJECT
-A young adult, lanky male half-elf with softly pointed ears and features blending human and elven traits, portrayed as a bard, with a musical instrument close at hand, flamboyant layered clothing, and a confident, expressive bearing. A fantasy tabletop RPG character.
-
-APPEARANCE
-hair: brown, eyes: blue, skin: olive, expression: mischievous.
-
-GEAR
-wearing studded leather armour, carrying a rapier, accessories: satchel, feathered cap.
-
-SCENE
-Framing: three-quarter shot, framed from the knees up. Pose: relaxed stance. Setting: castle courtyard. Lighting: soft natural light.
-
-STYLE
-Painterly fantasy illustration.
-
-REQUIREMENTS
-A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
-```
-
-## 7. Aasimar Paladin
-
-- **File name:** `21-aasimar-paladin`
-- **Model:** Seedream 5 Pro
-- **Settings:** D&D 5e · Classic oil painting · Full body
-- **Builder link:** https://tavernportraits.com/?ruleset=D%26D+5e&ancestry=Aasimar&class=Paladin&gender=Female&age=Adult&build=Athletic&hair=White&eyes=Gold&skin=Brown&expression=Serene&weapon=Longsword&armour=Plate&accessories=Gauntlets%2CTabard&framing=Full+body&setting=Castle+courtyard&lighting=Dramatic+side+light&pose=Leaning+on+weapon&style=Classic+oil+painting&target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29
+- **File name:** `31-dragonborn-sorcerer`
+- **App:** Grok
+- **Settings:** D&D 5e · Digital concept art · Waist up
+- **Builder link:** https://tavernportraits.com/?ruleset=D%26D+5e&ancestry=Dragonborn&class=Sorcerer&gender=Male&age=Adult&build=Athletic&hair=Black&eyes=Gold&skin=Bronze&expression=Fierce&weapon=None+visible&armour=Cloth+robes&accessories=Amulet&framing=Waist+up&setting=Desert+ruins&lighting=Dramatic+side+light&pose=Casting+a+spell&style=Digital+concept+art&notes=Tall+portrait+image%2C+2%3A3+aspect+ratio.&target-model=Most+models
 
 ```text
 Generate an image.
 
 SUBJECT
-An adult, athletic female aasimar with an otherworldly beauty, faintly luminous eyes, and a subtle celestial radiance, portrayed as a paladin, in polished armour bearing a sacred emblem, with a tabard and an air of righteous resolve. A fantasy tabletop RPG character.
+An adult, athletic male dragonborn, a tall draconic humanoid with a scaled, dragon-like head, a snout, and a powerful build, without a tail, portrayed as a sorcerer, with raw magic crackling around their hands and subtle signs of a magical bloodline in their features. A fantasy tabletop RPG character.
 
 APPEARANCE
-hair: white, eyes: gold, skin: brown, expression: serene.
+eyes: gold, scales: bronze, expression: fierce.
 
 GEAR
-wearing full plate armour, carrying a longsword, accessories: gauntlets, tabard.
+wearing cloth robes, no weapon, accessories: amulet.
 
 SCENE
-Framing: full-body shot, the entire character visible from head to toe. Pose: leaning on weapon. Setting: castle courtyard. Lighting: dramatic side light.
-
-STYLE
-Classic oil painting.
-
-REQUIREMENTS
-A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
-```
-
-## 8. Half-Orc Barbarian
-
-- **File name:** `22-half-orc-barbarian`
-- **Model:** WAN 2.7 Pro
-- **Settings:** D&D 5e · Comic book · Full body
-- **Builder link:** https://tavernportraits.com/?ruleset=D%26D+5e&ancestry=Half-Orc&class=Barbarian&gender=Male&age=Adult&build=Muscular&hair=Black&eyes=Brown&skin=Green&expression=Fierce&weapon=Greataxe&armour=Leather&framing=Full+body&setting=Forest&lighting=Dramatic+side+light&pose=Mid-action&style=Comic+book&target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29
-
-```text
-Generate an image.
-
-SUBJECT
-An adult, muscular male half-orc with a strong jaw, small protruding tusks, and a powerful, muscular frame, portrayed as a barbarian, draped in a heavy fur mantle, torso fully covered by their armour or clothing, with powerful arms, war paint, and a fierce, untamed look. A fantasy tabletop RPG character.
-
-APPEARANCE
-hair: black, eyes: brown, skin: green, expression: fierce.
-
-GEAR
-wearing leather armour, carrying a massive two-handed greataxe with a long haft and a broad, heavy blade.
-
-SCENE
-Framing: full-body shot, the entire character visible from head to toe. Pose: mid-action. Setting: forest. Lighting: dramatic side light.
-
-STYLE
-Comic book art: bold ink outlines, flat colours, and dramatic shading.
-
-REQUIREMENTS
-A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
-```
-
-## 9. Gnome Rogue
-
-- **File name:** `23-gnome-rogue`
-- **Model:** Nano Banana 2.1
-- **Settings:** D&D 5e · Storybook illustration · Full body
-- **Builder link:** https://tavernportraits.com/?ruleset=D%26D+5e&ancestry=Gnome&class=Rogue&gender=Female&age=Young&build=Slender&hair=Blonde&eyes=Amber&skin=Fair&expression=Mischievous&weapon=Dagger+pair&armour=Leather&accessories=Hood%2CSpectacles&framing=Full+body&setting=Dungeon&lighting=Magical+glow&pose=Crouched+and+alert&style=Storybook+illustration&target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29
-
-```text
-Generate an image.
-
-SUBJECT
-A young adult, slender female gnome, very small with a large nose, bright curious eyes, and an animated expression, portrayed as a rogue, in dark, close-fitting clothing with hidden blades and pouches, half in shadow, with a sly, watchful look. A fantasy tabletop RPG character.
-
-APPEARANCE
-hair: blonde, eyes: amber, skin: fair, expression: mischievous.
-
-GEAR
-wearing leather armour, carrying a pair of daggers, accessories: hood, spectacles.
-
-SCENE
-Framing: full-body shot, the entire character visible from head to toe. Pose: crouched and alert. Setting: dungeon. Lighting: magical glow.
-
-STYLE
-Classic storybook illustration: delicate pen lines and gentle colour washes, like a fairy-tale picture book.
-
-REQUIREMENTS
-A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
-```
-
-## 10. Drakona Warrior
-
-- **File name:** `24-drakona-warrior`
-- **Model:** Seedream 5 Pro
-- **Settings:** Daggerheart · Digital concept art · Full body
-- **Builder link:** https://tavernportraits.com/?ruleset=Daggerheart&ancestry=Drakona&class=Warrior&gender=Male&age=Adult&build=Muscular&eyes=Gold&skin=Other&skin-other=copper-red&expression=Fierce&weapon=Glaive&armour=Scale+mail&accessories=Pauldron&framing=Full+body&setting=Mountain+pass&lighting=Dramatic+side+light&pose=Leaning+on+weapon&style=Digital+concept+art&target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29
-
-```text
-Generate an image.
-
-SUBJECT
-An adult, muscular male drakona, a wingless dragon in humanoid form, with thick scales and long, sharp teeth, portrayed as a warrior, in practical, battle-worn gear, with visible scars and a well-used weapon. A fantasy tabletop RPG character.
-
-APPEARANCE
-eyes: gold, scales: copper-red, expression: fierce.
-
-GEAR
-wearing scale mail, carrying a glaive, a long polearm topped with a single curved blade, accessories: pauldron.
-
-SCENE
-Framing: full-body shot, the entire character visible from head to toe. Pose: leaning on weapon. Setting: mountain pass. Lighting: dramatic side light.
+Framing: medium shot, framed from the waist up. Pose: casting a spell. Setting: desert ruins. Lighting: dramatic side light.
 
 STYLE
 Digital concept art.
 
-REQUIREMENTS
-A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
-```
-
-## 11. Firbolg Druid
-
-- **File name:** `25-firbolg-druid`
-- **Model:** Qwen Image Pro
-- **Settings:** Daggerheart · Watercolour · Full body
-- **Builder link:** https://tavernportraits.com/?ruleset=Daggerheart&ancestry=Firbolg&class=Druid&gender=Female&age=Elderly&build=Heavy&hair=White&eyes=Green&skin=Other&skin-other=grey-brown&expression=Serene&weapon=Staff&armour=Light+cloak&accessories=Amulet%2CSatchel&framing=Full+body&setting=Forest&lighting=Soft+natural+light&pose=Relaxed+stance&style=Watercolour&target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29
-
-```text
-Generate an image.
-
-SUBJECT
-An elderly, heavy female firbolg, a tall, muscular bovine humanoid covered in fur, with a broad nose, long drooping ears, and often horns, portrayed as a druid, dressed in natural materials like leaves, bark, and bone, with moss or vines woven into their gear. A fantasy tabletop RPG character.
-
-APPEARANCE
-hair: white, eyes: green, fur: grey-brown, expression: serene.
-
-GEAR
-wearing a light cloak, carrying a staff, accessories: amulet, satchel.
-
-SCENE
-Framing: full-body shot, the entire character visible from head to toe. Pose: relaxed stance. Setting: forest. Lighting: soft natural light.
-
-STYLE
-Watercolour.
+NOTES
+Tall portrait image, 2:3 aspect ratio.
 
 REQUIREMENTS
 A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
 ```
 
-## 12. Ribbet Bard
+## 4. Tiefling Bard
 
-- **File name:** `26-ribbet-bard`
-- **Model:** Nano Banana 2.1
-- **Settings:** Daggerheart · Storybook illustration · Full body
-- **Builder link:** https://tavernportraits.com/?ruleset=Daggerheart&ancestry=Ribbet&class=Bard&gender=Male&age=Young&build=Slender&eyes=Gold&skin=Green&expression=Cheerful&weapon=None+visible&armour=Leather&accessories=Scarf%2CFeathered+cap&framing=Full+body&setting=Swamp&lighting=Warm+firelight&pose=Relaxed+stance&style=Storybook+illustration&target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29
+- **File name:** `32-tiefling-bard`
+- **App:** Gemini
+- **Settings:** D&D 5e · Storybook illustration · Three-quarter
+- **Builder link:** https://tavernportraits.com/?ruleset=D%26D+5e&ancestry=Tiefling&class=Bard&gender=Male&age=Young&build=Lanky&hair=Black&eyes=Gold&skin=Other&skin-other=lavender&expression=Mischievous&weapon=Rapier&armour=Studded+leather&accessories=Cloak%2CFeathered+cap&framing=Three-quarter&setting=Tavern&lighting=Warm+firelight&pose=Relaxed+stance&style=Storybook+illustration&notes=Tall+portrait+image%2C+2%3A3+aspect+ratio.&target-model=Most+models
 
 ```text
 Generate an image.
 
 SUBJECT
-A young adult, slender male ribbet, a frog-like humanoid with protruding eyes set on the sides of the head, smooth, moist skin, and webbed hands and feet, portrayed as a bard, with a musical instrument close at hand, flamboyant layered clothing, and a confident, expressive bearing. A fantasy tabletop RPG character.
+A young adult, lanky male tiefling with curling horns, a long pointed tail, and solid-coloured eyes, portrayed as a bard, with a musical instrument close at hand, flamboyant layered clothing, and a confident, expressive bearing. A fantasy tabletop RPG character.
 
 APPEARANCE
-eyes: gold, skin: green, expression: cheerful.
+hair: black, eyes: gold, skin: lavender, expression: mischievous.
 
 GEAR
-wearing leather armour, no weapon, accessories: scarf, feathered cap.
+wearing studded leather armour, carrying a rapier, accessories: cloak, feathered cap.
 
 SCENE
-Framing: full-body shot, the entire character visible from head to toe. Pose: relaxed stance. Setting: swamp. Lighting: warm firelight.
+Framing: three-quarter shot, framed from the knees up. Pose: relaxed stance. Setting: tavern. Lighting: warm firelight.
 
 STYLE
 Classic storybook illustration: delicate pen lines and gentle colour washes, like a fairy-tale picture book.
 
+NOTES
+Tall portrait image, 2:3 aspect ratio.
+
 REQUIREMENTS
 A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
 ```
 
-## 13. Faun Witch
+## 5. Goliath Barbarian
 
-- **File name:** `27-faun-witch`
-- **Model:** WAN 2.7 Pro
-- **Settings:** Daggerheart · Dark fantasy painting · Three-quarter
-- **Builder link:** https://tavernportraits.com/?ruleset=Daggerheart&ancestry=Faun&class=Witch&gender=Female&age=Middle-aged&build=Lanky&hair=Black&eyes=Amber&skin=Tan&expression=Wary&weapon=None+visible&armour=Light+cloak&accessories=Hood%2CAmulet&framing=Three-quarter&setting=Forest&lighting=Moonlight&pose=Casting+a+spell&style=Dark+fantasy+painting&target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29
+- **File name:** `33-goliath-barbarian`
+- **App:** ChatGPT
+- **Settings:** D&D 5e · Dark fantasy painting · Full body
+- **Builder link:** https://tavernportraits.com/?ruleset=D%26D+5e&ancestry=Goliath&class=Barbarian&gender=Female&age=Adult&build=Muscular&hair=Shaved&eyes=Blue&skin=Grey&expression=Fierce&weapon=Greataxe&armour=Leather&accessories=Pauldron&framing=Full+body&setting=Castle+courtyard&lighting=Overcast+daylight&pose=Mid-action&style=Dark+fantasy+painting&notes=Tall+portrait+image%2C+2%3A3+aspect+ratio.&target-model=Most+models
 
 ```text
 Generate an image.
 
 SUBJECT
-A middle-aged, lanky female faun, a goat-like humanoid with curving horns, square pupils, a fur-covered goat-like lower body, and cloven hooves, portrayed as a witch, hung with charms, herbs, bones, and handmade talismans, with a small pet or a scrying stone close at hand and an air of old, mysterious magic. A fantasy tabletop RPG character.
+An adult, muscular female goliath, a humanoid of giant descent standing seven to eight feet tall, towering over the people and doorways around them, with skin marked by darker, stone-like patches, portrayed as a barbarian, draped in a heavy fur mantle, torso fully covered by their armour or clothing, with powerful arms, war paint, and a fierce, untamed look. A fantasy tabletop RPG character.
 
 APPEARANCE
-hair: black, eyes: amber, skin: tan, expression: wary.
+hair: shaved, eyes: blue, skin: grey, expression: fierce.
 
 GEAR
-wearing a light cloak, no weapon, accessories: hood, amulet.
+wearing leather armour, carrying a massive two-handed greataxe with a long haft and a broad, heavy blade, accessories: pauldron.
+
+SCENE
+Framing: full-body shot, the entire character visible from head to toe. Pose: mid-action. Setting: castle courtyard. Lighting: overcast daylight.
+
+STYLE
+Dark fantasy painting.
+
+NOTES
+Tall portrait image, 2:3 aspect ratio.
+
+REQUIREMENTS
+A single main character, clearly the focus of the image; other people may appear in the background, smaller, to show their size. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
+```
+
+## 6. Tabaxi Monk
+
+- **File name:** `34-tabaxi-monk`
+- **App:** Grok
+- **Settings:** D&D 5e · Ink and wash · Full body
+- **Builder link:** https://tavernportraits.com/?ruleset=D%26D+5e&ancestry=Tabaxi&class=Monk&gender=Female&age=Young&build=Athletic&hair=Black&eyes=Amber&skin=Spotted&expression=Serene&weapon=Staff&armour=Cloth+robes&accessories=Scarf&framing=Full+body&setting=Desert+ruins&lighting=Moonlight&pose=Mid-action&style=Ink+and+wash&notes=Tall+portrait+image%2C+2%3A3+aspect+ratio.&target-model=Most+models
+
+```text
+Generate an image.
+
+SUBJECT
+A young adult, athletic female tabaxi, a feline humanoid with the face of a wild cat such as a jaguar or leopard rather than a house cat, with fur patterned in spots or stripes, slit pupils, whiskers, pointed ears, retractable claws, and a long tail, portrayed as a monk, in simple, loose-fitting garments, with wrapped hands and a calm, centred posture. A fantasy tabletop RPG character.
+
+APPEARANCE
+hair: black, eyes: amber, fur: spotted, expression: serene.
+
+GEAR
+wearing cloth robes, carrying a staff, accessories: scarf.
+
+SCENE
+Framing: full-body shot, the entire character visible from head to toe. Pose: mid-action. Setting: desert ruins. Lighting: moonlight.
+
+STYLE
+Ink and wash.
+
+NOTES
+Tall portrait image, 2:3 aspect ratio.
+
+REQUIREMENTS
+A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
+```
+
+## 7. Gnome Wizard
+
+- **File name:** `35-gnome-wizard`
+- **App:** ChatGPT
+- **Settings:** D&D 5e · Watercolour · Waist up
+- **Builder link:** https://tavernportraits.com/?ruleset=D%26D+5e&ancestry=Gnome&class=Wizard&gender=Male&age=Elderly&build=Slender&hair=White&eyes=Blue&skin=Fair&expression=Cheerful&weapon=Staff&armour=Cloth+robes&accessories=Satchel%2CSpectacles&framing=Waist+up&setting=Forest&lighting=Magical+glow&pose=Casting+a+spell&style=Watercolour&notes=Tall+portrait+image%2C+2%3A3+aspect+ratio.&target-model=Most+models
+
+```text
+Generate an image.
+
+SUBJECT
+An elderly, slender male gnome, very small with a large nose, bright curious eyes, and an animated expression, portrayed as a wizard, with ink-stained fingers, a satchel of scrolls, and faint arcane sigils glowing in the air nearby. A fantasy tabletop RPG character.
+
+APPEARANCE
+hair: white, eyes: blue, skin: fair, expression: cheerful.
+
+GEAR
+wearing cloth robes, carrying a staff, accessories: satchel, spectacles.
+
+SCENE
+Framing: medium shot, framed from the waist up. Pose: casting a spell. Setting: forest. Lighting: magical glow.
+
+STYLE
+Watercolour.
+
+NOTES
+Tall portrait image, 2:3 aspect ratio.
+
+REQUIREMENTS
+A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
+```
+
+## 8. Infernis Sorcerer
+
+- **File name:** `36-infernis-sorcerer`
+- **App:** Gemini
+- **Settings:** Daggerheart · Anime-inspired · Portrait
+- **Builder link:** https://tavernportraits.com/?ruleset=Daggerheart&ancestry=Infernis&class=Sorcerer&gender=Female&age=Adult&build=Slender&hair=Black&eyes=Glowing&skin=Other&skin-other=dusky+violet&expression=Confident&weapon=None+visible&armour=Light+cloak&accessories=Circlet&framing=Portrait&setting=Ruined+city&lighting=Magical+glow&pose=Looking+over+shoulder&style=Anime-inspired&notes=Tall+portrait+image%2C+2%3A3+aspect+ratio.&target-model=Most+models
+
+```text
+Generate an image.
+
+SUBJECT
+An adult, slender female infernis, a demon-descended humanoid with horns, pointed ears, sharp canine teeth, long fingers with pointed nails, and sometimes a long, thin tail, portrayed as a sorcerer, with raw magic crackling around their hands and subtle signs of a magical bloodline in their features. A fantasy tabletop RPG character.
+
+APPEARANCE
+hair: black, eyes: glowing, skin: dusky violet, expression: confident.
+
+GEAR
+wearing a light cloak, no weapon, accessories: circlet.
+
+SCENE
+Framing: close-up portrait, head and shoulders. Pose: looking over shoulder. Setting: ruined city. Lighting: magical glow.
+
+STYLE
+Anime-inspired.
+
+NOTES
+Tall portrait image, 2:3 aspect ratio.
+
+REQUIREMENTS
+A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
+```
+
+## 9. Galapa Guardian
+
+- **File name:** `37-galapa-guardian`
+- **App:** Grok
+- **Settings:** Daggerheart · Painterly fantasy illustration · Full body
+- **Builder link:** https://tavernportraits.com/?ruleset=Daggerheart&ancestry=Galapa&class=Guardian&gender=Male&age=Elderly&build=Heavy&hair=Black&eyes=Brown&skin=Green&expression=Determined&weapon=Warhammer&armour=Plate&accessories=Gauntlets&framing=Full+body&setting=Swamp&lighting=Overcast+daylight&pose=Standing+heroically&style=Painterly+fantasy+illustration&notes=Tall+portrait+image%2C+2%3A3+aspect+ratio.&target-model=Most+models
+
+```text
+Generate an image.
+
+SUBJECT
+An elderly, heavy male galapa, a turtle-like humanoid with a large, domed shell and a slow, deliberate manner, portrayed as a guardian, braced behind a heavy shield, broad-shouldered and firmly planted, in battle-scarred armour. A fantasy tabletop RPG character.
+
+APPEARANCE
+eyes: brown, skin: green, expression: determined.
+
+GEAR
+wearing full plate armour, carrying a warhammer, accessories: gauntlets.
+
+SCENE
+Framing: full-body shot, the entire character visible from head to toe. Pose: standing heroically. Setting: swamp. Lighting: overcast daylight.
+
+STYLE
+Painterly fantasy illustration.
+
+NOTES
+Tall portrait image, 2:3 aspect ratio.
+
+REQUIREMENTS
+A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
+```
+
+## 10. Simiah Rogue
+
+- **File name:** `38-simiah-rogue`
+- **App:** ChatGPT
+- **Settings:** Daggerheart · Comic book · Full body
+- **Builder link:** https://tavernportraits.com/?ruleset=Daggerheart&ancestry=Simiah&class=Rogue&gender=Non-binary&age=Young&build=Lanky&hair=Brown&eyes=Amber&skin=Brown&expression=Mischievous&weapon=Dagger+pair&armour=Leather&accessories=Hood&framing=Full+body&setting=Ruined+city&lighting=Moonlight&pose=Crouched+and+alert&style=Comic+book&notes=Tall+portrait+image%2C+2%3A3+aspect+ratio.&target-model=Most+models
+
+```text
+Generate an image.
+
+SUBJECT
+A young adult, lanky non-binary simiah, a monkey- or ape-like humanoid with long limbs, dexterous prehensile feet, and sometimes a prehensile tail, portrayed as a rogue, in dark, close-fitting clothing with hidden blades and pouches, half in shadow, with a sly, watchful look. A fantasy tabletop RPG character.
+
+APPEARANCE
+hair: brown, eyes: amber, skin: brown, expression: mischievous.
+
+GEAR
+wearing leather armour, carrying a pair of daggers, accessories: hood.
+
+SCENE
+Framing: full-body shot, the entire character visible from head to toe. Pose: crouched and alert. Setting: ruined city. Lighting: moonlight.
+
+STYLE
+Comic book art: bold ink outlines, flat colours, and dramatic shading.
+
+NOTES
+Tall portrait image, 2:3 aspect ratio.
+
+REQUIREMENTS
+A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
+```
+
+## 11. Fungril Druid
+
+- **File name:** `39-fungril-druid`
+- **App:** Gemini
+- **Settings:** Daggerheart · Stained glass · Three-quarter
+- **Builder link:** https://tavernportraits.com/?ruleset=Daggerheart&ancestry=Fungril&class=Druid&gender=Female&age=Ageless&build=Slender&hair=Black&eyes=Glowing&skin=Pale&expression=Serene&weapon=Staff&armour=Cloth+robes&accessories=Amulet&framing=Three-quarter&setting=Forest&lighting=Moonlight&pose=Casting+a+spell&style=Stained+glass&notes=Tall+portrait+image%2C+2%3A3+aspect+ratio.&target-model=Most+models
+
+```text
+Generate an image.
+
+SUBJECT
+An ageless, slender female mushroom-folk humanoid with a cap of fungus instead of hair and spore-dusted skin, portrayed as a druid, dressed in natural materials like leaves, bark, and bone, with moss or vines woven into their gear. A fantasy tabletop RPG character.
+
+APPEARANCE
+eyes: glowing, skin: pale, expression: serene.
+
+GEAR
+wearing cloth robes, carrying a staff, accessories: amulet.
 
 SCENE
 Framing: three-quarter shot, framed from the knees up. Pose: casting a spell. Setting: forest. Lighting: moonlight.
 
 STYLE
-Dark fantasy painting.
+A stained glass window design, with bold lead lines and luminous jewel-toned glass.
+
+NOTES
+Tall portrait image, 2:3 aspect ratio.
 
 REQUIREMENTS
 A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
 ```
 
-## 14. Goblin Alchemist
+## 12. Human Seraph
 
-- **File name:** `28-goblin-alchemist`
-- **Model:** Qwen Image Pro
-- **Settings:** Pathfinder 2e · Painterly fantasy illustration · Full body
-- **Builder link:** https://tavernportraits.com/?ruleset=Pathfinder+2e&ancestry=Goblin&class=Alchemist&gender=Male&age=Young&build=Slender&hair=Bald&eyes=Red&skin=Green&expression=Mischievous&weapon=None+visible&armour=Leather&accessories=Satchel%2CSpectacles&framing=Full+body&setting=Dungeon&lighting=Warm+firelight&pose=Mid-action&style=Painterly+fantasy+illustration&target-model=Most+models+%28GPT+Image%2C+Seedream%2C+etc.%29
+- **File name:** `40-human-seraph`
+- **App:** Grok
+- **Settings:** Daggerheart · Painterly fantasy illustration · Full body
+- **Builder link:** https://tavernportraits.com/?ruleset=Daggerheart&ancestry=Human&class=Seraph&gender=Female&age=Adult&build=Athletic&hair=Blonde&eyes=Gold&skin=Tan&expression=Confident&weapon=Glaive&armour=Half+plate&accessories=Tabard&framing=Full+body&setting=Mountain+pass&lighting=Dramatic+side+light&pose=Leaning+on+weapon&style=Painterly+fantasy+illustration&notes=Tall+portrait+image%2C+2%3A3+aspect+ratio.&target-model=Most+models
 
 ```text
 Generate an image.
 
 SUBJECT
-A young adult, slender male goblin, a small, quick-witted humanoid with large ears and sharp features, portrayed as an alchemist, with bandoliers of glass vials, goggles, stained gloves, and a bubbling flask in hand. A fantasy tabletop RPG character.
+An adult, athletic female human, portrayed as a seraph, in gleaming armour marked with holy symbols, surrounded by a faint radiant light. A fantasy tabletop RPG character.
 
 APPEARANCE
-hair: bald, eyes: red, skin: green, expression: mischievous.
+hair: blonde, eyes: gold, skin: tan, expression: confident.
 
 GEAR
-wearing leather armour, no weapon, accessories: satchel, spectacles.
+wearing half-plate armour, carrying a glaive, a long polearm topped with a single curved blade, accessories: tabard.
 
 SCENE
-Framing: full-body shot, the entire character visible from head to toe. Pose: mid-action. Setting: dungeon. Lighting: warm firelight.
+Framing: full-body shot, the entire character visible from head to toe. Pose: leaning on weapon. Setting: mountain pass. Lighting: dramatic side light.
 
 STYLE
 Painterly fantasy illustration.
+
+NOTES
+Tall portrait image, 2:3 aspect ratio.
+
+REQUIREMENTS
+A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
+```
+
+## 13. Human Champion
+
+- **File name:** `41-human-champion`
+- **App:** ChatGPT
+- **Settings:** Pathfinder 2e · Photorealistic · Three-quarter
+- **Builder link:** https://tavernportraits.com/?ruleset=Pathfinder+2e&ancestry=Human&class=Champion&gender=Male&age=Adult&build=Muscular&hair=Black&eyes=Brown&skin=Brown&expression=Grim&weapon=Longsword&armour=Plate&accessories=Cloak&framing=Three-quarter&setting=Dungeon&lighting=Warm+firelight&pose=Standing+heroically&style=Photorealistic&notes=Tall+portrait+image%2C+2%3A3+aspect+ratio.&target-model=Most+models
+
+```text
+Generate an image.
+
+SUBJECT
+An adult, muscular male human, portrayed as a champion, in shining armour bearing a deity's emblem, with a shield raised protectively. A fantasy tabletop RPG character.
+
+APPEARANCE
+hair: black, eyes: brown, skin: brown, expression: grim.
+
+GEAR
+wearing full plate armour, carrying a longsword, accessories: cloak.
+
+SCENE
+Framing: three-quarter shot, framed from the knees up. Pose: standing heroically. Setting: dungeon. Lighting: warm firelight.
+
+STYLE
+Photorealistic, like a still from a high-budget fantasy film: real skin and material textures, practical costume and props, and a shallow depth of field.
+
+NOTES
+Tall portrait image, 2:3 aspect ratio.
+
+REQUIREMENTS
+A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
+```
+
+## 14. Halfling Monk
+
+- **File name:** `42-halfling-monk`
+- **App:** Gemini
+- **Settings:** Pathfinder 2e · Pixel art · Full body
+- **Builder link:** https://tavernportraits.com/?ruleset=Pathfinder+2e&ancestry=Halfling&class=Monk&gender=Male&age=Young&build=Athletic&hair=Red&eyes=Green&skin=Olive&expression=Cheerful&weapon=None+visible&armour=Cloth+robes&accessories=Scarf&framing=Full+body&setting=Mountain+pass&lighting=Soft+natural+light&pose=Mid-action&style=Pixel+art&notes=Tall+portrait+image%2C+2%3A3+aspect+ratio.&target-model=Most+models
+
+```text
+Generate an image.
+
+SUBJECT
+A young adult, athletic male halfling, small and nimble, about half the height of a human, with bare, sturdy feet, portrayed as a monk, in simple, loose-fitting garments, with wrapped hands and a calm, centred posture. A fantasy tabletop RPG character.
+
+APPEARANCE
+hair: red, eyes: green, skin: olive, expression: cheerful.
+
+GEAR
+wearing cloth robes, no weapon, accessories: scarf.
+
+SCENE
+Framing: full-body shot, the entire character visible from head to toe. Pose: mid-action. Setting: mountain pass. Lighting: soft natural light.
+
+STYLE
+Pixel art in a detailed retro game style, with a limited colour palette and crisp, visible pixels.
+
+NOTES
+Tall portrait image, 2:3 aspect ratio.
 
 REQUIREMENTS
 A single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.
