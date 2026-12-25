@@ -161,13 +161,18 @@ def build_comparisons(comps, by_slug):
         related = ""
         rel = by_slug.get(cmp.get("related", ""))
         if rel:
+            if rel["settings"]["style"] == cmp["settings"]["style"]:
+                rel_text = (f'Same character on an image model: the same settings, without the 2:3 note, '
+                            f'made with {e(made_with(rel))} on {e(source(rel))}.')
+            else:
+                rel_text = (f'Same character, different style: the same settings with the art style switched to '
+                            f'{e(rel["settings"]["style"])}, made with {e(rel["model"])}.')
             related = (
                 f'    <a class="panel related" href="/gallery/{e(rel["page"])}/">\n'
                 f'      <img src="/gallery/img/{e(rel["slug"])}-600.webp" width="{rel["thumb"][0]}" height="{rel["thumb"][1]}" '
                 f'alt="{e(rel["alt"])}" loading="lazy">\n'
                 f'      <span><span class="card-title">{e(rel["title"])}</span>\n'
-                f'      <span class="related-text">Same character, different style: the same settings with the art style switched to '
-                f'{e(rel["settings"]["style"])}, made with {e(rel["model"])}.</span></span>\n'
+                f'      <span class="related-text">{rel_text}</span></span>\n'
                 f'    </a>')
         models = ", ".join(en["model"] for en in cmp["entries"])
         values = {

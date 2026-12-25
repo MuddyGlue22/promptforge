@@ -105,5 +105,59 @@
     "alt": "AI-generated image of a painted tabletop miniature of a bald dwarf warrior with a braided beard, bronze plate armour and a red tabard, holding a two-handed greataxe across his body on a round base among ruined wall terrain with small fires"
    }
   ]
+ },
+ {
+  "slug": "lizardfolk-ranger",
+  "title": "Lizardfolk Ranger",
+  "description": "One lizardfolk ranger prompt pasted into Gemini, ChatGPT and Grok. ChatGPT's is our pick, though its free tier allows far fewer images. Three first tries, with the exact prompt.",
+  "settings": {
+   "ruleset": "Pathfinder 2e",
+   "ancestry": "Lizardfolk",
+   "class": "Ranger",
+   "gender": "Female",
+   "age": "Adult",
+   "build": "Athletic",
+   "eyes": "Gold",
+   "skin": "Green",
+   "expression": "Wary",
+   "weapon": "Longbow",
+   "armour": "Studded leather",
+   "accessories": [
+    "Hood"
+   ],
+   "framing": "Full body",
+   "setting": "Swamp",
+   "lighting": "Overcast daylight",
+   "pose": "Crouched and alert",
+   "style": "Painterly fantasy illustration",
+   "notes": "Tall portrait image, 2:3 aspect ratio.",
+   "target-model": "Most models"
+  },
+  "prompt": "Generate an image.\n\nSUBJECT\nAn adult, athletic female lizardfolk, a reptilian humanoid with a long snout, sharp teeth, and a thick tail, portrayed as a ranger, in weathered, earth-toned travel layers, with a quiver, a hunting knife, and road-worn boots. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: gold, scales: green, expression: wary.\n\nGEAR\nwearing studded leather armour, carrying a longbow, accessories: hood.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: crouched and alert. Setting: swamp. Lighting: overcast daylight.\n\nSTYLE\nPainterly fantasy illustration.\n\nNOTES\nTall portrait image, 2:3 aspect ratio.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
+  "related": "10-lizardfolk-ranger",
+  "intro": "The chat apps you may already have open can all make images now. This is one prompt from the builder, pasted unchanged into a new chat in each app on 25 December 2026, and the first image each one gave back. All three knew what a lizardfolk is: snout, scales and tail, with no human face. The prompt asks for a tall 2:3 image in its notes, because chat apps have no shape setting. Our pick is ChatGPT's: the best painting of the three, the most convincing ranger, and the only one whose feet came out right. The catch is that OpenAI lets you make far fewer images for free than Google or xAI, so you get fewer tries.",
+  "entries": [
+   {
+    "key": "gemini",
+    "model": "Nano Banana 3",
+    "source": "the Gemini app",
+    "note": "The most classic fantasy-book look: a long crocodile snout with an open, toothy mouth, and a low crouch with one clawed hand near the mud. The studded leather is heavy with rivets and buckles, and the bow is held strung and ready. The feet are the weak spot: they don't match. Her front foot is a boot with bare clawed toes poking out of the bottom, and her back foot is a boot with claws on the front.",
+    "alt": "AI-generated painterly illustration of a green-scaled lizardfolk ranger in a hood and studded leather armour, crouching low in a misty swamp with an open toothy snout, a strung bow in one hand and a quiver on her back"
+   },
+   {
+    "key": "chatgpt",
+    "model": "ChatGPT",
+    "source": "ChatGPT",
+    "note": "The softest and most painterly of the three, in muted swamp greens. She sits half-crouched on a mossy log, watching something off to the side, with a very long bow held low and her tail curled round behind her. She is the only one with proper boots, and the only one whose feet look right.",
+    "alt": "AI-generated painterly illustration of a hooded green lizardfolk ranger in leather armour and a ragged cloak, half-crouched on a mossy log in a grey swamp, glancing sideways with a long bow held low and her tail curled behind her"
+   },
+   {
+    "key": "grok",
+    "model": "Grok",
+    "source": "Grok",
+    "note": "The most lifelike texture, with fine scales, small spines behind the head and mud everywhere. She stands hunched rather than crouched, with a wide toothy grin that reads more fierce than wary. The feet are the weakest of the three: the road-worn boots the prompt asks for are missing, and below leg wrappings that stop at the ankle she has huge bare clawed feet, like a T. rex's.",
+    "alt": "AI-generated illustration of a hooded lizardfolk ranger with fine green scales and a toothy grin, standing hunched in swamp mud on huge bare clawed feet like a T. rex's, legs wrapped in leather strips, holding a bow at her side"
+   }
+  ]
  }
 ]

@@ -39,4 +39,11 @@ Earlier runs of the gallery, kept for a future write-up on how the builder and t
 - 11 new characters (18–28) chosen to match search queries, plus remakes of Faerie Sorcerer, Tiefling Warlock and Dwarf Cleric after the 21 December builder fixes. Same model per remake as before; paid credits.
 - Every image came out at 3:4 rather than 2:3: Seedream 1776x2368 JPEG, Nano Banana 1792x2400 PNG, Qwen and WAN 1773x2364 PNG. Matched to the sheet by download order and size.
 - The Half-Orc Barbarian (WAN, comic book) came out bare-chested despite "torso fully covered"; kept with a note.
-- Sources are in `gallery/run5/` (not tracked) and live in `gallery/images/`; the sheet is `gallery/prompts.md`.
+- Sources are in `gallery/run5/` (not tracked) and live in `gallery/images/`. `run5-openmov/` holds the run-5 sheet and the live data before run 6.
+
+## Run 6: chat apps (24 December 2026)
+
+- 14 new characters (29–42) made in the image tools of the chat apps themselves: five in the Gemini app (which showed Nano Banana 3), five in ChatGPT and four in Grok. Only Gemini displayed a model name, so the others are credited to the app. Every image was a first try.
+- Chat apps have no aspect ratio setting, so each prompt asked for a tall 2:3 image in its Extra notes line. Gemini and Grok returned 832x1248 JPEGs, ChatGPT 1024x1536 PNGs.
+- Google's terms were saved as PDFs in `gallery/run6/terms/` (not tracked). OpenAI and xAI block automated saving, and the chat apps' own "terms PDFs" were summaries, not the terms.
+- Sources are in `gallery/run6/` (not tracked) and live in `gallery/images/`. `run6-chat-apps/` holds the run-6 sheet and the live data at the end of the run (commit `6cea9c5`).
