@@ -188,13 +188,13 @@
    "target-model": "Most models"
   },
   "prompt": "Generate an image.\n\nSUBJECT\nAn adult, athletic female lizardfolk, a reptilian humanoid with a long snout, sharp teeth, and a thick tail, portrayed as a ranger, in weathered, earth-toned travel layers, with a quiver, a hunting knife, and road-worn boots. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: gold, scales: green, expression: wary.\n\nGEAR\nwearing studded leather armour, carrying a longbow, accessories: hood.\n\nSCENE\nFraming: full-body shot, the entire figure visible from head to toe, standing on its round base. Pose: crouched and alert. Setting: swamp. Lighting: overcast daylight.\n\nSTYLE\nA hand-painted tabletop miniature figure on a round base, photographed close up, with fine brushwork, crisp highlights, and the setting shown as a small painted diorama.\n\nNOTES\nTall portrait image, 2:3 aspect ratio.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
-  "intro": "The same lizardfolk ranger as the chat app comparison, with the art style switched to Painted miniature, which always asks for a full-body figure on its round base. One prompt, pasted unchanged into a new chat in each app on 25 December 2026, and the first image each one gave back. All three made something that could pass for a photo of a real painted mini. The bow and the feet are where they differ: only Grok's has both right.",
+  "intro": "The same lizardfolk ranger as the chat app comparison, with the art style switched to Painted miniature, which always asks for a full-body figure on its round base. One prompt, pasted unchanged into a new chat in each app on 25 December 2026, and the first image each one gave back. All three made something that could pass for a photo of a real painted mini. The bow and the feet are where they differ: only Grok's has a bow held properly and boots on both feet.",
   "entries": [
    {
     "key": "gemini",
     "model": "Nano Banana 3",
     "source": "the Gemini app",
-    "note": "A busy little diorama: a puddle, a fallen log and bulrushes on the base, with a real-looking swamp behind. She holds a short recurve bow across her body by the grip, with the string running tip to tip. The feet are odd again: her boots stop at the ankle, with bare clawed feet below, like boots with the feet cut off.",
+    "note": "A busy little diorama: a puddle, a fallen log and bulrushes on the base, with a real-looking swamp behind. The short recurve bow has a proper string, but that's not how you hold a bow: she grips it near one end instead of in the middle, and carries it flat at hip height like a stick. The feet are odd again: her boots stop at the ankle, with bare clawed feet below, like boots with the feet cut off.",
     "alt": "AI-generated image of a painted tabletop miniature of a hooded green lizardfolk ranger in studded leather, holding a short bow across her body, on a round base with a puddle and a log, bare clawed feet below ankle-high boots"
    },
    {
