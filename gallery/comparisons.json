@@ -109,7 +109,7 @@
  {
   "slug": "lizardfolk-ranger",
   "title": "Lizardfolk Ranger",
-  "description": "One lizardfolk ranger prompt pasted into Gemini, ChatGPT and Grok. ChatGPT's is our pick, though its free tier allows far fewer images. Three first tries, with the exact prompt.",
+  "description": "One lizardfolk ranger prompt pasted into Gemini, ChatGPT and Grok. ChatGPT's looks best at first glance, but its bow couldn't shoot. Three first tries, with the exact prompt.",
   "settings": {
    "ruleset": "Pathfinder 2e",
    "ancestry": "Lizardfolk",
@@ -135,7 +135,7 @@
   },
   "prompt": "Generate an image.\n\nSUBJECT\nAn adult, athletic female lizardfolk, a reptilian humanoid with a long snout, sharp teeth, and a thick tail, portrayed as a ranger, in weathered, earth-toned travel layers, with a quiver, a hunting knife, and road-worn boots. A fantasy tabletop RPG character.\n\nAPPEARANCE\neyes: gold, scales: green, expression: wary.\n\nGEAR\nwearing studded leather armour, carrying a longbow, accessories: hood.\n\nSCENE\nFraming: full-body shot, the entire character visible from head to toe. Pose: crouched and alert. Setting: swamp. Lighting: overcast daylight.\n\nSTYLE\nPainterly fantasy illustration.\n\nNOTES\nTall portrait image, 2:3 aspect ratio.\n\nREQUIREMENTS\nA single character, clearly the focus of the image. Correct anatomy with natural hands. No text, lettering, logos, brand marks, captions, watermarks, signatures, or borders.",
   "related": "10-lizardfolk-ranger",
-  "intro": "The chat apps you may already have open can all make images now. This is one prompt from the builder, pasted unchanged into a new chat in each app on 25 December 2026, and the first image each one gave back. All three knew what a lizardfolk is: snout, scales and tail, with no human face. The prompt asks for a tall 2:3 image in its notes, because chat apps have no shape setting. Our pick is ChatGPT's: the best painting of the three, the most convincing ranger, and the only one whose feet came out right. The catch is that OpenAI lets you make far fewer images for free than Google or xAI, so you get fewer tries.",
+  "intro": "The chat apps you may already have open can all make images now. This is one prompt from the builder, pasted unchanged into a new chat in each app on 25 December 2026, and the first image each one gave back. All three knew what a lizardfolk is: snout, scales and tail, with no human face. The prompt asks for a tall 2:3 image in its notes, because chat apps have no shape setting. At first glance ChatGPT's is the winner: the most painterly of the three, and the only one with feet that look right. Look closer and it's probably the worst, because her bow couldn't shoot. Gemini and Grok both got the feet wrong, but their bows work. OpenAI also lets you make far fewer images for free than Google or xAI, so you get fewer tries.",
   "entries": [
    {
     "key": "gemini",
@@ -148,7 +148,7 @@
     "key": "chatgpt",
     "model": "ChatGPT",
     "source": "ChatGPT",
-    "note": "The softest and most painterly of the three, in muted swamp greens. She sits half-crouched on a mossy log, watching something off to the side, with a very long bow held low and her tail curled round behind her. She is the only one with proper boots, and the only one whose feet look right.",
+    "note": "The most painterly of the three, in muted swamp greens, but probably the least realistic. She sits half-crouched on a mossy log, watching something off to the side, with a very long bow held low and her tail curled round behind her. She is the only one with proper boots, and the only one whose feet look right. Look closely at the bow, though, because it doesn't work. The string curves and sags instead of running straight and taut from tip to tip. Her left hand sits between the bow and the string, where no archer would hold it, and her right hand looks as if it should be holding the string but isn't touching it.",
     "alt": "AI-generated painterly illustration of a hooded green lizardfolk ranger in leather armour and a ragged cloak, half-crouched on a mossy log in a grey swamp, glancing sideways with a long bow held low and her tail curled behind her"
    },
    {
