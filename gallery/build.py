@@ -73,8 +73,10 @@ def trait(s, key):
 
 
 def settings_rows(s):
-    rows = [("Ruleset", s["ruleset"]), ("Ancestry", s["ancestry"]), ("Class", s["class"]),
-            ("Gender", s["gender"]), ("Age", s["age"]), ("Build", s["build"])]
+    rows = [("Ruleset", s["ruleset"]), ("Ancestry", s["ancestry"]), ("Class", s["class"])]
+    if s.get("community"):
+        rows.append(("Community", s["community"]))
+    rows += [("Gender", s["gender"]), ("Age", s["age"]), ("Build", s["build"])]
     if s.get("hair"):
         rows.append(("Hair", trait(s, "hair")))
     rows += [("Eyes", trait(s, "eyes")), (SURFACE.get(s["ancestry"], "Skin"), trait(s, "skin")),

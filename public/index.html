@@ -67,6 +67,10 @@
             <span class="field-hint" id="class-other-hint" hidden></span>
           </label>
 
+          <label id="community-field">Community
+            <select id="community"></select>
+          </label>
+
           <label>Gender
             <select id="gender"></select>
           </label>
@@ -312,6 +316,12 @@ const DATA = {
     ]
   },
 
+  // Daggerheart only: where the character grew up. The first item adds nothing.
+  communities: [
+    "Not set", "Highborne", "Loreborne", "Orderborne", "Ridgeborne", "Seaborne",
+    "Slyborne", "Underborne", "Wanderborne", "Wildborne"
+  ],
+
   genders: ["Male", "Female", "Non-binary", "Androgynous"],
   ages: ["Young", "Adult", "Middle-aged", "Elderly", "Ageless"],
   builds: ["Slender", "Athletic", "Stocky", "Heavy", "Lanky", "Muscular"],
@@ -442,6 +452,35 @@ const CLASS_DETAILS = {
   "Alchemist": "with bandoliers of glass vials, goggles, stained gloves, and a bubbling flask in hand",
   "Champion": "in shining armour bearing a deity's emblem, with a shield raised protectively"
 };
+
+// What growing up in each community adds to how a character looks: clothing,
+// gear and keepsakes only, so it sits with any armour, expression or pose.
+const COMMUNITY_RULESET = "Daggerheart";
+const COMMUNITY_DETAILS = {
+  "Highborne": "raised among the wealthy elite, with costly, finely made clothing and gear, fine jewellery, and immaculate grooming",
+  "Loreborne": "raised in a scholarly community, with tidy, studious dress and a book or scroll case close at hand",
+  "Orderborne": "raised in a disciplined order, with neat, orderly gear marked with the insignia of their order, every strap and buckle in its place",
+  "Ridgeborne": "raised in the mountains, with heavy wool layers, a coil of climbing rope, sturdy boots, and wind-weathered features",
+  "Seaborne": "raised by the sea, with salt-worn clothes, a sailor's knotted cord or a spyglass, and trinkets of shell and coral",
+  "Slyborne": "raised among thieves and swindlers, in plain, forgettable clothes with hidden pockets, a set of lockpicks, and a few trinkets of doubtful origin",
+  "Underborne": "raised underground, in dark, hard-wearing clothes, with a small lantern or a charm of glowing fungus hanging from their gear",
+  "Wanderborne": "raised on the road by travelling folk, in patched layers gathered from many places, with a well-worn pack and keepsakes from distant lands",
+  "Wildborne": "raised deep in the wild forest, with touches of hide and woven leaves on their clothing, and ornaments of feather, bone, and carved wood"
+};
+
+// The community sentence for the prompt, or "" when there is none.
+function communityText() {
+  if ($("ruleset").value !== COMMUNITY_RULESET) return "";
+  const details = COMMUNITY_DETAILS[$("community").value];
+  return details ? details.charAt(0).toUpperCase() + details.slice(1) + ". " : "";
+}
+
+// Community is a Daggerheart idea, so the field only shows for that ruleset.
+function updateCommunityField() {
+  const off = $("ruleset").value !== COMMUNITY_RULESET;
+  $("community").disabled = off;
+  $("community-field").hidden = off;
+}
 
 // Choices under Armour that are not armour at all.
 const NOT_ARMOUR = ["Cloth robes", "Light cloak", "Ceremonial vestments", "None"];
@@ -696,6 +735,7 @@ function refreshAncestries() {
   toggleOther("ancestry", "ancestry-other");
   toggleOther("class", "class-other");
   updateAncestryFields();
+  updateCommunityField();
   return dropped;
 }
 
@@ -781,6 +821,7 @@ function buildPrompt() {
   sections.push(
     "SUBJECT\n" +
     subject.charAt(0).toUpperCase() + subject.slice(1) + " " +
+    communityText() +
     "A fantasy tabletop RPG character."
   );
 
@@ -946,6 +987,7 @@ function randomize(keepCharacter) {
     refreshAncestries();
     $("ancestry").value = pick(DATA.ancestries[$("ruleset").value].filter(a => a !== "Other"));
     $("class").value = pick(DATA.classes[$("ruleset").value].filter(c => c !== "Other"));
+    $("community").value = $("ruleset").value === COMMUNITY_RULESET ? pick(DATA.communities.slice(1)) : DATA.communities[0];
     $("gender").value = pick(DATA.genders);
     $("age").value = pick(DATA.ages);
     $("build").value = pick(DATA.builds);
@@ -1132,7 +1174,7 @@ function characterParams() {
     if (el.id.endsWith("-other") && $(el.id.slice(0, -6)).value !== "Other") return;
     const always = ["ruleset", "ancestry", "class"].includes(el.id);
     if (el.tagName === "SELECT" && !always && el.selectedIndex === 0) return;
-    if (el.tagName === "SELECT" && el.disabled && el.id === "hair") return;
+    if (el.tagName === "SELECT" && el.disabled && ["hair", "community"].includes(el.id)) return;
     params.set(el.id, value);
   });
   const accessories = [...document.querySelectorAll("#accessories input:checked")].map(cb => cb.value);
@@ -1211,6 +1253,8 @@ function shareCharacter(btn) {
 function init() {
   fillSelect($("ruleset"), DATA.rulesets);
   refreshAncestries();
+  fillSelect($("community"), DATA.communities);
+  updateCommunityField();
   fillSelect($("gender"), DATA.genders);
   fillSelect($("age"), DATA.ages);
   fillSelect($("build"), DATA.builds);
