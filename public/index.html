@@ -722,31 +722,34 @@ function updateBuildHint() {
 }
 
 // Refill ancestry and class for the ruleset, keeping the current choices where the
-// new ruleset has them. Returns the names that had to be dropped.
+// new ruleset has them (used when a link or undo sets the ruleset).
+let shownRuleset = "";
 function refreshAncestries() {
   const ruleset = $("ruleset").value;
-  const dropped = [];
+  shownRuleset = ruleset;
   [["ancestry", DATA.ancestries[ruleset]], ["class", DATA.classes[ruleset]]].forEach(([id, items]) => {
     const previous = $(id).value;
     fillSelect($(id), items);
     if (previous && items.includes(previous)) $(id).value = previous;
-    else if (previous && previous !== "Other") dropped.push(previous);
   });
   toggleOther("ancestry", "ancestry-other");
   toggleOther("class", "class-other");
   updateAncestryFields();
   updateCommunityField();
-  return dropped;
 }
 
+// Choosing another ruleset rolls a new random character in it, as Randomize does,
+// with Undo to get the previous character back.
 function onRulesetChange() {
-  const before = { ancestry: $("ancestry").value, class: $("class").value };
-  const dropped = refreshAncestries();
-  if (dropped.length) {
-    const now = ["ancestry", "class"].filter(id => before[id] !== $(id).value)
-      .map(id => `${id === "ancestry" ? "Ancestry" : "Class"} is now ${$(id).value}`);
-    setStatus("form-status", `${dropped.join(" and ")} ${dropped.length > 1 ? "aren't" : "isn't"} in ${$("ruleset").value}, so ${now.join(" and ")}.`);
-  }
+  // The select already shows the new ruleset; put the old one back for a moment so
+  // Undo saves the character as it was.
+  const chosen = $("ruleset").value;
+  $("ruleset").value = shownRuleset;
+  withUndo(() => {
+    $("ruleset").value = chosen;
+    refreshAncestries();
+    randomize(false);
+  }, () => "Switching rulesets randomized the whole character." + keptNote(), $("ruleset"));
 }
 
 function stripArticle(text) {
@@ -1108,13 +1111,23 @@ function flash(btn, message) {
 function setStatus(id, message, action, keep) {
   const el = $(id);
   clearTimeout(el._reset);
-  el.textContent = message;
-  if (action) {
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.textContent = action.label;
-    btn.addEventListener("click", action.run);
-    el.append(" ", btn);
+  const fill = () => {
+    el.textContent = message;
+    if (action) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.textContent = action.label;
+      btn.addEventListener("click", action.run);
+      el.append(" ", btn);
+    }
+  };
+  // Screen readers skip a status that reads the same as the last one, so pressing
+  // Randomize again would say nothing. Empty it first so the repeat is announced.
+  if (action && message && el.textContent.startsWith(message)) {
+    el.textContent = "";
+    el._reset = setTimeout(fill, 100);
+  } else {
+    fill();
   }
   if (message && !action && !keep) el._reset = setTimeout(() => { el.textContent = ""; }, 8000);
 }
@@ -1301,9 +1314,9 @@ function init() {
   document.querySelectorAll("#accessories input").forEach(cb => cb.addEventListener("change", buildPrompt));
 
   $("randomize").addEventListener("click", () =>
-    withUndo(() => randomize(false), () => `New random ${$("ruleset").value} character.` + keptNote(), $("randomize")));
+    withUndo(() => randomize(false), () => "New random character." + keptNote(), $("randomize")));
   $("randomize-rest").addEventListener("click", () =>
-    withUndo(() => randomize(true), () => "New looks, gear and scene. Kept your Character choices." + keptNote(), $("randomize-rest")));
+    withUndo(() => randomize(true), () => "New looks, gear and scene." + keptNote(), $("randomize-rest")));
   $("clear").addEventListener("click", () =>
     withUndo(startOver, "Started over with the Katari Rogue from the gallery.", $("clear")));
   $("copy").addEventListener("click", () => copyPrompt($("copy")));
