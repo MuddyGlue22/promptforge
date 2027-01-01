@@ -41,143 +41,164 @@
   <div class="layout">
     <div class="panel" id="form-panel">
       <div class="toolbar">
-        <button type="button" id="randomize">Randomize</button>
-        <button type="button" id="randomize-rest" aria-describedby="randomize-rest-hint">Randomize the rest</button>
+        <button type="button" id="randomize">Randomize all</button>
         <button type="button" id="clear">Start over</button>
-        <span class="visually-hidden" id="randomize-rest-hint">Keeps your Character choices and randomizes looks, gear and scene.</span>
         <p class="status" id="form-status" role="status" aria-live="polite"></p>
       </div>
 
-      <section class="form-section" data-section="character" aria-labelledby="h-character">
-        <h2 class="section-title" id="h-character">Character</h2>
-        <div class="section-body">
-          <label>Ruleset
-            <select id="ruleset"></select>
-          </label>
+      <div class="section-frame" data-frame="section">
+        <button type="button" class="section-random" data-randomize="character" aria-label="Randomize character">Randomize</button>
+        <section class="form-section" data-section="character" aria-labelledby="h-character">
+          <h2 class="section-title" id="h-character">Character</h2>
+          <p class="status section-status" id="status-character" role="status" aria-live="polite"></p>
+          <div class="section-body">
+            <label>Ruleset
+              <select id="ruleset"></select>
+            </label>
 
-          <label>Ancestry
-            <select id="ancestry"></select>
-            <input type="text" id="ancestry-other" class="other-input" placeholder="Describe the ancestry" aria-label="Custom ancestry" aria-describedby="ancestry-other-hint">
-            <span class="field-hint" id="ancestry-other-hint" hidden></span>
-          </label>
+            <label>Ancestry
+              <select id="ancestry"></select>
+              <input type="text" id="ancestry-other" class="other-input" placeholder="Describe the ancestry" aria-label="Custom ancestry" aria-describedby="ancestry-other-hint">
+              <span class="field-hint" id="ancestry-other-hint" hidden></span>
+            </label>
 
-          <label>Class
-            <select id="class"></select>
-            <input type="text" id="class-other" class="other-input" placeholder="Describe the class" aria-label="Custom class" aria-describedby="class-other-hint">
-            <span class="field-hint" id="class-other-hint" hidden></span>
-          </label>
+            <label>Class
+              <select id="class"></select>
+              <input type="text" id="class-other" class="other-input" placeholder="Describe the class" aria-label="Custom class" aria-describedby="class-other-hint">
+              <span class="field-hint" id="class-other-hint" hidden></span>
+            </label>
 
-          <label id="community-field">Community
-            <select id="community"></select>
-          </label>
+            <label id="community-field">Community
+              <select id="community"></select>
+            </label>
 
-          <label>Gender
-            <select id="gender"></select>
-          </label>
+            <label>Gender
+              <select id="gender"></select>
+            </label>
 
-          <label>Age
-            <select id="age"></select>
-          </label>
+            <label>Age
+              <select id="age"></select>
+            </label>
 
-          <label>Build
-            <select id="build" aria-describedby="build-hint"></select>
-            <span class="field-hint" id="build-hint" hidden></span>
-          </label>
-        </div>
-      </section>
-
-      <details class="form-section" data-section="appearance">
-        <summary><h2 class="section-title">Appearance</h2><span class="section-summary" id="sum-appearance"></span></summary>
-        <div class="section-body">
-          <label id="hair-field">Hair
-            <select id="hair" aria-describedby="hair-hint"></select>
-            <input type="text" id="hair-other" class="other-input" placeholder="Describe the hair" aria-label="Custom hair" aria-describedby="hair-other-hint">
-            <span class="field-hint" id="hair-other-hint" hidden></span>
-            <span class="field-hint" id="hair-hint" hidden></span>
-          </label>
-
-          <label>Eyes
-            <select id="eyes"></select>
-            <input type="text" id="eyes-other" class="other-input" placeholder="Describe the eyes" aria-label="Custom eyes" aria-describedby="eyes-other-hint">
-            <span class="field-hint" id="eyes-other-hint" hidden></span>
-          </label>
-
-          <label><span id="skin-label">Skin</span>
-            <select id="skin"></select>
-            <input type="text" id="skin-other" class="other-input" placeholder="Describe the skin" aria-label="Custom skin" aria-describedby="skin-other-hint">
-            <span class="field-hint" id="skin-other-hint" hidden></span>
-          </label>
-
-          <label>Expression
-            <select id="expression"></select>
-          </label>
-
-          <label class="wide">Distinguishing marks
-            <input type="text" id="marks" placeholder="Scars, tattoos, piercings, a missing ear">
-          </label>
-        </div>
-      </details>
-
-      <details class="form-section" data-section="gear">
-        <summary><h2 class="section-title">Gear</h2><span class="section-summary" id="sum-gear"></span></summary>
-        <div class="section-body">
-          <label>Weapon
-            <select id="weapon"></select>
-          </label>
-
-          <label>Armour
-            <select id="armour"></select>
-          </label>
-
-          <fieldset class="checks-field wide">
-            <legend>Accessories</legend>
-            <div class="checks" id="accessories"></div>
-          </fieldset>
-        </div>
-      </details>
-
-      <details class="form-section" data-section="scene">
-        <summary><h2 class="section-title">Scene</h2><span class="section-summary" id="sum-scene"></span></summary>
-        <div class="section-body">
-          <label>Framing
-            <select id="framing"></select>
-            <span class="field-hint" id="framing-hint" hidden>Painted miniatures are always full body, so the base is in view.</span>
-          </label>
-
-          <label>Setting
-            <select id="setting"></select>
-          </label>
-
-          <label>Lighting
-            <select id="lighting"></select>
-          </label>
-
-          <label>Pose
-            <select id="pose"></select>
-          </label>
-        </div>
-      </details>
-
-      <section class="form-section" data-section="style" aria-labelledby="h-style">
-        <h2 class="section-title" id="h-style">Style</h2>
-        <div class="section-body">
-          <label>Art style
-            <select id="style" aria-describedby="style-about"></select>
-          </label>
-
-          <div class="style-example" id="style-example">
-            <p class="field-hint" id="style-about"></p>
-            <a class="style-print" id="style-link" href="/gallery/" hidden>
-              <span class="mat"><img id="style-img" src="/gallery/img/02-katari-rogue-600.webp" width="600" height="895" alt="" loading="lazy"></span>
-              <span id="style-caption"></span>
-            </a>
+            <label>Build
+              <select id="build" aria-describedby="build-hint"></select>
+              <span class="field-hint" id="build-hint" hidden></span>
+            </label>
           </div>
+        </section>
+      </div>
 
-          <label class="wide">Extra notes
-            <textarea id="notes" placeholder="Anything else to include in the prompt"></textarea>
-          </label>
-        </div>
-      </section>
+      <div class="section-frame" data-frame="details">
+        <button type="button" class="section-random" data-randomize="appearance" aria-label="Randomize appearance">Randomize</button>
+        <details class="form-section" data-section="appearance">
+          <summary><h2 class="section-title">Appearance</h2><span class="section-summary" id="sum-appearance"></span></summary>
+          <p class="status section-status" id="status-appearance-open" role="status" aria-live="polite"></p>
+          <div class="section-body">
+            <label id="hair-field">Hair
+              <select id="hair" aria-describedby="hair-hint"></select>
+              <input type="text" id="hair-other" class="other-input" placeholder="Describe the hair" aria-label="Custom hair" aria-describedby="hair-other-hint">
+              <span class="field-hint" id="hair-other-hint" hidden></span>
+              <span class="field-hint" id="hair-hint" hidden></span>
+            </label>
+
+            <label>Eyes
+              <select id="eyes"></select>
+              <input type="text" id="eyes-other" class="other-input" placeholder="Describe the eyes" aria-label="Custom eyes" aria-describedby="eyes-other-hint">
+              <span class="field-hint" id="eyes-other-hint" hidden></span>
+            </label>
+
+            <label><span id="skin-label">Skin</span>
+              <select id="skin"></select>
+              <input type="text" id="skin-other" class="other-input" placeholder="Describe the skin" aria-label="Custom skin" aria-describedby="skin-other-hint">
+              <span class="field-hint" id="skin-other-hint" hidden></span>
+            </label>
+
+            <label>Expression
+              <select id="expression"></select>
+            </label>
+
+            <label class="wide">Distinguishing marks
+              <input type="text" id="marks" placeholder="Scars, tattoos, piercings, a missing ear">
+            </label>
+          </div>
+        </details>
+        <p class="status section-status" id="status-appearance" role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="section-frame" data-frame="details">
+        <button type="button" class="section-random" data-randomize="gear" aria-label="Randomize gear">Randomize</button>
+        <details class="form-section" data-section="gear">
+          <summary><h2 class="section-title">Gear</h2><span class="section-summary" id="sum-gear"></span></summary>
+          <p class="status section-status" id="status-gear-open" role="status" aria-live="polite"></p>
+          <div class="section-body">
+            <label>Weapon
+              <select id="weapon"></select>
+            </label>
+
+            <label>Armour
+              <select id="armour"></select>
+            </label>
+
+            <fieldset class="checks-field wide">
+              <legend>Accessories</legend>
+              <div class="checks" id="accessories"></div>
+            </fieldset>
+          </div>
+        </details>
+        <p class="status section-status" id="status-gear" role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="section-frame" data-frame="details">
+        <button type="button" class="section-random" data-randomize="scene" aria-label="Randomize scene">Randomize</button>
+        <details class="form-section" data-section="scene">
+          <summary><h2 class="section-title">Scene</h2><span class="section-summary" id="sum-scene"></span></summary>
+          <p class="status section-status" id="status-scene-open" role="status" aria-live="polite"></p>
+          <div class="section-body">
+            <label>Framing
+              <select id="framing"></select>
+              <span class="field-hint" id="framing-hint" hidden>Painted miniatures are always full body, so the base is in view.</span>
+            </label>
+
+            <label>Setting
+              <select id="setting"></select>
+            </label>
+
+            <label>Lighting
+              <select id="lighting"></select>
+            </label>
+
+            <label>Pose
+              <select id="pose"></select>
+            </label>
+          </div>
+        </details>
+        <p class="status section-status" id="status-scene" role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="section-frame" data-frame="section">
+        <button type="button" class="section-random" data-randomize="style" aria-label="Randomize art style">Randomize</button>
+        <section class="form-section" data-section="style" aria-labelledby="h-style">
+          <h2 class="section-title" id="h-style">Style</h2>
+          <p class="status section-status" id="status-style" role="status" aria-live="polite"></p>
+          <div class="section-body">
+            <label>Art style
+              <select id="style" aria-describedby="style-about"></select>
+            </label>
+
+            <div class="style-example" id="style-example">
+              <p class="field-hint" id="style-about"></p>
+              <a class="style-print" id="style-link" href="/gallery/" hidden>
+                <span class="mat"><img id="style-img" src="/gallery/img/02-katari-rogue-600.webp" width="600" height="895" alt="" loading="lazy"></span>
+                <span id="style-caption"></span>
+              </a>
+            </div>
+
+            <label class="wide">Extra notes
+              <textarea id="notes" placeholder="Anything else to include in the prompt"></textarea>
+            </label>
+          </div>
+        </section>
+      </div>
     </div>
 
     <section class="panel output stock" aria-labelledby="prompt-heading">
@@ -748,8 +769,8 @@ function onRulesetChange() {
   withUndo(() => {
     $("ruleset").value = chosen;
     refreshAncestries();
-    randomize(false);
-  }, () => "Switching rulesets randomized the whole character." + keptNote(), $("ruleset"));
+    randomize();
+  }, () => "Switching rulesets randomized the whole character." + keptNote(), $("ruleset"), "status-character");
 }
 
 function stripArticle(text) {
@@ -867,6 +888,7 @@ function buildPrompt() {
   updateSummaries();
   updateStyleExample();
   updateBuildHint();
+  syncFieldRolls();
   saveCharacter();
 }
 
@@ -977,47 +999,195 @@ const CLASS_GEAR = {
 const SPELLCASTERS = ["Bard", "Champion", "Cleric", "Druid", "Paladin", "Ranger", "Seraph", "Sorcerer", "Warlock", "Witch", "Wizard"];
 const NOTHING_TO_LEAN_ON = ["None visible", "Spellbook", "Dagger pair"];
 
+function randomPoseAllows(cls, weapon, pose) {
+  return !(pose === "Casting a spell" && cls in CLASS_GEAR && !SPELLCASTERS.includes(cls)) &&
+    !(pose === "Leaning on weapon" && NOTHING_TO_LEAN_ON.includes(weapon));
+}
 function randomPose(cls, weapon) {
-  return pick(DATA.poses.filter(pose =>
-    !(pose === "Casting a spell" && cls in CLASS_GEAR && !SPELLCASTERS.includes(cls)) &&
-    !(pose === "Leaning on weapon" && NOTHING_TO_LEAN_ON.includes(weapon))));
+  return pick(DATA.poses.filter(pose => randomPoseAllows(cls, weapon, pose)));
 }
 
-// keepCharacter: "Randomize the rest" keeps the Character section as the player set it.
-// Randomize keeps the ruleset, so a Daggerheart player gets a Daggerheart character.
-function randomize(keepCharacter) {
-  if (!keepCharacter) {
-    $("ancestry").value = pick(DATA.ancestries[$("ruleset").value].filter(a => a !== "Other"));
-    $("class").value = pick(DATA.classes[$("ruleset").value].filter(c => c !== "Other"));
-    $("community").value = $("ruleset").value === COMMUNITY_RULESET ? pick(DATA.communities.slice(1)) : DATA.communities[0];
-    $("gender").value = pick(DATA.genders);
-    $("age").value = pick(DATA.ages);
-    $("build").value = pick(DATA.builds);
-  }
+// Each section can be rolled on its own. The picks keep the usual rules: gear that
+// suits the class, a pose that suits the weapon, a character in the chosen ruleset.
+function randomizeCharacter() {
+  $("ancestry").value = pick(DATA.ancestries[$("ruleset").value].filter(a => a !== "Other"));
+  $("class").value = pick(DATA.classes[$("ruleset").value].filter(c => c !== "Other"));
+  $("community").value = $("ruleset").value === COMMUNITY_RULESET ? pick(DATA.communities.slice(1)) : DATA.communities[0];
+  $("gender").value = pick(DATA.genders);
+  $("age").value = pick(DATA.ages);
+  $("build").value = pick(DATA.builds);
+  updateAncestryFields();
+}
+
+function randomizeAppearance() {
   updateAncestryFields();
   $("hair").value = pick(DATA.hairs);
   $("eyes").value = pick(DATA.eyes);
   $("skin").value = pick(surfaceOptions());
   $("expression").value = pick(DATA.expressions);
-  $("framing").value = pick(DATA.framings);
+}
+
+function randomizeGear() {
   const gear = CLASS_GEAR[$("class").value];
   $("weapon").value = pick(gear ? gear.weapons : DATA.weapons);
   $("armour").value = pick(gear ? gear.armour : DATA.armours);
-  $("setting").value = pick(DATA.settings);
-  $("lighting").value = pick(DATA.lightings);
-  $("pose").value = randomPose($("class").value, $("weapon").value);
-  $("style").value = pick(DATA.styles);
-  $("framing").disabled = false; // let syncStyleFraming start fresh
-  delete $("framing").dataset.previous;
-  syncStyleFraming();
   document.querySelectorAll("#accessories input").forEach(cb => {
     cb.checked = Math.random() < 0.25;
   });
+  // Nothing to lean on any more: only then does the pose change too.
+  if ($("pose").value === "Leaning on weapon" && NOTHING_TO_LEAN_ON.includes($("weapon").value)) {
+    $("pose").value = randomPose($("class").value, $("weapon").value);
+  }
+}
+
+function randomizeScene() {
+  const framing = pick(DATA.framings);
+  // A painted miniature keeps its full-body framing; the roll waits for another style.
+  if ($("framing").disabled) $("framing").dataset.previous = framing;
+  else $("framing").value = framing;
+  $("setting").value = pick(DATA.settings);
+  $("lighting").value = pick(DATA.lightings);
+  $("pose").value = randomPose($("class").value, $("weapon").value);
+}
+
+function randomizeStyle() {
+  $("style").value = pick(DATA.styles);
+  syncStyleFraming();
+}
+
+// After any roll: show or hide the "Other" boxes to match, then rebuild the prompt.
+function afterRandomize() {
   toggleOther("ancestry", "ancestry-other");
   toggleOther("class", "class-other");
   toggleTraitOthers();
   updateAncestryFields();
   buildPrompt();
+}
+
+// Randomize all keeps the ruleset, so a Daggerheart player gets a Daggerheart character.
+function randomize() {
+  randomizeCharacter();
+  randomizeAppearance();
+  randomizeGear();
+  randomizeStyle();
+  randomizeScene();
+  afterRandomize();
+}
+
+// ---------- one field at a time ----------
+// A pick that differs from the current value, so every press visibly changes something.
+function pickNew(list, current) {
+  const others = list.filter(v => v !== current);
+  return pick(others.length ? others : list);
+}
+function rollSelect(id, list) { $(id).value = pickNew(list, $(id).value); }
+
+// Each field's roll follows the same rules as the section rolls.
+const FIELD_ROLLS = {
+  ancestry: () => { rollSelect("ancestry", DATA.ancestries[$("ruleset").value].filter(a => a !== "Other")); updateAncestryFields(); },
+  class: () => rollSelect("class", DATA.classes[$("ruleset").value].filter(c => c !== "Other")),
+  community: () => rollSelect("community", DATA.communities.slice(1)),
+  gender: () => rollSelect("gender", DATA.genders),
+  age: () => rollSelect("age", DATA.ages),
+  build: () => rollSelect("build", DATA.builds),
+  hair: () => rollSelect("hair", DATA.hairs),
+  eyes: () => rollSelect("eyes", DATA.eyes),
+  skin: () => rollSelect("skin", surfaceOptions()),
+  expression: () => rollSelect("expression", DATA.expressions),
+  weapon: () => {
+    const gear = CLASS_GEAR[$("class").value];
+    rollSelect("weapon", gear ? gear.weapons : DATA.weapons);
+    if ($("pose").value === "Leaning on weapon" && NOTHING_TO_LEAN_ON.includes($("weapon").value)) {
+      $("pose").value = randomPose($("class").value, $("weapon").value);
+    }
+  },
+  armour: () => { const gear = CLASS_GEAR[$("class").value]; rollSelect("armour", gear ? gear.armour : DATA.armours); },
+  accessories: () => document.querySelectorAll("#accessories input").forEach(cb => { cb.checked = Math.random() < 0.25; }),
+  framing: () => rollSelect("framing", DATA.framings),
+  setting: () => rollSelect("setting", DATA.settings),
+  lighting: () => rollSelect("lighting", DATA.lightings),
+  pose: () => rollSelect("pose", DATA.poses.filter(p => p === $("pose").value || randomPoseAllows($("class").value, $("weapon").value, p))),
+  style: () => { rollSelect("style", DATA.styles); syncStyleFraming(); }
+};
+
+// What the status line says after a field roll, e.g. "Hair is now red."
+function fieldRollMessage(id) {
+  if (id === "accessories") return "New accessories.";
+  if (id === "weapon" && $(id).value === "None visible") return "No visible weapon now.";
+  if (id === "armour" && $(id).value === "None") return "No armour now.";
+  const name = id === "skin" ? surfaceLabel() : id === "style" ? "Art style" : id.charAt(0).toUpperCase() + id.slice(1);
+  const value = $(id).value;
+  const proper = ["Ancestry", "Class", "Community"].includes(name); // names, so they keep their capitals
+  return `${name} ${name === "Eyes" ? "are" : "is"} now ${proper ? value : value.toLowerCase()}.`;
+}
+
+// The dice button beside each field. Built here rather than in the markup, so the
+// form stays readable; a field that is switched off switches its button off too.
+// A twenty-sided die (D20), drawn face-on: the hexagon outline, the triangle face and its edges.
+const DICE_ICON = '<svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"><polygon points="10,1.5 17.36,5.75 17.36,14.25 10,18.5 2.64,14.25 2.64,5.75"/><polygon points="10,5.6 14.6,13.5 5.4,13.5"/><path d="M10 1.5V5.6M2.64 5.75L10 5.6L17.36 5.75M2.64 5.75L5.4 13.5M17.36 5.75L14.6 13.5M2.64 14.25L5.4 13.5M17.36 14.25L14.6 13.5M10 18.5L5.4 13.5M10 18.5L14.6 13.5"/></g></svg>';
+// Every Randomize button carries the same die, before its word.
+function addRandomizeIcons() {
+  document.querySelectorAll("#randomize, .section-random").forEach(btn => {
+    btn.classList.add("has-die");
+    btn.insertAdjacentHTML("afterbegin", DICE_ICON);
+  });
+}
+function addFieldRolls() {
+  Object.keys(FIELD_ROLLS).forEach(id => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "field-random";
+    btn.dataset.field = id;
+    btn.innerHTML = DICE_ICON;
+    if (id === "accessories") {
+      // A legend must stay the fieldset's first child, so the button follows it.
+      document.querySelector(".checks-field legend").after(btn);
+    } else {
+      const row = document.createElement("div");
+      row.className = "field-row";
+      $(id).before(row);
+      row.append($(id), btn);
+    }
+    btn.addEventListener("click", () => {
+      window.countEvent?.(`randomize-${id}`);
+      const section = btn.closest("[data-section]").dataset.section;
+      withUndo(() => { FIELD_ROLLS[id](); afterRandomize(); }, () => fieldRollMessage(id), btn, () => sectionStatusId(section));
+    });
+  });
+  // Ruleset has no dice; an empty slot keeps its right edge in line with the rest.
+  const rulesetRow = document.createElement("div");
+  rulesetRow.className = "field-row";
+  $("ruleset").before(rulesetRow);
+  const slot = document.createElement("span");
+  slot.className = "field-random-slot";
+  rulesetRow.append($("ruleset"), slot);
+  syncFieldRolls();
+}
+function syncFieldRolls() {
+  document.querySelectorAll(".field-random").forEach(btn => {
+    const id = btn.dataset.field;
+    const label = id === "skin" ? surfaceLabel().toLowerCase() : id === "style" ? "art style" : id;
+    btn.setAttribute("aria-label", `Randomize ${label}`);
+    btn.title = `Randomize ${label}`;
+    if (id !== "accessories") btn.disabled = $(id).disabled;
+  });
+}
+
+const SECTION_ROLLS = {
+  character: [randomizeCharacter, "New character."],
+  appearance: [randomizeAppearance, "New appearance."],
+  gear: [randomizeGear, "New gear."],
+  scene: [randomizeScene, "New scene."],
+  style: [randomizeStyle, "New art style."]
+};
+// Only the free text in the rolled section is worth mentioning as kept.
+const SECTION_TEXT = { appearance: ["marks", "distinguishing marks"], style: ["notes", "extra notes"] };
+function randomizeSection(section) {
+  const [roll, message] = SECTION_ROLLS[section];
+  roll();
+  afterRandomize();
+  const text = SECTION_TEXT[section];
+  return text && $(text[0]).value.trim() ? `${message} Kept your ${text[1]}.` : message;
 }
 
 // Every field back to the first item of its list (the state settings are applied
@@ -1201,16 +1371,39 @@ function shareUrl() {
 
 // ---------- undo and the saved character ----------
 // Randomize and Start over keep the previous character until the next edit.
-function withUndo(action, message, trigger) {
+// A section's message sits right under its heading. A collapsible section has two
+// status lines: one inside it, under the summary, for when it is open, and one just
+// after it for when it is closed (the inside one is hidden then).
+function sectionStatusId(section) {
+  const details = document.querySelector(`details[data-section="${section}"]`);
+  return details && details.open ? `status-${section}-open` : `status-${section}`;
+}
+function moveSectionStatus(details) {
+  const section = details.dataset.section;
+  const from = $(details.open ? `status-${section}` : `status-${section}-open`);
+  const to = $(details.open ? `status-${section}-open` : `status-${section}`);
+  if (!from || !from.textContent) return;
+  to.replaceChildren(...from.childNodes);
+}
+
+// The message shows in the status line nearest the trigger (statusId), and any
+// other status line in the form is cleared, so only one Undo is ever on offer.
+function clearFormStatuses() {
+  document.querySelectorAll("#form-panel .status").forEach(el => setStatus(el.id, ""));
+}
+// statusId may be a function, for a section whose status line moves when it opens or closes.
+function withUndo(action, message, trigger, statusId = "form-status") {
+  const target = () => typeof statusId === "function" ? statusId() : statusId;
   const before = characterParams();
   action();
-  setStatus("form-status", typeof message === "function" ? message() : message, {
+  clearFormStatuses();
+  setStatus(target(), typeof message === "function" ? message() : message, {
     label: "Undo",
     run: () => {
       resetFields();
       applySettings(before);
       buildPrompt();
-      setStatus("form-status", "Character restored.");
+      setStatus(target(), "Character restored.");
       trigger.focus();
     }
   });
@@ -1284,6 +1477,9 @@ function init() {
   fillSelect($("style"), DATA.styles);
   fillSelect($("target-model"), DATA.targetModels);
 
+  addFieldRolls();
+  addRandomizeIcons();
+  document.querySelectorAll("#form-panel details").forEach(d => d.addEventListener("toggle", () => moveSectionStatus(d)));
   $("ruleset").addEventListener("change", onRulesetChange);
   $("ancestry").addEventListener("change", () => {
     toggleOther("ancestry", "ancestry-other");
@@ -1300,8 +1496,8 @@ function init() {
   // The last field they touched is where "Back to form" returns to on phones.
   let lastField = null;
   const onEdit = e => {
-    if (e.target.closest("#form-status")) return;
-    setStatus("form-status", "");
+    if (e.target.closest(".status")) return;
+    clearFormStatuses();
     if (e.target.closest("#form-panel")) lastField = e.target;
   };
   $("form-panel").addEventListener("input", onEdit);
@@ -1314,9 +1510,12 @@ function init() {
   document.querySelectorAll("#accessories input").forEach(cb => cb.addEventListener("change", buildPrompt));
 
   $("randomize").addEventListener("click", () =>
-    withUndo(() => randomize(false), () => "New random character." + keptNote(), $("randomize")));
-  $("randomize-rest").addEventListener("click", () =>
-    withUndo(() => randomize(true), () => "New looks, gear and scene." + keptNote(), $("randomize-rest")));
+    withUndo(() => randomize(), () => "New random character." + keptNote(), $("randomize")));
+  document.querySelectorAll("[data-randomize]").forEach(btn => btn.addEventListener("click", () => {
+    window.countEvent?.(`randomize-${btn.dataset.randomize}`);
+    let message = "";
+    withUndo(() => { message = randomizeSection(btn.dataset.randomize); }, () => message, btn, () => sectionStatusId(btn.dataset.randomize));
+  }));
   $("clear").addEventListener("click", () =>
     withUndo(startOver, "Started over with the Katari Rogue from the gallery.", $("clear")));
   $("copy").addEventListener("click", () => copyPrompt($("copy")));

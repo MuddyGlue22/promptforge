@@ -163,6 +163,37 @@ button.copied, button.copied:hover {
   letter-spacing: var(--tracking-display);
   max-width: none;
 }
+/* each section's own Randomize sits in its heading row, beside the heading (outside
+   the summary, so pressing it never opens or closes the section) */
+.section-frame { position: relative; }
+.section-random {
+  position: absolute;
+  top: calc(var(--space-sm) - 3px);
+  right: 0;
+  min-height: 36px;
+  padding-inline: var(--space-md);
+  font-size: var(--text-sm);
+}
+.section-frame[data-frame="details"] .section-random { right: calc(var(--space-md) + 14px); }
+.section-frame .section-title { padding-right: 10rem; }
+.has-die { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); }
+.has-die svg { flex: none; width: 18px; height: 18px; }
+.section-random.has-die svg { width: 16px; height: 16px; }
+.section-status:not(:empty) { margin-top: var(--space-sm); }
+/* the dice beside each field: rolls just that field */
+.field-row { display: flex; gap: var(--space-xs); align-items: stretch; }
+.field-row > select { flex: 1; min-width: 0; }
+/* quiet at rest (no outline, muted die) so 18 of them don't compete with the fields;
+   the outline comes back on hover and keyboard focus */
+.field-random { flex: none; width: 44px; min-height: 44px; padding: 0; color: var(--color-muted); border-color: transparent; background: transparent; }
+.field-random:focus-visible { color: var(--color-ink); border-color: var(--color-ink); }
+.field-random svg { width: 20px; height: 20px; }
+.field-random-slot { flex: none; width: 44px; }
+.field-random:disabled { opacity: 0.55; cursor: not-allowed; }
+.checks-field { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: var(--space-xs); }
+.checks-field legend { float: left; }
+.checks-field .checks { grid-column: 1 / -1; margin-top: var(--space-xs); }
+@media (pointer: coarse) { .section-random { min-height: 44px; top: calc(var(--space-sm) - 7px); } }
 .section-body > label,
 .model-field,
 .checks-field legend {
@@ -569,6 +600,8 @@ input.other-input.show { display: block; }
   .checks label:hover { border-color: var(--color-ink); }
   select:hover, input[type=text]:hover, textarea:hover { border-color: var(--color-ink); }
   button.copied:hover { background: var(--color-accent); color: var(--color-accent-ink); box-shadow: none; }
+  .field-random:not(:disabled):hover { color: var(--color-ink); border-color: var(--color-ink); background: transparent; box-shadow: none; }
+  .field-random:disabled:hover { background: transparent; color: var(--color-muted); box-shadow: none; }
 }
 
 /* ---------- narrower screens ---------- */
