@@ -981,10 +981,9 @@ function randomPose(cls, weapon) {
 }
 
 // keepCharacter: "Randomize the rest" keeps the Character section as the player set it.
+// Randomize keeps the ruleset, so a Daggerheart player gets a Daggerheart character.
 function randomize(keepCharacter) {
   if (!keepCharacter) {
-    $("ruleset").value = pick(DATA.rulesets);
-    refreshAncestries();
     $("ancestry").value = pick(DATA.ancestries[$("ruleset").value].filter(a => a !== "Other"));
     $("class").value = pick(DATA.classes[$("ruleset").value].filter(c => c !== "Other"));
     $("community").value = $("ruleset").value === COMMUNITY_RULESET ? pick(DATA.communities.slice(1)) : DATA.communities[0];
@@ -1302,7 +1301,7 @@ function init() {
   document.querySelectorAll("#accessories input").forEach(cb => cb.addEventListener("change", buildPrompt));
 
   $("randomize").addEventListener("click", () =>
-    withUndo(() => randomize(false), () => "New random character." + keptNote(), $("randomize")));
+    withUndo(() => randomize(false), () => `New random ${$("ruleset").value} character.` + keptNote(), $("randomize")));
   $("randomize-rest").addEventListener("click", () =>
     withUndo(() => randomize(true), () => "New looks, gear and scene. Kept your Character choices." + keptNote(), $("randomize-rest")));
   $("clear").addEventListener("click", () =>
