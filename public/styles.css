@@ -185,11 +185,11 @@ button.copied, button.copied:hover {
 .field-row > select { flex: 1; min-width: 0; }
 /* quiet at rest (no outline, muted die) so 18 of them don't compete with the fields;
    the outline comes back on hover and keyboard focus */
-.field-random { flex: none; width: 44px; min-height: 44px; padding: 0; color: var(--color-muted); border-color: transparent; background: transparent; }
-.field-random:focus-visible { color: var(--color-ink); border-color: var(--color-ink); }
-.field-random svg { width: 20px; height: 20px; }
+.field-random, .field-swap { flex: none; width: 44px; min-height: 44px; padding: 0; color: var(--color-muted); border-color: transparent; background: transparent; }
+.field-random:focus-visible, .field-swap:focus-visible { color: var(--color-ink); border-color: var(--color-ink); }
+.field-random svg, .field-swap svg { width: 20px; height: 20px; }
 .field-random-slot { flex: none; width: 44px; }
-.field-random:disabled { opacity: 0.55; cursor: not-allowed; }
+.field-random:disabled, .field-swap:disabled { opacity: 0.55; cursor: not-allowed; }
 .checks-field { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: var(--space-xs); }
 .checks-field legend { float: left; }
 .checks-field .checks { grid-column: 1 / -1; margin-top: var(--space-xs); }
@@ -600,8 +600,8 @@ input.other-input.show { display: block; }
   .checks label:hover { border-color: var(--color-ink); }
   select:hover, input[type=text]:hover, textarea:hover { border-color: var(--color-ink); }
   button.copied:hover { background: var(--color-accent); color: var(--color-accent-ink); box-shadow: none; }
-  .field-random:not(:disabled):hover { color: var(--color-ink); border-color: var(--color-ink); background: transparent; box-shadow: none; }
-  .field-random:disabled:hover { background: transparent; color: var(--color-muted); box-shadow: none; }
+  .field-random:not(:disabled):hover, .field-swap:not(:disabled):hover { color: var(--color-ink); border-color: var(--color-ink); background: transparent; box-shadow: none; }
+  .field-random:disabled:hover, .field-swap:disabled:hover { background: transparent; color: var(--color-muted); box-shadow: none; }
 }
 
 /* ---------- narrower screens ---------- */

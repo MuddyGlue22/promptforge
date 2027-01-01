@@ -1281,9 +1281,39 @@ function addFieldRolls() {
   const slot = document.createElement("span");
   slot.className = "field-random-slot";
   rulesetRow.append($("ruleset"), slot);
+  addAncestrySwap();
   syncFieldRolls();
 }
+
+// Swap puts the second ancestry first, so it sets the body and the first one adds
+// its features: "mostly faerie, part katari" instead of the other way round.
+const SWAP_ICON = '<svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7h12M12.5 4l3 3-3 3"/><path d="M16.5 13h-12M7.5 10l-3 3 3 3"/></g></svg>';
+function canSwapAncestries() {
+  return !$("mixed").disabled && $("mixed").value !== DATA.mixed[0] && $("ancestry").value !== "Other";
+}
+function addAncestrySwap() {
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "field-swap";
+  btn.id = "swap-ancestry";
+  btn.innerHTML = SWAP_ICON;
+  btn.setAttribute("aria-label", "Swap the two ancestries");
+  btn.title = "Swap the two ancestries";
+  $("mixed").after(btn);
+  btn.addEventListener("click", () => {
+    if (!canSwapAncestries()) return;
+    withUndo(() => {
+      const first = $("ancestry").value, second = $("mixed").value;
+      $("ancestry").value = second;
+      $("mixed").value = first;
+      updateAncestryFields();
+      buildPrompt();
+    }, () => `Swapped: ${$("ancestry").value} first, mixed with ${$("mixed").value}.`, btn, "status-character");
+  });
+}
 function syncFieldRolls() {
+  const swap = $("swap-ancestry");
+  if (swap) swap.disabled = !canSwapAncestries();
   document.querySelectorAll(".field-random").forEach(btn => {
     const id = btn.dataset.field;
     const label = id === "skin" ? surfaceLabel().toLowerCase() : id === "style" ? "art style" : id === "mixed" ? "second ancestry" : id === "eye-count" ? "eye count" : id;
