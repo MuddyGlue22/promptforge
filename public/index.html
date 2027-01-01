@@ -62,6 +62,10 @@
               <span class="field-hint" id="ancestry-other-hint" hidden></span>
             </label>
 
+            <label id="mixed-field">Mixed with
+              <select id="mixed"></select>
+            </label>
+
             <label>Class
               <select id="class"></select>
               <input type="text" id="class-other" class="other-input" placeholder="Describe the class" aria-label="Custom class" aria-describedby="class-other-hint">
@@ -105,6 +109,10 @@
               <select id="eyes"></select>
               <input type="text" id="eyes-other" class="other-input" placeholder="Describe the eyes" aria-label="Custom eyes" aria-describedby="eyes-other-hint">
               <span class="field-hint" id="eyes-other-hint" hidden></span>
+            </label>
+
+            <label id="eye-count-field">Eye count
+              <select id="eye-count"></select>
             </label>
 
             <label><span id="skin-label">Skin</span>
@@ -337,6 +345,9 @@ const DATA = {
     ]
   },
 
+  // Daggerheart only: a second ancestry. The first item adds nothing.
+  eyeCounts: ["Two", "One (cyclops)", "Three (triclops)"],
+  get mixed() { return ["Not mixed", ...this.ancestries["Daggerheart"].filter(a => a !== "Other")]; },
   // Daggerheart only: where the character grew up. The first item adds nothing.
   communities: [
     "Not set", "Highborne", "Loreborne", "Orderborne", "Ridgeborne", "Seaborne",
@@ -488,6 +499,97 @@ const COMMUNITY_DETAILS = {
   "Wanderborne": "raised on the road by travelling folk, in patched layers gathered from many places, with a well-worn pack and keepsakes from distant lands",
   "Wildborne": "raised deep in the wild forest, with touches of hide and woven leaves on their clothing, and ornaments of feather, bone, and carved wood"
 };
+
+// ---------- mixed ancestry (Daggerheart only) ----------
+// The first ancestry sets the body: shape, size and build. The second brings its
+// recognisable features (ears, eyes, teeth, horns, wings, tails, patches of skin),
+// so it reads as that ancestry and not one stray trait, but never size or build, so
+// the two never fight over the silhouette and the model draws one character, not two.
+// In ChatGPT tests a clank mixed with another ancestry kept getting a human face of
+// skin, so a clank says outright that its head stays metal (that fixed it). A general "everything
+// else stays as described above" didn't fix that, and kept a giant's face human when
+// the goblin side should show in it, so it was dropped.
+// Elf stays ears and bearing: "fine-boned features" gave a clank a human face in testing.
+const MIXED_TRAITS = {
+  "Aetheris": "feathered wings, vibrant colouring, glowing sacred markings on the skin, and a faint halo",
+  "Clank": "metal plating, visible rivets and hinges at the joints, and gears and a faint inner glow showing through seams in the body",
+  "Drakona": "patches of thick scales across the skin, long, sharp teeth, and a draconic set to the face",
+  "Dwarf": "thick, elaborately styled hair or beard, square features, and a few gemstones set in the skin",
+  "Earthkin": "patches of stone-, clay-, or sand-like skin, crystal formations growing from the head, and fine fissures like old cracks in stone",
+  "Elf": "long, elegantly pointed ears and an elegant, poised bearing",
+  "Emberkin": "glowing ember-like eyes, pointed ears curved like tongues of flame, flickers of flame in the hair, and a warm glow beneath the skin",
+  "Faerie": "membranous, insect-like wings, subtle insectile features, and a faint iridescent sheen",
+  "Faun": "curving goat horns, eyes with square pupils, fur-covered goat-like legs, and cloven hooves",
+  "Firbolg": "long drooping ears, a broad bovine nose, a covering of short fur, and small horns",
+  "Fungril": "small mushroom caps growing from the head and shoulders, spore-dusted skin, and fine gill-like ridges along the neck",
+  "Galapa": "a domed, turtle-like shell on the back, a beak-like mouth, and tough, scaly patches on the arms",
+  "Giant": "broad shoulders, long arms, large hands, and a heavy, strong-boned face",
+  "Gnome": "a somewhat conical head, softly pointed ears, wide eyes, and long arms with large, dexterous hands",
+  "Goblin": "a goblin-like face with large eyes, sharp, angular features, and small, pointed teeth, and huge, membranous ears nearly as big as the head",
+  "Halfling": "prominent rounded ears, large, hairy bare feet, and a round, open face",
+  "Human": "a more human face and hands that soften the other features",
+  "Infernis": "curving horns, pointed ears, sharp canine teeth, long fingers with pointed nails, and a long, thin tail",
+  "Katari": "high triangular feline ears, vertically slit pupils, long whiskers, patches of fur, and retractable claws",
+  "Orc": "boar-like tusks jutting from the lower jaw, pointed ears, and square, heavy features",
+  "Ribbet": "protruding eyes set towards the sides of the head, smooth, moist skin, and webbed hands and feet",
+  "Simiah": "a long prehensile tail, dexterous, hand-like feet, and long arms",
+  "Skykin": "patches of semi-translucent, sky-coloured skin, hair that floats like wisps of cloud, elongated pointed ears, and a breeze always stirring their clothes",
+  "Tidekin": "finlike ears, webbed fingers, and patches of semi-translucent, sea-coloured skin with colours shifting like waves"
+};
+// What a first ancestry keeps whatever it is mixed with.
+const MIXED_KEEPS = {
+  "Clank": "their head and face stay metal, like the rest of the body"
+};
+const MIXED_RULESET = "Daggerheart";
+// How often Randomize makes a Daggerheart character mixed: about 1 in 6.
+const MIXED_CHANCE = 1 / 6;
+
+function mixedChoices() {
+  return DATA.ancestries[MIXED_RULESET].filter(a => a !== "Other" && a !== $("ancestry").value);
+}
+// The mixed-ancestry sentence for the prompt, or "" when there is none.
+function mixedText() {
+  if ($("ruleset").value !== MIXED_RULESET) return "";
+  const second = $("mixed").value;
+  const traits = MIXED_TRAITS[second];
+  if (!traits || second === $("ancestry").value) return "";
+  return `Of mixed ancestry: their ${second.toLowerCase()} heritage shows in ${traits}` +
+    (MIXED_KEEPS[$("ancestry").value] ? `; ${MIXED_KEEPS[$("ancestry").value]}` : "") +
+    `. One character who carries both heritages. `;
+}
+// Shown only for Daggerheart; the first ancestry can't also be the second.
+function updateMixedField() {
+  const off = $("ruleset").value !== MIXED_RULESET;
+  $("mixed").disabled = off;
+  $("mixed-field").hidden = off;
+  [...$("mixed").options].forEach(o => { o.disabled = o.value === $("ancestry").value; });
+  if ($("mixed").value === $("ancestry").value) $("mixed").value = DATA.mixed[0];
+}
+
+// ---------- eye count (Daggerheart giants) ----------
+// Daggerheart giants can have one eye or three, so a giant (first or second
+// ancestry) gets a field to choose. Two eyes adds nothing to the prompt.
+const EYE_COUNT_TEXT = {
+  "One (cyclops)": "A cyclops, with a single large eye in the centre of the forehead and no other eyes. ",
+  "Three (triclops)": "A triclops, with three eyes: two in the usual place and a third in the centre of the forehead. "
+};
+// How often a random giant gets one or three eyes: about 1 in 4.
+const ODD_EYES_CHANCE = 1 / 4;
+function hasGiant() {
+  return $("ruleset").value === MIXED_RULESET &&
+    ($("ancestry").value === "Giant" || (!$("mixed").disabled && $("mixed").value === "Giant"));
+}
+function eyeCountText() {
+  return hasGiant() ? EYE_COUNT_TEXT[$("eye-count").value] || "" : "";
+}
+function oneEye() {
+  return hasGiant() && $("eye-count").value === "One (cyclops)";
+}
+function updateEyeCountField() {
+  const off = !hasGiant();
+  $("eye-count").disabled = off;
+  $("eye-count-field").hidden = off;
+}
 
 // The community sentence for the prompt, or "" when there is none.
 function communityText() {
@@ -732,6 +834,7 @@ function updateAncestryFields() {
   }
   toggleOther("skin", "skin-other");
   updateBuildHint();
+  updateMixedField();
 }
 
 function updateBuildHint() {
@@ -771,6 +874,12 @@ function onRulesetChange() {
     refreshAncestries();
     randomize();
   }, () => "Switching rulesets randomized the whole character." + keptNote(), $("ruleset"), "status-character");
+}
+
+// "One (cyclops)" -> "cyclops", for the collapsed section's summary line.
+function stripParens(text) {
+  const m = text.match(/\(([^)]+)\)/);
+  return m ? m[1] : text;
 }
 
 function stripArticle(text) {
@@ -831,6 +940,7 @@ function buildPrompt() {
   const selectedAccessories = [...$("accessories").querySelectorAll("input:checked")]
     .map(cb => cb.value);
 
+  updateEyeCountField();
   const ancestry = ancestryText();
   const classDesc = classDescription();
   const noHair = NO_HAIR_ANCESTRIES.includes($("ancestry").value);
@@ -845,6 +955,8 @@ function buildPrompt() {
   sections.push(
     "SUBJECT\n" +
     subject.charAt(0).toUpperCase() + subject.slice(1) + " " +
+    mixedText() +
+    eyeCountText() +
     communityText() +
     "A fantasy tabletop RPG character."
   );
@@ -852,7 +964,7 @@ function buildPrompt() {
   const appearance = [];
   const hair = traitText("hair"), eyes = traitText("eyes"), skin = traitText("skin");
   if (!noHair && hair) appearance.push(`hair: ${hair}`);
-  if (eyes) appearance.push(`eyes: ${eyes}`);
+  if (eyes) appearance.push(`${oneEye() ? "eye" : "eyes"}: ${eyes}`);
   if (skin) appearance.push(`${surfaceLabel().toLowerCase()}: ${skin}`);
   appearance.push(`expression: ${$("expression").value.toLowerCase()}`);
   if ($("marks").value.trim()) appearance.push(`distinguishing marks: ${$("marks").value.trim()}`);
@@ -928,7 +1040,8 @@ function updateSummaries() {
   const lc = id => traitText(id);
   const appearance = [];
   if (!$("hair").disabled && lc("hair")) appearance.push(`${lc("hair")} hair`);
-  if (lc("eyes")) appearance.push(`${lc("eyes")} eyes`);
+  if (lc("eyes")) appearance.push(`${lc("eyes")} ${oneEye() ? "eye" : "eyes"}`);
+  if (hasGiant() && $("eye-count").value !== DATA.eyeCounts[0]) appearance.push(stripParens($("eye-count").value));
   if (lc("skin")) appearance.push(`${lc("skin")} ${surfaceLabel().toLowerCase()}`);
   appearance.push($("expression").value.toLowerCase());
   const accessories = [...$("accessories").querySelectorAll("input:checked")].map(cb => cb.value.toLowerCase());
@@ -1013,6 +1126,7 @@ function randomizeCharacter() {
   $("ancestry").value = pick(DATA.ancestries[$("ruleset").value].filter(a => a !== "Other"));
   $("class").value = pick(DATA.classes[$("ruleset").value].filter(c => c !== "Other"));
   $("community").value = $("ruleset").value === COMMUNITY_RULESET ? pick(DATA.communities.slice(1)) : DATA.communities[0];
+  $("mixed").value = $("ruleset").value === MIXED_RULESET && Math.random() < MIXED_CHANCE ? pick(mixedChoices()) : DATA.mixed[0];
   $("gender").value = pick(DATA.genders);
   $("age").value = pick(DATA.ages);
   $("build").value = pick(DATA.builds);
@@ -1025,6 +1139,8 @@ function randomizeAppearance() {
   $("eyes").value = pick(DATA.eyes);
   $("skin").value = pick(surfaceOptions());
   $("expression").value = pick(DATA.expressions);
+  updateEyeCountField();
+  $("eye-count").value = hasGiant() && Math.random() < ODD_EYES_CHANCE ? pick(DATA.eyeCounts.slice(1)) : DATA.eyeCounts[0];
 }
 
 function randomizeGear() {
@@ -1086,6 +1202,7 @@ function rollSelect(id, list) { $(id).value = pickNew(list, $(id).value); }
 const FIELD_ROLLS = {
   ancestry: () => { rollSelect("ancestry", DATA.ancestries[$("ruleset").value].filter(a => a !== "Other")); updateAncestryFields(); },
   class: () => rollSelect("class", DATA.classes[$("ruleset").value].filter(c => c !== "Other")),
+  mixed: () => rollSelect("mixed", mixedChoices()),
   community: () => rollSelect("community", DATA.communities.slice(1)),
   gender: () => rollSelect("gender", DATA.genders),
   age: () => rollSelect("age", DATA.ages),
@@ -1093,6 +1210,7 @@ const FIELD_ROLLS = {
   hair: () => rollSelect("hair", DATA.hairs),
   eyes: () => rollSelect("eyes", DATA.eyes),
   skin: () => rollSelect("skin", surfaceOptions()),
+  "eye-count": () => rollSelect("eye-count", DATA.eyeCounts),
   expression: () => rollSelect("expression", DATA.expressions),
   weapon: () => {
     const gear = CLASS_GEAR[$("class").value];
@@ -1113,6 +1231,8 @@ const FIELD_ROLLS = {
 // What the status line says after a field roll, e.g. "Hair is now red."
 function fieldRollMessage(id) {
   if (id === "accessories") return "New accessories.";
+  if (id === "mixed") return `Now mixed with ${$(id).value}.`;
+  if (id === "eye-count") return `Eye count is now ${$(id).value.toLowerCase()}.`;
   if (id === "weapon" && $(id).value === "None visible") return "No visible weapon now.";
   if (id === "armour" && $(id).value === "None") return "No armour now.";
   const name = id === "skin" ? surfaceLabel() : id === "style" ? "Art style" : id.charAt(0).toUpperCase() + id.slice(1);
@@ -1166,7 +1286,7 @@ function addFieldRolls() {
 function syncFieldRolls() {
   document.querySelectorAll(".field-random").forEach(btn => {
     const id = btn.dataset.field;
-    const label = id === "skin" ? surfaceLabel().toLowerCase() : id === "style" ? "art style" : id;
+    const label = id === "skin" ? surfaceLabel().toLowerCase() : id === "style" ? "art style" : id === "mixed" ? "second ancestry" : id === "eye-count" ? "eye count" : id;
     btn.setAttribute("aria-label", `Randomize ${label}`);
     btn.title = `Randomize ${label}`;
     if (id !== "accessories") btn.disabled = $(id).disabled;
@@ -1356,7 +1476,7 @@ function characterParams() {
     if (el.id.endsWith("-other") && $(el.id.slice(0, -6)).value !== "Other") return;
     const always = ["ruleset", "ancestry", "class"].includes(el.id);
     if (el.tagName === "SELECT" && !always && el.selectedIndex === 0) return;
-    if (el.tagName === "SELECT" && el.disabled && ["hair", "community"].includes(el.id)) return;
+    if (el.tagName === "SELECT" && el.disabled && ["hair", "community", "mixed", "eye-count"].includes(el.id)) return;
     params.set(el.id, value);
   });
   const accessories = [...document.querySelectorAll("#accessories input:checked")].map(cb => cb.value);
@@ -1459,6 +1579,8 @@ function init() {
   fillSelect($("ruleset"), DATA.rulesets);
   refreshAncestries();
   fillSelect($("community"), DATA.communities);
+  fillSelect($("mixed"), DATA.mixed);
+  fillSelect($("eye-count"), DATA.eyeCounts);
   updateCommunityField();
   fillSelect($("gender"), DATA.genders);
   fillSelect($("age"), DATA.ages);
