@@ -7,6 +7,7 @@ The locked system. Every Hallmark run reads this first and pages share it. Chang
 - Shape of the first page: app screen (the builder), with the gallery as Gallery Hang and prose pages as Long Document
 - Theme: Atelier (deal 3/3, 19 December 2026)
 - Axes: light/roman-serif/cool · posture: restrained
+- After dark: a composed dark theme follows the device setting (`prefers-color-scheme`), with no toggle. See Dark theme below.
 
 ## Tokens
 `public/tokens.css` is the source of truth. The roles:
@@ -19,6 +20,13 @@ The locked system. Every Hallmark run reads this first and pages share it. Chang
   --radius-card: 0;  --radius-pill: 3px;  --rule-hair: 1px;  --shadow-card: (the cotton-stock shadow in tokens.css);
 }
 ```
+### Dark theme
+The same atelier by lamplight, in a `prefers-color-scheme: dark` block at the end of `tokens.css`. Only the colour roles, the card shadow and the fibre texture change, so every rule in `styles.css` works in both themes. Never add a colour outside the roles.
+- Paper is a warm charcoal wall (`oklch(17% 0.010 60)`); cards, mats and fields are a step lighter (`22.5%`), so stock still reads as held in front of the wall. Depth comes from lightness and a deeper black shadow, not from glow.
+- Ink is warm bone (`92%`), ink-2 `82%`, muted `68%`. The slate accent lifts to `76%` and the focus ring to `74%`, still under 4% of a screen.
+- Contrast, measured: body text 15.1:1 on paper and 13.5:1 on cards; muted 6.6:1; the primary button 15.1:1; the focus ring 8.4:1. Check any new pair in both themes.
+- Portraits keep their mats and are never dimmed or filtered in dark mode.
+
 The spacing scale, the type scale, the easings and the durations are the scaffold's and live in `tokens.css`. `public/base.css` holds the shared base rules.
 
 Fonts are self-hosted in `public/fonts/` (Sentient 300 and 400 under the ITF Free Font License, Hanken Grotesk 400 under the OFL; both licences sit beside the files). Never load fonts from a third-party server: the privacy page says no font service receives the visitor's IP address.

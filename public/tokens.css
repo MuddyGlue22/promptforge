@@ -30,3 +30,21 @@
   --fibre: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.36 0 0 0 0 0.3 0 0 0 0 0.24 0 0 0 0.07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
   --measure: 68ch;
 }
+/* After dark: the same atelier by lamplight. Paper becomes a warm charcoal wall,
+   cards and mats are a step lighter so they still read as stock held in front of it,
+   ink turns to warm bone, and the slate accent lifts so it stays rare but legible.
+   Only the roles change; every rule in styles.css uses them. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --color-paper: oklch(17% 0.010 60); --color-paper-2: oklch(21% 0.012 62); --color-paper-3: oklch(25% 0.013 64);
+    --color-ink: oklch(92% 0.012 80); --color-ink-2: oklch(82% 0.012 76); --color-muted: oklch(68% 0.012 70);
+    --color-rule: oklch(34% 0.011 66);
+    --color-accent: oklch(76% 0.070 248); --color-accent-ink: oklch(17% 0.010 60); --color-focus: oklch(74% 0.105 248);
+    --color-card: oklch(22.5% 0.011 66); --color-card-edge: oklch(35% 0.012 68); --color-pencil: oklch(64% 0.010 66);
+    --card-lit: oklch(25.5% 0.012 70); --card-shade: oklch(20% 0.010 62); --lit: oklch(100% 0 0 / 0.05);
+    --color-error: oklch(70% 0.16 27); --color-success: oklch(72% 0.13 150);
+    --shadow-card: 0 0 0 1px oklch(0% 0 0 / 0.35), 0.5px 1px 1px oklch(0% 0 0 / 0.3), 3px 8px 14px -6px oklch(0% 0 0 / 0.45), 14px 36px 64px -28px oklch(0% 0 0 / 0.6);
+    --fibre: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.92 0 0 0 0 0.88 0 0 0 0 0.82 0 0 0 0.045 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
+  }
+}
