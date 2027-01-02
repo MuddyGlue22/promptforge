@@ -196,7 +196,7 @@
             <div class="style-example" id="style-example">
               <p class="field-hint" id="style-about"></p>
               <a class="style-print" id="style-link" href="/gallery/" hidden>
-                <span class="mat"><img id="style-img" src="/gallery/img/02-katari-rogue-600.webp" width="600" height="895" alt="" loading="lazy"></span>
+                <span class="mat"><img id="style-img" src="/gallery/img/02-katari-rogue-600.webp" width="600" height="895" alt="AI-generated concept art of a snow-leopard-like cat-folk rogue with smoky grey fur, dark rosettes, green eyes and braided black hair, in dark leather armour with pouches and a satchel, crouched on a ruined wall at night holding a curved dagger" loading="lazy"></span>
                 <span id="style-caption"></span>
               </a>
             </div>
@@ -232,22 +232,22 @@
     </div>
     <div class="hang">
       <a class="print" href="/gallery/katari-rogue/">
-        <span class="mat"><img src="/gallery/img/02-katari-rogue-600.webp" width="600" height="895" alt="" loading="lazy"></span>
+        <span class="mat"><img src="/gallery/img/02-katari-rogue-600.webp" width="600" height="895" alt="AI-generated concept art of a snow-leopard-like cat-folk rogue with smoky grey fur, dark rosettes, green eyes and braided black hair, in dark leather armour with pouches and a satchel, crouched on a ruined wall at night holding a curved dagger" loading="lazy"></span>
         <span class="print-title">Katari Rogue</span>
         <span class="print-meta">AI-generated · Nano Banana 2.1</span>
       </a>
       <a class="print" href="/gallery/tiefling-warlock/">
-        <span class="mat"><img src="/gallery/img/04-tiefling-warlock-600.webp" width="600" height="895" alt="" loading="lazy"></span>
+        <span class="mat"><img src="/gallery/img/04-tiefling-warlock-600.webp" width="600" height="895" alt="AI-generated dark fantasy painting of a crimson-skinned tiefling warlock with large curled horns, glowing gold eyes and long black hair, holding a leather-bound spellbook in a candlelit tavern" loading="lazy"></span>
         <span class="print-title">Tiefling Warlock</span>
         <span class="print-meta">AI-generated · Nano Banana 2.1</span>
       </a>
       <a class="print" href="/gallery/dragonborn-paladin/">
-        <span class="mat"><img src="/gallery/img/06-dragonborn-paladin-600.webp" width="600" height="901" alt="" loading="lazy"></span>
+        <span class="mat"><img src="/gallery/img/06-dragonborn-paladin-600.webp" width="600" height="901" alt="AI-generated illustration of a bronze-scaled dragonborn paladin with swept-back horns in dark steel full plate armour and a brown cloak, resting a hand on the pommel of a longsword planted in the sand of hazy desert ruins" loading="lazy"></span>
         <span class="print-title">Dragonborn Paladin</span>
         <span class="print-meta">AI-generated · WAN 2.7 Pro</span>
       </a>
       <a class="print" href="/gallery/goliath-fighter/">
-        <span class="mat"><img src="/gallery/img/16-goliath-fighter-600.webp" width="600" height="895" alt="" loading="lazy"></span>
+        <span class="mat"><img src="/gallery/img/16-goliath-fighter-600.webp" width="600" height="895" alt="AI-generated painterly illustration of a towering, bald, grey-skinned goliath fighter with stone-like patches in half-plate armour, holding a long-hafted double-bladed greataxe in a firelit tavern, with customers drinking at tables behind him" loading="lazy"></span>
         <span class="print-title">Goliath Fighter</span>
         <span class="print-meta">AI-generated · Nano Banana 2.1</span>
       </a>
@@ -1065,6 +1065,7 @@ function updateStyleExample() {
   const [page, file, title] = example;
   $("style-link").href = `/gallery/${page}/`;
   $("style-img").src = `/gallery/img/${file}-600.webp`;
+  $("style-img").alt = `AI-generated ${title} portrait in the ${style.toLowerCase()} style`;
   $("style-caption").textContent = `See the ${title} in the gallery, made in this style`;
 }
 
